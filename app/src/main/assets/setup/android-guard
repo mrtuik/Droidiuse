@@ -1,0 +1,92 @@
+#!/system/bin/sh
+# Android's am, input, monkey and cmd for an agent's task: what they open or tap lands on its hidden display
+# ($DROID_DISPLAY) unless the command names a display (`am start --display 0`, `input -d 0`: the owner's screen on
+# purpose). Installed under each of those names in a folder that `android` puts first on PATH and exports, so a script
+# or shell the command starts gets them too: an agent's `android 'sh fill.sh'` once typed a whole form onto the owner's
+# screen, in the middle of their call. One script for all four: it acts by the name it's run as.
+me=${0##*/}
+here=${0%/*}
+
+# Android's own command (the next one on PATH after this folder), with these arguments.
+real() {
+  _c=$1; shift
+  _ifs=$IFS; IFS=:
+  for _p in $PATH; do
+    [ "$_p" = "$here" ] && continue
+    [ -x "$_p/$_c" ] && { IFS=$_ifs; exec "$_p/$_c" "$@"; }
+  done
+  IFS=$_ifs
+  echo "$_c: not found" >&2
+  exit 127
+}
+
+case "$DROID_DISPLAY" in '' | *[!0-9]*) real "$me" "$@" ;; esac
+
+# Whether an argument is exactly $1 (not part of a longer one, or of a quoted string).
+has() { _w=$1; shift; for _a; do [ "$_a" = "$_w" ] && return 0; done; return 1; }
+
+# `input` for the hidden display. On Android 13 its taps and keys would take the phone's focus, and the keyboard, from the
+# owner's screen, so there the display's helper makes the taps and swipes, and gives the focus back after keys, once
+# "keys" is gone (OwnerFocus.java in the app).
+input_hidden() {
+  V=/data/local/tmp/droid/vd/$DROID_DISPLAY
+  [ "$1 $2" = "-d $DROID_DISPLAY" ] && [ "$(getprop ro.build.version.sdk 2>/dev/null)" = 33 ] && [ -d "$V" ] || real input "$@"
+  case "$3 $#" in 'tap 5' | 'swipe 7' | 'swipe 8')
+    case "$4$5$6$7$8" in *[!0-9.]*) ;; *)  # (anything but places, Android's own says what's wrong with)
+      shift 3
+      echo "$*" > "$V/new.$$" && mv "$V/new.$$" "$V/tap.$$" || exit 1
+      _n=0
+      while [ -e "$V/tap.$$" ]; do
+        [ $((_n += 1)) -le 1500 ] || { rm -f "$V/tap.$$"; echo "input: the hidden display didn't answer within 30 s" >&2; exit 1; }
+        sleep 0.02
+      done
+      exit ;;
+    esac ;;
+  esac
+  : > "$V/keys"
+  (real input "$@"); _s=$?
+  rm -f "$V/keys"
+  exit $_s
+}
+
+case "$me" in
+  am)
+    case "$1" in start | start-activity)
+      has --display "$@" || { _s=$1; shift; set -- "$_s" --display "$DROID_DISPLAY" "$@"; } ;;
+    esac
+    real am "$@" ;;
+  input)
+    case "$1" in
+      -d) ;;
+      keyboard | gamepad | touchscreen | touchpad | touchnavigation | stylus | trackball | mouse | joystick | dpad | rotaryencoder)
+        [ "$2" = -d ] || { _s=$1; shift; set -- "$_s" -d "$DROID_DISPLAY" "$@"; } ;;
+      *) set -- -d "$DROID_DISPLAY" "$@" ;;
+    esac
+    input_hidden "$@" ;;
+  monkey)
+    # `monkey -p APP 1`, the usual way to open an app by name, ignores displays: open APP's launcher screen with am.
+    # Any other use of monkey is left as it is.
+    _prev= _pkg=
+    for _a; do [ "$_prev" = -p ] && { _pkg=$_a; break; }; _prev=$_a; done
+    [ -n "$_pkg" ] || real monkey "$@"
+    _comp=$(cmd package resolve-activity --brief -c android.intent.category.LAUNCHER "$_pkg" | tail -n 1)
+    case "$_comp" in */*) exec "$here/am" start -n "$_comp" ;; esac
+    echo "monkey: $_pkg has no launcher screen" >&2
+    exit 1 ;;
+  cmd)
+    # Android's own input and am are scripts that run `cmd input` and `cmd activity`: those come back here with a
+    # display named, and go on. Called directly, they go the way of input and am.
+    case "$1" in
+      input)
+        case "$2" in
+          -d) ;;
+          keyboard | gamepad | touchscreen | touchpad | touchnavigation | stylus | trackball | mouse | joystick | dpad | rotaryencoder)
+            [ "$3" = -d ] || { shift; exec "$here/input" "$@"; } ;;
+          *) shift; exec "$here/input" "$@" ;;
+        esac ;;
+      activity)
+        case "$2" in start | start-activity) has --display "$@" || { shift; exec "$here/am" "$@"; } ;; esac ;;
+    esac
+    real cmd "$@" ;;
+esac
+real "$me" "$@"

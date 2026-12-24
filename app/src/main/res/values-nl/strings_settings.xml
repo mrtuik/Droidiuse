@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_back">Terug</string>
+
+    <string name="settings_title">Instellingen</string>
+
+    <plurals name="settings_delete_all_title">
+        <item quantity="one">%1$d chat verwijderen?</item>
+        <item quantity="other">Alle %1$d chats verwijderen?</item>
+    </plurals>
+    <string name="settings_delete_all_text">Hun apps en wat ik ervan onthoud, gaan ook weg. Je instructies en mijn notities blijven.</string>
+    <string name="settings_delete_all_confirm">Alles verwijderen</string>
+    <string name="settings_delete_all_link">Alle chats verwijderen</string>
+
+    <string name="settings_update_title">Droid %1$s is beschikbaar</string>
+    <string name="settings_update_text">Bekijk wat er nieuw is en installeer het</string>
+
+    <string name="settings_account">Account</string>
+    <string name="settings_account_not_set_up">%1$s · nog niet ingesteld</string>
+    <string name="settings_ai_free">Gratis</string>
+
+    <string name="settings_know_title">Wat ik over je weet</string>
+    <string name="settings_know_detail">Je instructies en wat ik heb geleerd</string>
+    <string name="settings_speak_title">Hardop voorlezen</string>
+    <string name="settings_speak_detail">Ik lees mijn antwoorden voor als je tegen me praat</string>
+    <string name="settings_home_title">Je dag op een rij</string>
+    <string name="settings_home_detail">Elke ochtend een chat, bovenaan je lijst</string>
+    <string name="settings_screenshots_title">Je scherm meesturen</string>
+    <string name="settings_screenshots_detail">Als je iets vraagt vanuit een andere app</string>
+    <string name="settings_voice_match_title">Stemherkenning</string>
+    <string name="settings_voice_match_unset">Vingerafdruk overslaan bij vergrendeling</string>
+    <string name="settings_voice_match_on">Aan: je stem vervangt je vingerafdruk</string>
+    <string name="settings_voice_match_off">Uit</string>
+    <string name="settings_theme_title">Thema</string>
+    <string name="settings_theme_phone">Systeem</string>
+    <string name="settings_theme_light">Licht</string>
+    <string name="settings_theme_dark">Donker</string>
+    <string name="settings_language_title">Taal</string>
+    <string name="settings_setup_title">Installatie en updates</string>
+    <string name="settings_setup_update_speech">Spraakherkenning moet worden geüpdatet</string>
+    <string name="settings_setup_detail">Toegang, spraak, updates</string>
+    <string name="settings_about_link">Droid %1$s · Over</string>
+
+    <string name="settings_account_title">Account</string>
+    <string name="settings_account_signed_in_plan">Ingelogd met %1$s</string>
+    <string name="settings_account_signed_in">Ingelogd</string>
+    <string name="settings_account_signed_in_claude">Ingelogd bij Claude</string>
+    <string name="settings_account_free_ai">Gratis AI</string>
+    <string name="settings_account_no_account_needed">Geen account nodig</string>
+    <string name="settings_account_not_signed_in">Niet ingelogd</string>
+    <string name="settings_ai_for_new_chats">AI voor nieuwe chats</string>
+    <string name="settings_ai_claude_plan">Je %1$s-abonnement</string>
+    <string name="settings_ai_claude_account">Je Claude-account</string>
+    <string name="settings_ai_not_set_up">Nog niet ingesteld</string>
+    <string name="settings_ai_ready">Klaar</string>
+    <string name="settings_ai_chatgpt_not_set_up">Nog niet ingesteld: je ChatGPT-account, gratis of betaald</string>
+    <string name="settings_ai_free_not_set_up">Nog niet ingesteld: geen account, alleen simpele taken</string>
+    <string name="settings_how_hard">Hoe grondig het nadenkt</string>
+    <string name="settings_model_next_message">%1$s. Elke chat gebruikt het vanaf het volgende bericht.</string>
+    <string name="settings_other_sign_in">Andere manieren om in te loggen</string>
+    <string name="settings_other_sign_in_detail">API-sleutels, een Console-account</string>
+
+    <string name="settings_model_title">Model</string>
+    <string name="settings_model_chosen_for_you">Voor je gekozen</string>
+    <string name="settings_model_name_title">Modelnaam</string>
+    <string name="settings_model_name_use">Gebruiken</string>
+    <string name="settings_model_other">Anders…</string>
+    <string name="settings_model_other_opencode">provider/model, bijv. anthropic/claude-sonnet-4-5</string>
+    <string name="settings_model_other_codex">Een modelnaam die Codex accepteert</string>
+
+    <string name="settings_about_title">Over</string>
+    <string name="settings_about_headline">Droid %1$s</string>
+    <string name="settings_licenses_title">Licenties</string>
+    <string name="settings_licenses_detail">De volledige teksten</string>
+
+    <string name="settings_vm_title">Stemherkenning</string>
+    <string name="settings_vm_intro">Praat met Droid vanaf het vergrendelscherm zonder je telefoon aan te raken. Klinkt een verzoek als jij, dan gaat het meteen door; anders vraagt Droid zoals gewoonlijk om je vingerafdruk.</string>
+    <string name="settings_vm_speech_title">Spraakmodellen</string>
+    <string name="settings_vm_speech_detail">Stemherkenning luistert ermee; installeer ze eerst</string>
+    <string name="settings_vm_model_title">Stemherkenningsmodel</string>
+    <string name="settings_vm_model_detail">%1$d MB, draait op de telefoon</string>
+    <string name="settings_vm_download">Downloaden</string>
+    <string name="settings_vm_read_aloud">Lees dit hardop voor · %1$d van %2$d</string>
+    <string name="settings_vm_making">Je stemprofiel wordt gemaakt…</string>
+    <string name="settings_vm_cancel">Annuleren</string>
+    <string name="settings_vm_say_anything">Zeg maar iets</string>
+    <string name="settings_vm_too_short_to_tell">Te kort om te herkennen. Zeg een hele zin.</string>
+    <string name="settings_vm_matches">Komt overeen met je stem · %1$s</string>
+    <string name="settings_vm_no_match">Komt niet overeen · %1$s, nodig: %2$s</string>
+    <string name="settings_vm_done">Klaar</string>
+    <plurals name="settings_vm_set_up_detail">
+        <item quantity="one">Lees één korte zin hardop voor, ergens waar het stil is</item>
+        <item quantity="other">Lees %1$d korte zinnen hardop voor, ergens waar het stil is</item>
+    </plurals>
+    <string name="settings_vm_set_up_title">Je stem instellen</string>
+    <string name="settings_vm_lock_title">Op het vergrendelscherm</string>
+    <string name="settings_vm_lock_detail">Verzoeken met je stem hebben geen vingerafdruk nodig</string>
+    <string name="settings_vm_try_title">Uitproberen</string>
+    <string name="settings_vm_try_detail">Kijk hoe goed je stem wordt herkend</string>
+    <string name="settings_vm_again_title">Opnieuw instellen</string>
+    <string name="settings_vm_again_detail">Neem je stem opnieuw op</string>
+    <string name="settings_vm_delete_row">Stemprofiel verwijderen</string>
+    <string name="settings_vm_delete_title">Je stemprofiel verwijderen?</string>
+    <string name="settings_vm_delete_text">Stemherkenning gaat uit, en verzoeken vanaf het vergrendelscherm hebben weer je vingerafdruk nodig.</string>
+    <string name="settings_vm_delete_confirm">Verwijderen</string>
+    <plurals name="settings_vm_paused">
+        <item quantity="one">Gepauzeerd na een mislukte poging. Het werkt weer zodra je je telefoon ontgrendelt.</item>
+        <item quantity="other">Gepauzeerd na %1$d mislukte pogingen op rij. Het werkt weer zodra je je telefoon ontgrendelt.</item>
+    </plurals>
+    <string name="settings_vm_checks_label">Wat het controleert</string>
+    <plurals name="settings_vm_checks_text">
+        <item quantity="one">Stemherkenning controleert of een stem klinkt als die van jou, niet of jij het echt bent die praat. Een opname of AI-kopie van je stem kan erdoor komen, en wie erdoor komt, kan Droid alles laten doen wat Droid op deze telefoon kan. Na een mislukte poging pauzeert het tot je weer ontgrendelt. Je stemprofiel blijft op de telefoon.</item>
+        <item quantity="other">Stemherkenning controleert of een stem klinkt als die van jou, niet of jij het echt bent die praat. Een opname of AI-kopie van je stem kan erdoor komen, en wie erdoor komt, kan Droid alles laten doen wat Droid op deze telefoon kan. Na %1$d mislukte pogingen op rij pauzeert het tot je weer ontgrendelt. Je stemprofiel blijft op de telefoon.</item>
+    </plurals>
+    <string name="settings_vm_listening">Ik luister…</string>
+    <string name="settings_vm_tap_mic">Tik op de microfoon</string>
+    <string name="settings_vm_mic_done">Klaar</string>
+    <string name="settings_vm_mic_speak">Spreken</string>
+    <string name="settings_vm_didnt_catch">Dat verstond ik niet. Tik op de microfoon om het opnieuw te proberen.</string>
+    <string name="settings_vm_short_recording">Dat was kort. Tik op de microfoon en lees de hele zin voor.</string>
+    <string name="settings_vm_made_failed">Kon het stemprofiel niet maken. Probeer het opnieuw.</string>
+    <string name="settings_vm_saved_on">Stemherkenning staat aan.</string>
+    <string name="settings_vm_saved_off">Je stemprofiel is opgeslagen; stemherkenning staat uit.</string>
+    <string name="settings_vm_saved_odd">%1$s Eén opname klonk anders dan de rest. Word je vaak niet herkend, stel het dan opnieuw in op een stille plek.</string>
+
+    <string name="settings_vm_sentence_1">Hé Droid, wat staat er morgenochtend in mijn agenda?</string>
+    <string name="settings_vm_sentence_2">Stuur Sam een bericht dat ik er over tien minuten ben.</string>
+    <string name="settings_vm_sentence_3">Zet een timer voor vijfentwintig minuten en zet Niet storen aan.</string>
+    <string name="settings_vm_sentence_4">Speel iets rustigs en zet het volume een beetje zachter.</string>
+    <string name="settings_vm_sentence_5">Herinner me eraan de apotheek te bellen als ik vanavond thuis ben.</string>
+    <string name="settings_vm_sentence_6">Zoek de e-mail over mijn vlucht en controleer de hotelboeking.</string>
+
+    <string name="settings_know_screen_title">Wat ik over je weet</string>
+    <string name="settings_know_told_label">Wat je me hebt verteld</string>
+    <string name="settings_know_told_empty">Nog niets. Vertel me over jezelf, de mensen en apps die je gebruikt, en hoe je dingen graag hebt.</string>
+    <string name="settings_know_told_hint">Ik lees dit voor elke taak. Tik om het te wijzigen.</string>
+    <string name="settings_know_learned_label">Wat ik heb geleerd</string>
+    <string name="settings_know_learned_empty">Nog niets. Ik maak zelf notities terwijl ik werk, en die verschijnen hier.</string>
+    <string name="settings_know_read_failed">Kan niet lezen wat ik weet</string>
+
+    <string name="settings_doc_save">Opslaan</string>
+    <string name="settings_doc_delete">Verwijderen</string>
+    <string name="settings_doc_discard_title">Wijzigingen weggooien?</string>
+    <string name="settings_doc_discard_confirm">Weggooien</string>
+    <string name="settings_doc_keep_editing">Verder bewerken</string>
+    <string name="settings_doc_forget_title">Deze notitie vergeten?</string>
+    <string name="settings_doc_forget_text">Ik onthoud “%1$s” dan niet meer.</string>
+    <string name="settings_doc_forget_confirm">Vergeten</string>
+    <string name="settings_doc_read_failed">Kan %1$s niet lezen</string>
+    <string name="settings_doc_delete_failed">Kan %1$s niet verwijderen</string>
+    <string name="settings_doc_save_failed">Opslaan mislukt</string>
+    <string name="settings_doc_delete_failed_plain">Verwijderen mislukt</string>
+    <string name="settings_doc_the_instructions">de instructies</string>
+
+    <string name="settings_channel_from_droid">Van Droid</string>
+    <string name="settings_channel_from_droid_quiet">Van Droid, stil</string>
+    <string name="settings_channel_from_droid_urgent">Van Droid, dringend</string>
+    <string name="settings_channel_running">Lopende chats</string>
+    <string name="settings_channel_done">Afgeronde chats</string>
+    <string name="settings_notify_reply">Beantwoorden</string>
+    <string name="settings_notify_stop">Stoppen</string>
+    <string name="settings_notify_close">Sluiten</string>
+    <string name="settings_notify_your_turn">Jouw beurt</string>
+    <string name="settings_notify_waiting">Droid wacht op je antwoord</string>
+    <string name="settings_notify_working">Bezig…</string>
+    <string name="settings_notify_holding_timed">Ik houd mijn scherm open voor je antwoord, of zodat je het zelf kunt doen</string>
+    <string name="settings_notify_holding">Ik houd mijn scherm open zolang jij het gebruikt</string>
+    <string name="settings_notify_finishing">Bijna klaar…</string>
+    <string name="settings_notify_done">Klaar</string>
+
+    <string name="settings_voice_not_installed">Stel spraak in bij Droid: Instellingen → Installatie</string>
+    <string name="settings_voice_not_ready">Spraak is nog niet klaar</string>
+    <string name="settings_voice_mic_busy">De microfoon is bezet</string>
+    <string name="settings_voice_failed">Spraakinvoer mislukt</string>
+    <string name="settings_voice_cant_transcribe">Kon dat niet omzetten naar tekst</string>
+    <string name="settings_permission_mic">Droid heeft hiervoor de microfoon nodig. Sta dit toe in Android via Instellingen → Apps → Droid → Rechten</string>
+    <string name="settings_permission_camera">Droid heeft hiervoor de camera nodig. Sta dit toe in Android via Instellingen → Apps → Droid → Rechten</string>
+    <string name="settings_permission_other">Droid heeft hiervoor deze toestemming nodig. Sta dit toe in Android via Instellingen → Apps → Droid → Rechten</string>
+
+    <string name="settings_new_chat_title">Nieuwe chat</string>
+    <string name="settings_share_title">Droid delen</string>
+    <string name="settings_share_detail">Stuur een vriend de link</string>
+    <string name="settings_share_text">Droid gebruikt de apps op je Android-telefoon voor je. Gratis en open source: https://getdroid.app/?ref=share</string>
+</resources>

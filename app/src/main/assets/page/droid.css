@@ -1,0 +1,232 @@
+/*
+ * Droid's stylesheet for pages the agent makes: plain HTML looks like the app (its font, colors, light or dark), in big
+ * friendly type with roomy controls, so a page reads at a glance and anyone knows what to tap. Everything here can be overridden by the page. Colors are variables
+ * (set for the theme by the app), by what they're for: --bg the page; --surface a card or field on it, --raised one on
+ * a card; --hairline a line; --text and --muted text; --ink a main button and --on-ink its text; --call Dash's accent
+ * and --on-call text on it (the next step); --pick a picked choice's lavender, --pick-text its words, --ring Dash's ring;
+ * --danger, --success; --sheet, --code-bg, --code-header. As in the app: solid periwinkle is the next step, lavender what's
+ * picked, switches and checks are ink, and everything else is grey on the background.
+ */
+@font-face { font-family: "Droid Sans"; src: url(/_droid/font.ttf); font-weight: 100 1000; font-display: swap; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { color-scheme: light dark; }
+html.light { color-scheme: light; }
+html.dark { color-scheme: dark; }
+html, body { margin: 0; padding: 0; background: transparent; }
+body {
+  font-family: "Droid Sans", "Google Sans", Roboto, system-ui, sans-serif;
+  font-size: 17px; line-height: 26px; letter-spacing: .1px; color: var(--text);
+  overflow-wrap: anywhere; -webkit-text-size-adjust: 100%;
+}
+html.full body { padding: 8px 20px 24px; background: var(--bg); }
+/* An answer on the owner's screen, under Dash's words: it fills the rest and scrolls itself. */
+html.screen body { padding: 2px 20px 24px; background: var(--bg); }
+html.float body { padding: 4px 20px 20px; }
+html.inline, html.inline body { overflow: hidden; }
+/* In the chat the page is 2px wider each side than the text column (PageView), so outlines and focus rings at its
+   edges are never cut off, while its text lines up with the answer's. */
+html.inline body { padding: 0 2px; }
+
+/* Text, as an answer's Markdown shows it */
+p, ul, ol, pre, table, blockquote, figure, details, form, fieldset { margin: 12px 0; }
+#droid > :first-child, body > :first-child { margin-top: 0; }
+#droid > :last-child, body > :last-child { margin-bottom: 0; }
+h1, h2, h3, h4, h5, h6 { margin: 18px 0 0; font-weight: 700; letter-spacing: -.1px; }
+h1 + *, h2 + *, h3 + *, h4 + *, h5 + *, h6 + * { margin-top: 12px; }
+h1 { font-size: 26px; line-height: 32px; letter-spacing: -.3px; }
+h2 { font-size: 21px; line-height: 28px; }
+h3, h4, h5, h6 { font-size: 18px; line-height: 26px; font-weight: 600; }
+b, strong { font-weight: 600; }
+a { color: var(--text); text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 2px; }
+ul, ol { padding-left: 22px; }
+li + li { margin-top: 6px; }
+li::marker { color: var(--muted); }
+blockquote { padding-left: 14px; border-left: 3px solid var(--hairline); color: var(--muted); }
+hr { border: 0; height: 1px; background: var(--hairline); margin: 18px 0; }
+code { font-family: "Droid Mono", ui-monospace, monospace; font-size: 14px; background: var(--code-header); border-radius: 4px; padding: 1px 4px; }
+pre { padding: 14px; background: var(--code-bg); border: 1px solid var(--hairline); border-radius: 12px; overflow-x: auto; }
+pre code { background: none; padding: 0; font-size: 13px; line-height: 19px; }
+table { display: block; max-width: 100%; overflow-x: auto; border-collapse: separate; border-spacing: 0; border: 1px solid var(--hairline); border-radius: 12px; }
+th, td { height: 42px; padding: 0 14px; font-size: 15px; line-height: 21px; text-align: left; white-space: nowrap; border-bottom: 1px solid var(--hairline); }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--code-header); font-weight: 600; }
+img, video, canvas, svg { max-width: 100%; }
+img { border-radius: 14px; height: auto; }
+figcaption, small, .small { font-size: 13px; line-height: 18px; color: var(--muted); }
+.muted { color: var(--muted); }
+.card { background: var(--surface); border-radius: 22px; padding: 16px 18px; }
+/* Cards one after another stand apart; in a grid or flex row, its gap does that */
+.card + .card { margin-top: 10px; }
+:is(.tiles, .row, .stack) > .card { margin: 0; }
+/* A number or word to see from across the room */
+.big { font-size: 44px; line-height: 50px; font-weight: 700; letter-spacing: -.5px; overflow-wrap: normal; font-variant-numeric: tabular-nums; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.stack { display: flex; flex-direction: column; gap: 10px; }
+
+/* Controls */
+/* Sizes come from padding (56px tall by default, easy to hit), so a page's own padding makes a compact chip. */
+button, .button {
+  font: inherit; font-size: 17px; font-weight: 600; line-height: 22px; color: var(--text);
+  padding: 15.5px 22px; border: 1.5px solid var(--hairline); border-radius: 28px; background: none;
+  cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none;
+  transition: background .15s, opacity .15s;
+}
+button:active, .button:active { background: var(--raised); }
+/* Buttons never touch: ones written side by side are put in a row (droid.js) that spaces them, wrapping when they
+   don't fit, a wide one on a line of its own; in a row that spaces its own (a footer, tiles, chips, an item), its gap does. */
+.droid-buttons { margin: 12px 0; }
+:is(footer, .tiles, .chips, .row, .stack, .item, .more) > :is(button, .button) { margin: 0; }
+/* The main thing to do, in Dash's color */
+/* A label breaks between words, never inside one ("Canc / el"): a button is at least as wide as its longest word. */
+:is(button, .button, .chips > *, .value) { overflow-wrap: break-word; }
+button.primary, .button.primary { background: var(--call); border-color: var(--call); color: var(--on-call); font-weight: 700; }
+button.quiet, .button.quiet { border-color: transparent; color: var(--muted); font-weight: 500; padding: 15.5px 14px; }
+/* Big buttons two by two: <div class="tiles"><button>…</button>…</div>, a picture or icon above each label */
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 12px 0; }
+.tiles > :is(button, .button, a) {
+  flex-direction: column; gap: 8px; min-height: 104px; padding: 16px 12px; border-radius: 22px; border-color: transparent;
+  background: var(--surface); text-align: center; white-space: normal; text-decoration: none; color: var(--text);
+}
+.tiles > :is(button, .button, a).primary { background: var(--call); color: var(--on-call); }
+.card .tiles > :is(button, .button, a):not(.primary) { background: var(--raised); }
+/* A big number in a tile half the width still fits on one line ($206.62) */
+.tiles .big { font-size: 32px; line-height: 38px; }
+/* Calm by default, as the owner should see it: one thing big, a few rows, one action each. */
+/* A thing to see at a glance: <div class="hero"><div class="big">7:00</div><small>Tomorrow, in 6 hours</small></div> */
+.hero { padding: 8px 0 12px; text-align: center; }
+.hero .big { font-size: 56px; line-height: 62px; letter-spacing: -1px; }
+.hero small { display: block; font-size: 16px; line-height: 22px; margin-top: 4px; }
+/* A row each: <div class="item"><span class="avatar">J</span><div><b>Jo</b><small>Gas</small></div><span class="value">$232</span></div> */
+.item { display: flex; align-items: center; gap: 14px; padding: 12px 0; }
+.item + .item { border-top: 1px solid var(--hairline); }
+.item > div { flex: 1; min-width: 0; }
+.item b { display: block; font-weight: 600; }
+.item small { display: block; font-size: 14px; line-height: 20px; }
+.item > :is(button, .button) { padding: 10px 16px; flex: none; }
+.value { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.avatar {
+  width: 40px; height: 40px; border-radius: 50%; background: var(--raised); color: var(--text); flex: none;
+  display: inline-flex; align-items: center; justify-content: center; font-weight: 700; overflow: hidden;
+}
+.card .avatar { background: var(--bg); }
+.avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+/* Choices in a row, to tap: <div class="chips"><button>6:30</button><button class="on">7:00</button></div> (or labels with radios) */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips > :is(button, .button, label) {
+  display: inline-flex; align-items: center; margin: 0; padding: 10px 18px; border: 1.5px solid var(--hairline); border-radius: 22px;
+  font-size: 16px; line-height: 22px; font-weight: 600; color: var(--text); cursor: pointer;
+}
+.chips > :is(.on, [aria-pressed="true"], label:has(input:checked)) { background: var(--pick); border-color: var(--ring); color: var(--pick-text); font-weight: 700; }
+.chips input { display: none; }
+/* The rest, out of the way: <div class="more">38 others can wait <button>Show them</button></div> */
+.more { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 8px 8px 18px; border: 1.5px solid var(--hairline); border-radius: 22px; color: var(--muted); }
+.more > :is(button, .button) { padding: 10px 16px; }
+/* How far along: <div class="progress"><i style="width: 70%"></i></div> */
+.progress { height: 8px; border-radius: 4px; background: var(--raised); overflow: hidden; }
+.progress > i { display: block; height: 100%; border-radius: 4px; background: var(--call); }
+/* On or off: <input type="checkbox" class="switch"> */
+input[type=checkbox].switch { appearance: none; width: 52px; height: 32px; border-radius: 16px; background: var(--hairline); position: relative; cursor: pointer; transition: background .2s; }
+input[type=checkbox].switch::after { content: ""; position: absolute; top: 4px; left: 4px; width: 24px; height: 24px; border-radius: 50%; background: #FFF; box-shadow: 0 1px 3px rgba(0, 0, 0, .25); transition: transform .2s; }
+input[type=checkbox].switch:checked { background: var(--ink); }
+input[type=checkbox].switch:checked::after { transform: translateX(20px); }
+
+/* The next step: the buttons in a <footer> at the end of the page. On the owner's screen it stays at the bottom, always
+   in reach, while the rest scrolls above it (droid.js keeps room for it); in the chat's history it is the page's last row. */
+footer { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+/* (a long label wraps inside its button, never past its edges) */
+footer > :is(button, .button, a) { flex: 1 1 0; min-width: min(100%, 140px); min-height: 60px; border-radius: 30px; font-size: 19px; text-align: center; text-wrap: balance; padding-left: 16px; padding-right: 16px; }
+html.screen :is(body, #droid) > footer:not(:has(~ :not(script, style, template))) {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; margin: 0; padding: 12px 20px 16px; background: var(--bg);
+}
+html.screen :is(body, #droid) > footer:not(:has(~ :not(script, style, template)))::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -24px; height: 24px; pointer-events: none;
+  background: linear-gradient(to bottom, transparent, var(--bg));
+}
+button.danger { color: var(--danger); }
+button:disabled { opacity: .38; cursor: default; }
+/* A page that was answered, or is from an earlier turn, stays to read; its controls no longer act (see PageView). A
+   draft in it still scrolls, full screen or floating (in the chat it is as tall as its text). */
+html.droid-done :is(button, .button, input, select, label.option), html.droid-done.inline textarea { pointer-events: none; }
+html.droid-done :is(button, .button, label.option, input[type=checkbox], input[type=radio]) { opacity: .38; }
+input, textarea, select {
+  font: inherit; font-size: 17px; line-height: 24px; color: var(--text); width: 100%;
+  padding: 14px 18px; border: 1.5px solid transparent; border-radius: 18px; background: var(--surface); outline: none;
+}
+.card input, .card textarea, .card select { background: var(--raised); }
+textarea { line-height: 24px; resize: vertical; }
+/* In the chat, whose drags scroll the chat, a draft is as tall as its text: it never needs a scroll or a resize. */
+html.inline textarea, html.screen textarea { field-sizing: content; resize: none; }
+input:focus, textarea:focus, select:focus { border-color: var(--call); }
+::placeholder { color: var(--muted); opacity: 1; }
+input[type=checkbox], input[type=radio] { width: 24px; height: 24px; padding: 0; margin: 0; accent-color: var(--ink); flex: none; }
+input[type=range] { padding: 0; height: 36px; background: none; accent-color: var(--call); }
+input[type=color] { padding: 4px; width: 64px; }
+label { display: block; font-size: 14px; line-height: 20px; color: var(--muted); margin: 14px 0 0; }
+label > input:not([type=checkbox]):not([type=radio]), label > textarea, label > select { margin-top: 6px; }
+/* A choice to tap: <label class="option"><input type="radio" name="x"> <b>Title</b> <span>detail</span></label> */
+label.option {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 14px; align-items: center; align-content: center;
+  min-height: 66px; padding: 12px 18px; margin: 0;
+  background: var(--surface); border: 2px solid transparent; border-radius: 20px; color: var(--text); font-size: 17px; line-height: 24px; cursor: pointer;
+}
+label.option + label.option { margin-top: 10px; }
+label.option + :not(label.option) { margin-top: 14px; }
+.card label.option { background: var(--raised); }
+label.option:has(input:checked) { background: var(--pick); border-color: var(--ring); }
+label.option > input { grid-column: 2; grid-row: 1 / span 3; }
+label.option > :not(input) { grid-column: 1; }
+label.option > span { font-size: 15px; line-height: 21px; color: var(--muted); }
+details > summary { cursor: pointer; font-weight: 600; }
+progress, meter { width: 100%; accent-color: var(--call); }
+
+/* --- kit1 --- */
+/* Icons: <i class="icon">call</i>, any Material Symbols name (restaurant, flight, payments, check_circle…); "icon fill"
+   for a filled one. In a row (.item) an icon sits in a grey round tile, as Droid's own rows have; in a button, beside
+   the label. */
+@font-face { font-family: "Droid Icons"; src: url(/_droid/icons.woff2) format("woff2"); font-display: block; }
+.icon {
+  font-family: "Droid Icons"; font-weight: normal; font-style: normal; font-size: 24px; line-height: 1; letter-spacing: normal;
+  text-transform: none; display: inline-block; white-space: nowrap; direction: ltr; font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased; font-variation-settings: "FILL" 0, "wght" 500; vertical-align: -.22em; flex: none;
+  overflow: hidden; max-width: 1.2em;
+}
+.icon.fill { font-variation-settings: "FILL" 1, "wght" 500; }
+:is(button, .button) > .icon { font-size: 22px; vertical-align: 0; }
+.item > .icon, .tile-icon {
+  width: 40px; height: 40px; max-width: none; border-radius: 50%; background: var(--raised); color: var(--text);
+  display: inline-flex; align-items: center; justify-content: center; font-size: 22px;
+}
+.card .item > .icon { background: var(--bg); }
+.hero > .icon { font-size: 52px; max-width: none; color: var(--call); margin-bottom: 4px; }
+
+/* Pictures: <img class="photo" src="/full/path.jpg"> wide and rounded; <img class="thumb"> a small square in a row. */
+img.photo { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 22px; }
+img.thumb { width: 48px; height: 48px; border-radius: 12px; object-fit: cover; flex: none; }
+.item > img.thumb { margin: -4px 0; }
+
+/* Messages, as a chat shows them: <div class="bubbles"><p class="them">…</p><p class="me">…</p></div>. A draft the
+   owner can change: <p class="me" contenteditable>…</p> (droid.js keeps what they typed in it). */
+.bubbles { display: flex; flex-direction: column; gap: 6px; margin: 12px 0; }
+.bubbles > * { margin: 0; max-width: 84%; padding: 10px 15px; border-radius: 20px; line-height: 23px; align-self: flex-start; background: var(--surface); }
+.bubbles > .me { align-self: flex-end; background: var(--pick); color: var(--pick-text); }
+.bubbles small { display: block; color: var(--muted); font-size: 12px; }
+[contenteditable] { outline: none; cursor: text; }
+[contenteditable]:focus { box-shadow: 0 0 0 2px var(--call); }
+
+/* A label above a group: <h6>Still to do</h6> reads as a quiet heading. */
+h6 { font-size: 13px; line-height: 18px; font-weight: 600; color: var(--muted); letter-spacing: .3px; margin: 22px 0 6px; }
+
+/* What a tap is doing (droid.js): a spinner while it goes, a check when it's done. */
+:is(button, .button).droid-busy { pointer-events: none; opacity: .75; }
+:is(button, .button).droid-busy::after { content: ""; width: 16px; height: 16px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: droid-spin .7s linear infinite; }
+html.droid-done :is(button, .button).droid-busy::after { animation: none; }  /* the turn is over: nothing is going */
+:is(button, .button).droid-done::after { content: "check"; font-family: "Droid Icons"; font-size: 20px; font-feature-settings: "liga"; }
+@keyframes droid-spin { to { transform: rotate(360deg); } }
+
+/* Arriving: the page's blocks rise into place, one after another (droid.js marks them; not when the phone has
+   animations off). Only before they start do they hold their first frame: once in place nothing of the animation
+   stays, so a pinned footer is still pinned to the screen. */
+@media (prefers-reduced-motion: no-preference) {
+  .droid-rise { animation: droid-rise .32s cubic-bezier(.2, .7, .2, 1) backwards; animation-delay: calc(var(--droid-i, 0) * 40ms); }
+}
+@keyframes droid-rise { from { opacity: 0; transform: translateY(8px); } }

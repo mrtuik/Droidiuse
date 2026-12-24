@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings, Account, About, Licenses, Voice match, notes (What I know about you), notifications, voice errors.
+     Names (Droid, Dash, Claude, ChatGPT, Codex, OpenCode) stay as they are. Droid and Dash speak as "I" to the owner as "you". -->
+<resources>
+
+    <!-- Content description of the back arrow on every Droid screen -->
+    <string name="settings_back">Back</string>
+
+    <!-- ===== Settings screen ===== -->
+    <!-- Title of the Settings screen -->
+    <string name="settings_title">Settings</string>
+
+    <!-- Delete-all confirmation title. %1$d: number of chats, e.g. 12 -->
+    <plurals name="settings_delete_all_title">
+        <item quantity="one">Delete all %1$d chats?</item>
+        <item quantity="other">Delete all %1$d chats?</item>
+    </plurals>
+    <!-- Delete-all confirmation text. Droid speaks ("I", "my notes") -->
+    <string name="settings_delete_all_text">Their apps and what I remember of them go too. Your instructions and my notes stay.</string>
+    <!-- Confirm button of the delete-all dialog. Keep short -->
+    <string name="settings_delete_all_confirm">Delete all</string>
+    <!-- Small link at the bottom of Settings. Keep short -->
+    <string name="settings_delete_all_link">Delete all chats</string>
+
+    <!-- Banner at the top of Settings when a newer Droid exists. %1$s: version, e.g. 0.9.2 -->
+    <string name="settings_update_title">Droid %1$s is out</string>
+    <!-- Second line of that banner -->
+    <string name="settings_update_text">See what\'s new and get it</string>
+
+    <!-- Row title: who is signed in and which AI new chats use -->
+    <string name="settings_account">Account</string>
+    <!-- Row line under Account when the picked AI is not ready. %1$s: the AI's name, e.g. ChatGPT -->
+    <string name="settings_account_not_set_up">%1$s · not set up yet</string>
+    <!-- Name of the free AI (OpenCode without an account) as Droid calls it; a short word -->
+    <string name="settings_ai_free">Free</string>
+
+    <!-- Settings row: the notes Dash keeps. Droid speaks ("I", "you") -->
+    <string name="settings_know_title">What I know about you</string>
+    <string name="settings_know_detail">Your instructions, and what I\'ve learned</string>
+    <!-- Switch: Dash reads his answers aloud -->
+    <string name="settings_speak_title">Talk out loud</string>
+    <string name="settings_speak_detail">I read my answers when you talk to me</string>
+    <!-- Switch: a daily chat Dash starts each morning -->
+    <string name="settings_home_title">Your day from me</string>
+    <string name="settings_home_detail">A chat each morning, at the top of your list</string>
+    <!-- Switch: send the screen when the owner asks from over another app (Android assistant) -->
+    <string name="settings_screenshots_title">Send your screen</string>
+    <string name="settings_screenshots_detail">When you ask over another app</string>
+    <!-- Voice match row on Settings: title, then its line in three states -->
+    <string name="settings_voice_match_title">Voice match</string>
+    <string name="settings_voice_match_unset">Skip the fingerprint when locked</string>
+    <string name="settings_voice_match_on">On: your voice skips the fingerprint</string>
+    <string name="settings_voice_match_off">Off</string>
+    <!-- Theme row and its three options (keep each very short) -->
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_phone">Phone</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <!-- Settings row: the language Droid is in (its line is the language's own name) -->
+    <string name="settings_language_title">Language</string>
+    <!-- Setup row on Settings and its line (two states) -->
+    <string name="settings_setup_title">Setup and updates</string>
+    <!-- Under "Setup and updates" when the speech-to-text model needs an update (a newer one, or Droid's language changed) -->
+    <string name="settings_setup_update_speech">Speech-to-text needs an update</string>
+    <string name="settings_setup_detail">Access, speech, updates</string>
+    <!-- Footer link on Settings that opens About. %1$s: version, e.g. 0.9.2 -->
+    <string name="settings_about_link">Droid %1$s · About</string>
+
+    <!-- ===== Account screen ===== -->
+    <string name="settings_account_title">Account</string>
+    <!-- Account headline lines. %1$s: plan, e.g. Claude Max -->
+    <string name="settings_account_signed_in_plan">Signed in to %1$s</string>
+    <string name="settings_account_signed_in">Signed in</string>
+    <string name="settings_account_signed_in_claude">Signed in to Claude</string>
+    <string name="settings_account_free_ai">Free AI</string>
+    <string name="settings_account_no_account_needed">No account needed</string>
+    <string name="settings_account_not_signed_in">Not signed in</string>
+    <!-- Section label above the list of AIs to pick from -->
+    <string name="settings_ai_for_new_chats">AI for new chats</string>
+    <!-- Line under Claude in the list. %1$s: plan, e.g. Max -->
+    <string name="settings_ai_claude_plan">Your %1$s plan</string>
+    <string name="settings_ai_claude_account">Your Claude account</string>
+    <string name="settings_ai_not_set_up">Not set up yet</string>
+    <string name="settings_ai_ready">Ready</string>
+    <string name="settings_ai_chatgpt_not_set_up">Not set up yet: your ChatGPT account, free or paid</string>
+    <string name="settings_ai_free_not_set_up">Not set up yet: no account, simple jobs only</string>
+    <!-- Section label above the model choice (Smartest / Balanced / Fastest) -->
+    <string name="settings_how_hard">How hard it thinks</string>
+    <!-- %1$s: the picked model's description, e.g. "Opus, for hard tasks" (no final full stop). Every chat, old or new, uses the picked model from its next message on. -->
+    <string name="settings_model_next_message">%1$s. Every chat uses it from its next message.</string>
+    <string name="settings_other_sign_in">Other ways to sign in</string>
+    <string name="settings_other_sign_in_detail">API keys, a Console account</string>
+
+    <!-- Model row and its picker -->
+    <string name="settings_model_title">Model</string>
+    <string name="settings_model_chosen_for_you">Chosen for you</string>
+    <!-- Dialog title for typing a model name, and its confirm button (short) -->
+    <string name="settings_model_name_title">Model name</string>
+    <string name="settings_model_name_use">Use</string>
+    <!-- Last choice in the model menu: type your own -->
+    <string name="settings_model_other">Other…</string>
+    <!-- Hint under "Other…" for OpenCode; keep the example as is -->
+    <string name="settings_model_other_opencode">provider/model, e.g. anthropic/claude-sonnet-4-5</string>
+    <string name="settings_model_other_codex">A model name Codex accepts</string>
+
+    <!-- ===== About and Licenses ===== -->
+    <string name="settings_about_title">About</string>
+    <!-- Headline on the About screen. %1$s: version, e.g. 0.9.2 -->
+    <string name="settings_about_headline">Droid %1$s</string>
+    <string name="settings_licenses_title">Licenses</string>
+    <string name="settings_licenses_detail">Their full texts</string>
+
+    <!-- ===== Voice match screen ===== -->
+    <string name="settings_vm_title">Voice match</string>
+    <string name="settings_vm_intro">Talk to Droid from the lock screen without touching the phone. When a request sounds like you, it goes straight through; otherwise Droid asks for your fingerprint as usual.</string>
+    <string name="settings_vm_speech_title">Speech models</string>
+    <string name="settings_vm_speech_detail">Voice match listens with them; install them first</string>
+    <string name="settings_vm_model_title">Voice match model</string>
+    <!-- %1$d: download size in megabytes, e.g. 38 -->
+    <string name="settings_vm_model_detail">%1$d MB, runs on the phone</string>
+    <!-- Button, short -->
+    <string name="settings_vm_download">Download</string>
+    <!-- Enrollment card: %1$d: sentence number, %2$d: how many sentences -->
+    <string name="settings_vm_read_aloud">Read this aloud · %1$d of %2$d</string>
+    <string name="settings_vm_making">Making your voiceprint…</string>
+    <!-- Button, short -->
+    <string name="settings_vm_cancel">Cancel</string>
+    <string name="settings_vm_say_anything">Say anything</string>
+    <string name="settings_vm_too_short_to_tell">Too short to tell. Say a whole sentence.</string>
+    <!-- %1$s: a similarity score such as 0.62 -->
+    <string name="settings_vm_matches">Matches your voice · %1$s</string>
+    <!-- %1$s: the score, %2$s: the score needed, e.g. 0.41 and 0.50 -->
+    <string name="settings_vm_no_match">Doesn\'t match · %1$s, needs %2$s</string>
+    <!-- Button, short -->
+    <string name="settings_vm_done">Done</string>
+    <!-- %1$d: how many sentences, e.g. 6 -->
+    <plurals name="settings_vm_set_up_detail">
+        <item quantity="one">Read %1$d short sentences aloud, somewhere quiet</item>
+        <item quantity="other">Read %1$d short sentences aloud, somewhere quiet</item>
+    </plurals>
+    <string name="settings_vm_set_up_title">Set up your voice</string>
+    <string name="settings_vm_lock_title">On the lock screen</string>
+    <string name="settings_vm_lock_detail">Requests in your voice skip the fingerprint</string>
+    <string name="settings_vm_try_title">Try it</string>
+    <string name="settings_vm_try_detail">See how well it recognizes you</string>
+    <string name="settings_vm_again_title">Set up again</string>
+    <string name="settings_vm_again_detail">Record your voice again</string>
+    <string name="settings_vm_delete_row">Delete voiceprint</string>
+    <string name="settings_vm_delete_title">Delete your voiceprint?</string>
+    <string name="settings_vm_delete_text">Voice match turns off, and requests from the lock screen need your fingerprint again.</string>
+    <!-- Confirm button, short -->
+    <string name="settings_vm_delete_confirm">Delete</string>
+    <!-- %1$d: number of misses, e.g. 3 -->
+    <plurals name="settings_vm_paused">
+        <item quantity="one">Paused after %1$d misses in a row. It comes back the next time you unlock the phone.</item>
+        <item quantity="other">Paused after %1$d misses in a row. It comes back the next time you unlock the phone.</item>
+    </plurals>
+    <string name="settings_vm_checks_label">What it checks</string>
+    <!-- %1$d: number of misses, e.g. 3 -->
+    <plurals name="settings_vm_checks_text">
+        <item quantity="one">Voice match checks that a voice sounds like yours, not that you\'re the one speaking. A recording or an AI copy of your voice can get through, and whoever it lets through can have Droid do anything it can do on this phone. After %1$d misses in a row it pauses until you next unlock. Your voiceprint stays on the phone.</item>
+        <item quantity="other">Voice match checks that a voice sounds like yours, not that you\'re the one speaking. A recording or an AI copy of your voice can get through, and whoever it lets through can have Droid do anything it can do on this phone. After %1$d misses in a row it pauses until you next unlock. Your voiceprint stays on the phone.</item>
+    </plurals>
+    <!-- Under the mic button -->
+    <string name="settings_vm_listening">Listening…</string>
+    <string name="settings_vm_tap_mic">Tap the mic</string>
+    <!-- Content descriptions of the mic button: while listening, and while idle -->
+    <string name="settings_vm_mic_done">Done</string>
+    <string name="settings_vm_mic_speak">Speak</string>
+    <!-- Notes shown after recording -->
+    <string name="settings_vm_didnt_catch">Didn\'t catch that. Tap the mic to try again.</string>
+    <string name="settings_vm_short_recording">That was short. Tap the mic and read the whole sentence.</string>
+    <string name="settings_vm_made_failed">Couldn\'t make the voiceprint. Try again.</string>
+    <string name="settings_vm_saved_on">Voice match is on.</string>
+    <string name="settings_vm_saved_off">Your voiceprint is saved; voice match is off.</string>
+    <!-- %1$s: one of the two sentences above (voice match is on, or off) -->
+    <string name="settings_vm_saved_odd">%1$s One recording sounded different from the rest; if it often misses you, set it up again somewhere quiet.</string>
+
+    <!-- Sentences the owner reads aloud to enroll their voice. Droid's speech model hears English, so keep each one
+         natural to say, about the same length, with a spread of sounds. -->
+    <string name="settings_vm_sentence_1">Hey Droid, what\'s on my calendar for tomorrow morning?</string>
+    <string name="settings_vm_sentence_2">Send a message to Sam saying I\'ll be there in ten minutes.</string>
+    <string name="settings_vm_sentence_3">Set a timer for twenty-five minutes and turn on do not disturb.</string>
+    <string name="settings_vm_sentence_4">Play something quiet and turn the volume down a little.</string>
+    <string name="settings_vm_sentence_5">Remind me to call the pharmacy when I get home tonight.</string>
+    <string name="settings_vm_sentence_6">Find the email about my flight and check the hotel booking.</string>
+
+    <!-- ===== What I know about you (notes) ===== -->
+    <string name="settings_know_screen_title">What I know about you</string>
+    <string name="settings_know_told_label">What you told me</string>
+    <string name="settings_know_told_empty">Nothing yet. Tell me about yourself, the people and apps you use, and how you like things done.</string>
+    <string name="settings_know_told_hint">I read this before every task. Tap to change it.</string>
+    <string name="settings_know_learned_label">What I\'ve learned</string>
+    <string name="settings_know_learned_empty">Nothing yet. I keep notes myself as I work, and they show up here.</string>
+    <string name="settings_know_read_failed">Could not read what I know</string>
+
+    <!-- Editor of one text. Buttons: keep short -->
+    <string name="settings_doc_save">Save</string>
+    <string name="settings_doc_delete">Delete</string>
+    <string name="settings_doc_discard_title">Discard changes?</string>
+    <string name="settings_doc_discard_confirm">Discard</string>
+    <string name="settings_doc_keep_editing">Keep editing</string>
+    <string name="settings_doc_forget_title">Forget this note?</string>
+    <!-- %1$s: the note's title, e.g. Sam's birthday -->
+    <string name="settings_doc_forget_text">I won\'t remember “%1$s” any more.</string>
+    <string name="settings_doc_forget_confirm">Forget it</string>
+    <!-- Errors. %1$s is what failed: "the instructions" (the resource below) or a note's title -->
+    <string name="settings_doc_read_failed">Could not read %1$s</string>
+    <string name="settings_doc_delete_failed">Could not delete %1$s</string>
+    <string name="settings_doc_save_failed">Could not save</string>
+    <string name="settings_doc_delete_failed_plain">Could not delete</string>
+    <!-- Name put into the sentences above: the owner's instructions text -->
+    <string name="settings_doc_the_instructions">the instructions</string>
+
+    <!-- ===== Notifications ===== -->
+    <!-- Channel names, shown in Android's notification settings -->
+    <string name="settings_channel_from_droid">From Droid</string>
+    <string name="settings_channel_from_droid_quiet">From Droid, quietly</string>
+    <string name="settings_channel_from_droid_urgent">From Droid, urgent</string>
+    <string name="settings_channel_running">Running chats</string>
+    <string name="settings_channel_done">Finished chats</string>
+    <!-- Notification buttons, keep short -->
+    <string name="settings_notify_reply">Reply</string>
+    <string name="settings_notify_stop">Stop</string>
+    <string name="settings_notify_close">Close</string>
+    <!-- Subtext of the running-chat notification when Droid waits on the owner -->
+    <string name="settings_notify_your_turn">Your turn</string>
+    <string name="settings_notify_waiting">Droid is waiting for your answer</string>
+    <string name="settings_notify_working">Working…</string>
+    <!-- Text while Droid holds its hidden screen open: with a countdown, and without -->
+    <string name="settings_notify_holding_timed">Keeping my screen open for your reply, or for you to do it yourself</string>
+    <string name="settings_notify_holding">Keeping my screen open while it\'s yours</string>
+    <string name="settings_notify_finishing">Finishing up…</string>
+    <string name="settings_notify_done">Done</string>
+
+    <!-- ===== Voice errors and hints (toasts and notes) ===== -->
+    <!-- "Settings → Setup": use the names of Droid's own Settings and Setup screens -->
+    <string name="settings_voice_not_installed">Set up voice in Droid: Settings → Setup</string>
+    <string name="settings_voice_not_ready">Voice isn\'t ready</string>
+    <string name="settings_voice_mic_busy">The microphone is busy</string>
+    <string name="settings_voice_failed">Voice input failed</string>
+    <string name="settings_voice_cant_transcribe">Couldn\'t transcribe that</string>
+    <!-- Toast when Android refuses a permission. Quotes Android's labels, joined by arrows: Settings, Apps, Permissions -->
+    <string name="settings_permission_mic">Droid needs the microphone for this. Allow it in Android\'s Settings → Apps → Droid → Permissions</string>
+    <string name="settings_permission_camera">Droid needs the camera for this. Allow it in Android\'s Settings → Apps → Droid → Permissions</string>
+    <string name="settings_permission_other">Droid needs this permission for this. Allow it in Android\'s Settings → Apps → Droid → Permissions</string>
+
+    <!-- A new chat's title when its first message has no words (kept with the chat) -->
+    <string name="settings_new_chat_title">New chat</string>
+    <string name="settings_share_title">Share Droid</string>
+    <string name="settings_share_detail">Send a friend the link</string>
+    <string name="settings_share_text">Droid uses the apps on your Android phone for you. Free and open source: https://getdroid.app/?ref=share</string>
+</resources>

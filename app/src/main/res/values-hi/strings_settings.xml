@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_back">वापस जाएं</string>
+
+    <string name="settings_title">सेटिंग</string>
+
+    <plurals name="settings_delete_all_title">
+        <item quantity="one">सभी %1$d चैट मिटाएं?</item>
+        <item quantity="other">सभी %1$d चैट मिटाएं?</item>
+    </plurals>
+    <string name="settings_delete_all_text">उनके ऐप और उनके बारे में मुझे जो याद है, वह भी मिट जाएगा. आपके निर्देश और मेरे नोट्स बने रहेंगे.</string>
+    <string name="settings_delete_all_confirm">सभी मिटाएं</string>
+    <string name="settings_delete_all_link">सभी चैट मिटाएं</string>
+
+    <string name="settings_update_title">Droid %1$s आ गया है</string>
+    <string name="settings_update_text">देखें कि नया क्या है और इसे पाएं</string>
+
+    <string name="settings_account">खाता</string>
+    <string name="settings_account_not_set_up">%1$s · अभी सेट अप नहीं है</string>
+    <string name="settings_ai_free">फ़्री</string>
+
+    <string name="settings_know_title">मैं आपके बारे में क्या जानता हूं</string>
+    <string name="settings_know_detail">आपके निर्देश, और जो मैंने सीखा है</string>
+    <string name="settings_speak_title">बोलकर सुनाएं</string>
+    <string name="settings_speak_detail">आप बोलकर पूछें, तो मैं अपने जवाब पढ़कर सुनाता हूं</string>
+    <string name="settings_home_title">मेरी ओर से आपका दिन</string>
+    <string name="settings_home_detail">हर सुबह एक चैट, आपकी सूची में सबसे ऊपर</string>
+    <string name="settings_screenshots_title">अपनी स्क्रीन भेजें</string>
+    <string name="settings_screenshots_detail">जब आप किसी दूसरे ऐप के ऊपर से पूछें</string>
+    <string name="settings_voice_match_title">वॉइस मैच</string>
+    <string name="settings_voice_match_unset">लॉक होने पर फ़िंगरप्रिंट के बिना</string>
+    <string name="settings_voice_match_on">चालू: आपकी आवाज़ से फ़िंगरप्रिंट की ज़रूरत नहीं</string>
+    <string name="settings_voice_match_off">बंद</string>
+    <string name="settings_theme_title">थीम</string>
+    <string name="settings_theme_phone">सिस्टम</string>
+    <string name="settings_theme_light">लाइट</string>
+    <string name="settings_theme_dark">डार्क</string>
+    <string name="settings_language_title">भाषा</string>
+    <string name="settings_setup_title">सेटअप और अपडेट</string>
+    <string name="settings_setup_update_speech">स्पीच-टू-टेक्स्ट को अपडेट करना ज़रूरी है</string>
+    <string name="settings_setup_detail">ऐक्सेस, आवाज़, अपडेट</string>
+    <string name="settings_about_link">Droid %1$s · जानकारी</string>
+
+    <string name="settings_account_title">खाता</string>
+    <string name="settings_account_signed_in_plan">%1$s से साइन इन है</string>
+    <string name="settings_account_signed_in">साइन इन है</string>
+    <string name="settings_account_signed_in_claude">Claude में साइन इन है</string>
+    <string name="settings_account_free_ai">फ़्री AI</string>
+    <string name="settings_account_no_account_needed">खाते की ज़रूरत नहीं</string>
+    <string name="settings_account_not_signed_in">साइन इन नहीं है</string>
+    <string name="settings_ai_for_new_chats">नई चैट के लिए AI</string>
+    <string name="settings_ai_claude_plan">आपका %1$s प्लान</string>
+    <string name="settings_ai_claude_account">आपका Claude खाता</string>
+    <string name="settings_ai_not_set_up">अभी सेट अप नहीं है</string>
+    <string name="settings_ai_ready">तैयार है</string>
+    <string name="settings_ai_chatgpt_not_set_up">अभी सेट अप नहीं है: आपका ChatGPT खाता, फ़्री या पेड</string>
+    <string name="settings_ai_free_not_set_up">अभी सेट अप नहीं है: खाते की ज़रूरत नहीं, सिर्फ़ आसान काम</string>
+    <string name="settings_how_hard">कितनी गहराई से सोचे</string>
+    <string name="settings_model_next_message">%1$s. हर चैट अपने अगले मैसेज से इसे इस्तेमाल करती है.</string>
+    <string name="settings_other_sign_in">साइन इन करने के दूसरे तरीके</string>
+    <string name="settings_other_sign_in_detail">API कुंजियां, Console खाता</string>
+
+    <string name="settings_model_title">मॉडल</string>
+    <string name="settings_model_chosen_for_you">आपके लिए चुना गया</string>
+    <string name="settings_model_name_title">मॉडल का नाम</string>
+    <string name="settings_model_name_use">इस्तेमाल करें</string>
+    <string name="settings_model_other">अन्य…</string>
+    <string name="settings_model_other_opencode">प्रोवाइडर/मॉडल, जैसे anthropic/claude-sonnet-4-5</string>
+    <string name="settings_model_other_codex">कोई ऐसा मॉडल नाम जो Codex में चलता हो</string>
+
+    <string name="settings_about_title">जानकारी</string>
+    <string name="settings_about_headline">Droid %1$s</string>
+    <string name="settings_licenses_title">लाइसेंस</string>
+    <string name="settings_licenses_detail">उनके पूरे टेक्स्ट</string>
+
+    <string name="settings_vm_title">वॉइस मैच</string>
+    <string name="settings_vm_intro">फ़ोन को छुए बिना लॉक स्क्रीन से Droid से बात करें. अनुरोध आपकी आवाज़ जैसा लगे, तो वह सीधे आगे बढ़ जाता है; वरना Droid हमेशा की तरह आपका फ़िंगरप्रिंट मांगता है.</string>
+    <string name="settings_vm_speech_title">स्पीच मॉडल</string>
+    <string name="settings_vm_speech_detail">वॉइस मैच इन्हीं से सुनता है; पहले इन्हें इंस्टॉल करें</string>
+    <string name="settings_vm_model_title">वॉइस मैच मॉडल</string>
+    <string name="settings_vm_model_detail">%1$d MB, फ़ोन पर ही चलता है</string>
+    <string name="settings_vm_download">डाउनलोड</string>
+    <string name="settings_vm_read_aloud">इसे बोलकर पढ़ें · %2$d में से %1$d</string>
+    <string name="settings_vm_making">आपकी आवाज़ का सैंपल बन रहा है…</string>
+    <string name="settings_vm_cancel">रद्द करें</string>
+    <string name="settings_vm_say_anything">कुछ भी बोलें</string>
+    <string name="settings_vm_too_short_to_tell">इतने से पता नहीं चला. पूरा वाक्य बोलें.</string>
+    <string name="settings_vm_matches">आपकी आवाज़ से मेल खाती है · %1$s</string>
+    <string name="settings_vm_no_match">मेल नहीं खाती · %1$s, चाहिए %2$s</string>
+    <string name="settings_vm_done">हो गया</string>
+    <plurals name="settings_vm_set_up_detail">
+        <item quantity="one">किसी शांत जगह पर %1$d छोटा वाक्य बोलकर पढ़ें</item>
+        <item quantity="other">किसी शांत जगह पर %1$d छोटे वाक्य बोलकर पढ़ें</item>
+    </plurals>
+    <string name="settings_vm_set_up_title">अपनी आवाज़ सेट अप करें</string>
+    <string name="settings_vm_lock_title">लॉक स्क्रीन पर</string>
+    <string name="settings_vm_lock_detail">आपकी आवाज़ में किए गए अनुरोधों के लिए फ़िंगरप्रिंट नहीं चाहिए</string>
+    <string name="settings_vm_try_title">आज़माएं</string>
+    <string name="settings_vm_try_detail">देखें कि यह आपको कितनी अच्छी तरह पहचानता है</string>
+    <string name="settings_vm_again_title">फिर से सेट अप करें</string>
+    <string name="settings_vm_again_detail">अपनी आवाज़ फिर से रिकॉर्ड करें</string>
+    <string name="settings_vm_delete_row">आवाज़ का सैंपल मिटाएं</string>
+    <string name="settings_vm_delete_title">अपनी आवाज़ का सैंपल मिटाएं?</string>
+    <string name="settings_vm_delete_text">वॉइस मैच बंद हो जाएगा, और लॉक स्क्रीन से किए गए अनुरोधों के लिए फिर से फ़िंगरप्रिंट चाहिए होगा.</string>
+    <string name="settings_vm_delete_confirm">मिटाएं</string>
+    <plurals name="settings_vm_paused">
+        <item quantity="one">लगातार %1$d बार मेल न खाने पर इसे रोक दिया गया. अगली बार फ़ोन अनलॉक होने पर यह फिर चालू हो जाएगा.</item>
+        <item quantity="other">लगातार %1$d बार मेल न खाने पर इसे रोक दिया गया. अगली बार फ़ोन अनलॉक होने पर यह फिर चालू हो जाएगा.</item>
+    </plurals>
+    <string name="settings_vm_checks_label">यह क्या जांचता है</string>
+    <plurals name="settings_vm_checks_text">
+        <item quantity="one">वॉइस मैच सिर्फ़ यह जांचता है कि आवाज़ आपकी आवाज़ जैसी लगती है या नहीं, यह नहीं कि असल में बोल कौन रहा है. आपकी आवाज़ की रिकॉर्डिंग या AI से बनी नकल भी पास हो सकती है, और जो भी इससे आगे निकल गया, वह Droid से इस फ़ोन पर वह सब करवा सकता है जो Droid कर सकता है. लगातार %1$d बार मेल न खाने पर यह अगली बार अनलॉक होने तक रुक जाता है. आपकी आवाज़ का सैंपल फ़ोन पर ही रहता है.</item>
+        <item quantity="other">वॉइस मैच सिर्फ़ यह जांचता है कि आवाज़ आपकी आवाज़ जैसी लगती है या नहीं, यह नहीं कि असल में बोल कौन रहा है. आपकी आवाज़ की रिकॉर्डिंग या AI से बनी नकल भी पास हो सकती है, और जो भी इससे आगे निकल गया, वह Droid से इस फ़ोन पर वह सब करवा सकता है जो Droid कर सकता है. लगातार %1$d बार मेल न खाने पर यह अगली बार अनलॉक होने तक रुक जाता है. आपकी आवाज़ का सैंपल फ़ोन पर ही रहता है.</item>
+    </plurals>
+    <string name="settings_vm_listening">सुन रहा हूं…</string>
+    <string name="settings_vm_tap_mic">माइक पर टैप करें</string>
+    <string name="settings_vm_mic_done">हो गया</string>
+    <string name="settings_vm_mic_speak">बोलें</string>
+    <string name="settings_vm_didnt_catch">सुनाई नहीं दिया. फिर से कोशिश करने के लिए माइक पर टैप करें.</string>
+    <string name="settings_vm_short_recording">यह बहुत छोटा था. माइक पर टैप करें और पूरा वाक्य पढ़ें.</string>
+    <string name="settings_vm_made_failed">आवाज़ का सैंपल नहीं बन सका. फिर से कोशिश करें.</string>
+    <string name="settings_vm_saved_on">वॉइस मैच चालू है.</string>
+    <string name="settings_vm_saved_off">आपकी आवाज़ का सैंपल सेव हो गया है; वॉइस मैच बंद है.</string>
+    <string name="settings_vm_saved_odd">%1$s एक रिकॉर्डिंग बाकियों से अलग लगी; अगर यह अक्सर आपको नहीं पहचानता, तो किसी शांत जगह पर इसे फिर से सेट अप करें.</string>
+
+    <string name="settings_vm_sentence_1">Hey Droid, कल सुबह मेरे कैलेंडर में क्या-क्या है?</string>
+    <string name="settings_vm_sentence_2">Sam को मैसेज भेजो कि मुझे वहां पहुंचने में दस मिनट लगेंगे.</string>
+    <string name="settings_vm_sentence_3">पच्चीस मिनट का टाइमर लगाओ और ‘परेशान न करें’ मोड चालू करो.</string>
+    <string name="settings_vm_sentence_4">कोई धीमा-सा गाना चलाओ और आवाज़ थोड़ी कम कर दो.</string>
+    <string name="settings_vm_sentence_5">आज रात घर पहुंचने पर मुझे केमिस्ट को फ़ोन करने की याद दिलाना.</string>
+    <string name="settings_vm_sentence_6">मेरी फ़्लाइट वाला ईमेल ढूंढो और होटल की बुकिंग चेक करो.</string>
+
+    <string name="settings_know_screen_title">मैं आपके बारे में क्या जानता हूं</string>
+    <string name="settings_know_told_label">जो आपने मुझे बताया</string>
+    <string name="settings_know_told_empty">अभी कुछ नहीं. मुझे अपने बारे में, अपने करीबी लोगों और अपने ऐप के बारे में बताएं, और यह भी कि आपको काम किस तरह पसंद है.</string>
+    <string name="settings_know_told_hint">हर काम से पहले मैं इसे पढ़ता हूं. बदलने के लिए टैप करें.</string>
+    <string name="settings_know_learned_label">जो मैंने सीखा</string>
+    <string name="settings_know_learned_empty">अभी कुछ नहीं. काम करते हुए मैं खुद नोट्स बनाता हूं, और वे यहां दिखते हैं.</string>
+    <string name="settings_know_read_failed">मुझे जो पता है, वह पढ़ा नहीं जा सका</string>
+
+    <string name="settings_doc_save">सेव करें</string>
+    <string name="settings_doc_delete">मिटाएं</string>
+    <string name="settings_doc_discard_title">बदलाव हटाएं?</string>
+    <string name="settings_doc_discard_confirm">हटाएं</string>
+    <string name="settings_doc_keep_editing">बदलाव करते रहें</string>
+    <string name="settings_doc_forget_title">यह नोट भूल जाऊं?</string>
+    <string name="settings_doc_forget_text">मैं “%1$s” को अब याद नहीं रखूंगा.</string>
+    <string name="settings_doc_forget_confirm">भूल जाएं</string>
+    <string name="settings_doc_read_failed">%1$s को पढ़ा नहीं जा सका</string>
+    <string name="settings_doc_delete_failed">%1$s को मिटाया नहीं जा सका</string>
+    <string name="settings_doc_save_failed">सेव नहीं हो सका</string>
+    <string name="settings_doc_delete_failed_plain">मिटाया नहीं जा सका</string>
+    <string name="settings_doc_the_instructions">निर्देशों</string>
+
+    <string name="settings_channel_from_droid">Droid से</string>
+    <string name="settings_channel_from_droid_quiet">Droid से, बिना आवाज़ के</string>
+    <string name="settings_channel_from_droid_urgent">Droid से, ज़रूरी</string>
+    <string name="settings_channel_running">चल रही चैट</string>
+    <string name="settings_channel_done">पूरी हो चुकी चैट</string>
+    <string name="settings_notify_reply">जवाब दें</string>
+    <string name="settings_notify_stop">रोकें</string>
+    <string name="settings_notify_close">बंद करें</string>
+    <string name="settings_notify_your_turn">आपकी बारी</string>
+    <string name="settings_notify_waiting">Droid आपके जवाब का इंतज़ार कर रहा है</string>
+    <string name="settings_notify_working">काम चल रहा है…</string>
+    <string name="settings_notify_holding_timed">मैं अपनी स्क्रीन खुली रख रहा हूं, ताकि आप जवाब दे सकें या यह काम खुद कर सकें</string>
+    <string name="settings_notify_holding">जब तक मेरी स्क्रीन आपके हाथ में है, मैं उसे खुली रख रहा हूं</string>
+    <string name="settings_notify_finishing">काम पूरा हो रहा है…</string>
+    <string name="settings_notify_done">हो गया</string>
+
+    <string name="settings_voice_not_installed">Droid में आवाज़ सेट अप करें: सेटिंग → सेटअप</string>
+    <string name="settings_voice_not_ready">आवाज़ अभी तैयार नहीं है</string>
+    <string name="settings_voice_mic_busy">माइक्रोफ़ोन अभी किसी और काम में लगा है</string>
+    <string name="settings_voice_failed">बोलकर इनपुट नहीं हो सका</string>
+    <string name="settings_voice_cant_transcribe">इसे टेक्स्ट में नहीं बदला जा सका</string>
+    <string name="settings_permission_mic">इसके लिए Droid को माइक्रोफ़ोन चाहिए. Android की सेटिंग → ऐप्लिकेशन → Droid → अनुमतियां में जाकर इसकी अनुमति दें</string>
+    <string name="settings_permission_camera">इसके लिए Droid को कैमरा चाहिए. Android की सेटिंग → ऐप्लिकेशन → Droid → अनुमतियां में जाकर इसकी अनुमति दें</string>
+    <string name="settings_permission_other">इसके लिए Droid को यह अनुमति चाहिए. Android की सेटिंग → ऐप्लिकेशन → Droid → अनुमतियां में जाकर इसे चालू करें</string>
+
+    <string name="settings_new_chat_title">नई चैट</string>
+    <string name="settings_share_title">Droid शेयर करें</string>
+    <string name="settings_share_detail">किसी दोस्त को लिंक भेजें</string>
+    <string name="settings_share_text">Droid आपके Android फ़ोन के ऐप्स आपके लिए चलाता है। मुफ़्त और ओपन सोर्स: https://getdroid.app/?ref=share</string>
+</resources>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_back">返回</string>
+
+    <string name="settings_title">设置</string>
+
+    <plurals name="settings_delete_all_title">
+        <item quantity="other">要删除全部 %1$d 个对话吗？</item>
+    </plurals>
+    <string name="settings_delete_all_text">其中的应用以及我对它们的记忆也会一并删除。您的指令和我的笔记会保留。</string>
+    <string name="settings_delete_all_confirm">全部删除</string>
+    <string name="settings_delete_all_link">删除所有对话</string>
+
+    <string name="settings_update_title">Droid %1$s 已推出</string>
+    <string name="settings_update_text">查看新功能并获取更新</string>
+
+    <string name="settings_account">账号</string>
+    <string name="settings_account_not_set_up">%1$s · 尚未设置</string>
+    <string name="settings_ai_free">免费</string>
+
+    <string name="settings_know_title">我对您的了解</string>
+    <string name="settings_know_detail">您的指令，以及我了解到的内容</string>
+    <string name="settings_speak_title">朗读回答</string>
+    <string name="settings_speak_detail">您对我说话时，我会把回答读出来</string>
+    <string name="settings_home_title">我为您准备的今日简报</string>
+    <string name="settings_home_detail">每天早上一个对话，显示在列表顶部</string>
+    <string name="settings_screenshots_title">发送屏幕内容</string>
+    <string name="settings_screenshots_detail">在其他应用上方提问时</string>
+    <string name="settings_voice_match_title">声纹验证</string>
+    <string name="settings_voice_match_unset">锁屏时无需指纹</string>
+    <string name="settings_voice_match_on">已开启：凭您的声音即可跳过指纹</string>
+    <string name="settings_voice_match_off">已关闭</string>
+    <string name="settings_theme_title">主题</string>
+    <string name="settings_theme_phone">跟随系统</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_language_title">语言</string>
+    <string name="settings_setup_title">配置与更新</string>
+    <string name="settings_setup_update_speech">语音转文字需要更新</string>
+    <string name="settings_setup_detail">访问权限、语音、更新</string>
+    <string name="settings_about_link">Droid %1$s · 关于</string>
+
+    <string name="settings_account_title">账号</string>
+    <string name="settings_account_signed_in_plan">已登录 %1$s</string>
+    <string name="settings_account_signed_in">已登录</string>
+    <string name="settings_account_signed_in_claude">已登录 Claude</string>
+    <string name="settings_account_free_ai">免费 AI</string>
+    <string name="settings_account_no_account_needed">无需账号</string>
+    <string name="settings_account_not_signed_in">未登录</string>
+    <string name="settings_ai_for_new_chats">新对话使用的 AI</string>
+    <string name="settings_ai_claude_plan">您的 %1$s 套餐</string>
+    <string name="settings_ai_claude_account">您的 Claude 账号</string>
+    <string name="settings_ai_not_set_up">尚未设置</string>
+    <string name="settings_ai_ready">已就绪</string>
+    <string name="settings_ai_chatgpt_not_set_up">尚未设置：使用您的 ChatGPT 账号，免费或付费均可</string>
+    <string name="settings_ai_free_not_set_up">尚未设置：无需账号，仅适合简单任务</string>
+    <string name="settings_how_hard">思考程度</string>
+    <string name="settings_model_next_message">%1$s。每个对话从下一条消息起都会使用它。</string>
+    <string name="settings_other_sign_in">其他登录方式</string>
+    <string name="settings_other_sign_in_detail">API 密钥、Console 账号</string>
+
+    <string name="settings_model_title">模型</string>
+    <string name="settings_model_chosen_for_you">已为您选择</string>
+    <string name="settings_model_name_title">模型名称</string>
+    <string name="settings_model_name_use">使用</string>
+    <string name="settings_model_other">其他…</string>
+    <string name="settings_model_other_opencode">服务商/模型，例如 anthropic/claude-sonnet-4-5</string>
+    <string name="settings_model_other_codex">Codex 支持的模型名称</string>
+
+    <string name="settings_about_title">关于</string>
+    <string name="settings_about_headline">Droid %1$s</string>
+    <string name="settings_licenses_title">许可证</string>
+    <string name="settings_licenses_detail">完整文本</string>
+
+    <string name="settings_vm_title">声纹验证</string>
+    <string name="settings_vm_intro">在锁屏状态下，无需触碰手机就能和 Droid 对话。如果请求听起来是您的声音，就会直接执行；否则 Droid 会像平常一样要求您验证指纹。</string>
+    <string name="settings_vm_speech_title">语音模型</string>
+    <string name="settings_vm_speech_detail">声纹验证需要用到它们，请先安装</string>
+    <string name="settings_vm_model_title">声纹验证模型</string>
+    <string name="settings_vm_model_detail">%1$d MB，在手机上运行</string>
+    <string name="settings_vm_download">下载</string>
+    <string name="settings_vm_read_aloud">请朗读这句话 · 第 %1$d 句，共 %2$d 句</string>
+    <string name="settings_vm_making">正在生成您的声纹…</string>
+    <string name="settings_vm_cancel">取消</string>
+    <string name="settings_vm_say_anything">随便说点什么</string>
+    <string name="settings_vm_too_short_to_tell">太短了，无法判断。请说一整句话。</string>
+    <string name="settings_vm_matches">与您的声音匹配 · %1$s</string>
+    <string name="settings_vm_no_match">不匹配 · %1$s，需要 %2$s</string>
+    <string name="settings_vm_done">完成</string>
+    <plurals name="settings_vm_set_up_detail">
+        <item quantity="other">在安静的地方朗读 %1$d 个短句</item>
+    </plurals>
+    <string name="settings_vm_set_up_title">录入您的声音</string>
+    <string name="settings_vm_lock_title">锁屏时使用</string>
+    <string name="settings_vm_lock_detail">用您的声音发出的请求无需指纹</string>
+    <string name="settings_vm_try_title">试一试</string>
+    <string name="settings_vm_try_detail">看看它能否准确认出您</string>
+    <string name="settings_vm_again_title">重新录入</string>
+    <string name="settings_vm_again_detail">重新录制您的声音</string>
+    <string name="settings_vm_delete_row">删除声纹</string>
+    <string name="settings_vm_delete_title">要删除您的声纹吗？</string>
+    <string name="settings_vm_delete_text">声纹验证将关闭，在锁屏时发出的请求将重新需要指纹。</string>
+    <string name="settings_vm_delete_confirm">删除</string>
+    <plurals name="settings_vm_paused">
+        <item quantity="other">连续 %1$d 次不匹配，已暂停。下次解锁手机后会恢复。</item>
+    </plurals>
+    <string name="settings_vm_checks_label">它检查什么</string>
+    <plurals name="settings_vm_checks_text">
+        <item quantity="other">声纹验证检查的是声音听起来像不像您，而不是说话的人是不是您。录音或 AI 模仿的您的声音都可能通过，而被放行的人可以让 Droid 做它在这部手机上能做的任何事。连续 %1$d 次不匹配后，它会暂停，直到您下次解锁。您的声纹只保存在手机上。</item>
+    </plurals>
+    <string name="settings_vm_listening">正在聆听…</string>
+    <string name="settings_vm_tap_mic">点按麦克风</string>
+    <string name="settings_vm_mic_done">完成</string>
+    <string name="settings_vm_mic_speak">说话</string>
+    <string name="settings_vm_didnt_catch">没听清。请点按麦克风重试。</string>
+    <string name="settings_vm_short_recording">录音太短了。请点按麦克风，读完整句话。</string>
+    <string name="settings_vm_made_failed">无法生成声纹。请重试。</string>
+    <string name="settings_vm_saved_on">声纹验证已开启。</string>
+    <string name="settings_vm_saved_off">您的声纹已保存；声纹验证已关闭。</string>
+    <string name="settings_vm_saved_odd">%1$s有一段录音听起来和其他的不同；如果它经常认不出您，请在安静的地方重新录入。</string>
+
+    <string name="settings_vm_sentence_1">嘿 Droid，我明天上午有什么安排？</string>
+    <string name="settings_vm_sentence_2">给小李发条消息，说我十分钟后就到。</string>
+    <string name="settings_vm_sentence_3">设一个二十五分钟的计时器，再打开勿扰模式。</string>
+    <string name="settings_vm_sentence_4">放点安静的音乐，再把音量调小一点。</string>
+    <string name="settings_vm_sentence_5">提醒我今晚到家后给药店打个电话。</string>
+    <string name="settings_vm_sentence_6">找到关于我航班的那封邮件，再查一下酒店预订。</string>
+
+    <string name="settings_know_screen_title">我对您的了解</string>
+    <string name="settings_know_told_label">您告诉我的</string>
+    <string name="settings_know_told_empty">还没有内容。告诉我一些关于您的事吧：您常联系的人、常用的应用，以及您喜欢怎样做事。</string>
+    <string name="settings_know_told_hint">每次执行任务前我都会读一遍。点按即可修改。</string>
+    <string name="settings_know_learned_label">我了解到的</string>
+    <string name="settings_know_learned_empty">还没有内容。我会在工作时自己做笔记，它们会显示在这里。</string>
+    <string name="settings_know_read_failed">无法读取我了解的内容</string>
+
+    <string name="settings_doc_save">保存</string>
+    <string name="settings_doc_delete">删除</string>
+    <string name="settings_doc_discard_title">要舍弃更改吗？</string>
+    <string name="settings_doc_discard_confirm">舍弃</string>
+    <string name="settings_doc_keep_editing">继续编辑</string>
+    <string name="settings_doc_forget_title">要忘掉这条笔记吗？</string>
+    <string name="settings_doc_forget_text">我将不再记得“%1$s”。</string>
+    <string name="settings_doc_forget_confirm">忘掉</string>
+    <string name="settings_doc_read_failed">无法读取 %1$s</string>
+    <string name="settings_doc_delete_failed">无法删除 %1$s</string>
+    <string name="settings_doc_save_failed">无法保存</string>
+    <string name="settings_doc_delete_failed_plain">无法删除</string>
+    <string name="settings_doc_the_instructions">指令</string>
+
+    <string name="settings_channel_from_droid">来自 Droid</string>
+    <string name="settings_channel_from_droid_quiet">来自 Droid（静默）</string>
+    <string name="settings_channel_from_droid_urgent">来自 Droid（紧急）</string>
+    <string name="settings_channel_running">进行中的对话</string>
+    <string name="settings_channel_done">已完成的对话</string>
+    <string name="settings_notify_reply">回复</string>
+    <string name="settings_notify_stop">停止</string>
+    <string name="settings_notify_close">关闭</string>
+    <string name="settings_notify_your_turn">轮到您了</string>
+    <string name="settings_notify_waiting">Droid 正在等您回答</string>
+    <string name="settings_notify_working">正在处理…</string>
+    <string name="settings_notify_holding_timed">我的屏幕会保持打开，等您回复或亲自操作</string>
+    <string name="settings_notify_holding">屏幕交给您期间，我会让它保持打开</string>
+    <string name="settings_notify_finishing">即将完成…</string>
+    <string name="settings_notify_done">完成</string>
+
+    <string name="settings_voice_not_installed">请在 Droid 中设置语音：设置 → 配置</string>
+    <string name="settings_voice_not_ready">语音尚未就绪</string>
+    <string name="settings_voice_mic_busy">麦克风正被占用</string>
+    <string name="settings_voice_failed">语音输入失败</string>
+    <string name="settings_voice_cant_transcribe">无法识别这段语音</string>
+    <string name="settings_permission_mic">Droid 需要使用麦克风才能执行此操作。请在 Android 的“设置”→“应用”→“Droid”→“权限”中允许。</string>
+    <string name="settings_permission_camera">Droid 需要使用相机才能执行此操作。请在 Android 的“设置”→“应用”→“Droid”→“权限”中允许。</string>
+    <string name="settings_permission_other">Droid 需要此权限才能执行此操作。请在 Android 的“设置”→“应用”→“Droid”→“权限”中允许。</string>
+
+    <string name="settings_new_chat_title">新对话</string>
+    <string name="settings_share_title">分享 Droid</string>
+    <string name="settings_share_detail">把链接发给朋友</string>
+    <string name="settings_share_text">Droid 替你使用安卓手机上的应用。免费开源： https://getdroid.app/?ref=share</string>
+</resources>

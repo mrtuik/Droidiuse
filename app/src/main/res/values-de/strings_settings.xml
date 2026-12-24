@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_back">Zurück</string>
+
+    <string name="settings_title">Einstellungen</string>
+
+    <plurals name="settings_delete_all_title">
+        <item quantity="one">%1$d Chat löschen?</item>
+        <item quantity="other">Alle %1$d Chats löschen?</item>
+    </plurals>
+    <string name="settings_delete_all_text">Die Apps der Chats und was ich mir dazu gemerkt habe, werden auch gelöscht. Deine Anweisungen und meine Notizen bleiben.</string>
+    <string name="settings_delete_all_confirm">Alle löschen</string>
+    <string name="settings_delete_all_link">Alle Chats löschen</string>
+
+    <string name="settings_update_title">Droid %1$s ist da</string>
+    <string name="settings_update_text">Neuerungen ansehen und installieren</string>
+
+    <string name="settings_account">Konto</string>
+    <string name="settings_account_not_set_up">%1$s · noch nicht eingerichtet</string>
+    <string name="settings_ai_free">Kostenlos</string>
+
+    <string name="settings_know_title">Was ich über dich weiß</string>
+    <string name="settings_know_detail">Deine Anweisungen und was ich gelernt habe</string>
+    <string name="settings_speak_title">Laut vorlesen</string>
+    <string name="settings_speak_detail">Ich lese meine Antworten vor, wenn du mit mir sprichst</string>
+    <string name="settings_home_title">Dein Tag im Überblick</string>
+    <string name="settings_home_detail">Jeden Morgen ein Chat, ganz oben in deiner Liste</string>
+    <string name="settings_screenshots_title">Deinen Bildschirm senden</string>
+    <string name="settings_screenshots_detail">Wenn du über einer anderen App fragst</string>
+    <string name="settings_voice_match_title">Stimmerkennung</string>
+    <string name="settings_voice_match_unset">Ohne Fingerabdruck, wenn gesperrt</string>
+    <string name="settings_voice_match_on">An: Deine Stimme ersetzt den Fingerabdruck</string>
+    <string name="settings_voice_match_off">Aus</string>
+    <string name="settings_theme_title">Design</string>
+    <string name="settings_theme_phone">System</string>
+    <string name="settings_theme_light">Hell</string>
+    <string name="settings_theme_dark">Dunkel</string>
+    <string name="settings_language_title">Sprache</string>
+    <string name="settings_setup_title">Einrichtung und Updates</string>
+    <string name="settings_setup_update_speech">Spracherkennung braucht ein Update</string>
+    <string name="settings_setup_detail">Zugriff, Sprachfunktionen, Updates</string>
+    <string name="settings_about_link">Droid %1$s · Info</string>
+
+    <string name="settings_account_title">Konto</string>
+    <string name="settings_account_signed_in_plan">Angemeldet mit %1$s</string>
+    <string name="settings_account_signed_in">Angemeldet</string>
+    <string name="settings_account_signed_in_claude">Bei Claude angemeldet</string>
+    <string name="settings_account_free_ai">Kostenlose KI</string>
+    <string name="settings_account_no_account_needed">Kein Konto nötig</string>
+    <string name="settings_account_not_signed_in">Nicht angemeldet</string>
+    <string name="settings_ai_for_new_chats">KI für neue Chats</string>
+    <string name="settings_ai_claude_plan">Dein %1$s-Abo</string>
+    <string name="settings_ai_claude_account">Dein Claude-Konto</string>
+    <string name="settings_ai_not_set_up">Noch nicht eingerichtet</string>
+    <string name="settings_ai_ready">Bereit</string>
+    <string name="settings_ai_chatgpt_not_set_up">Noch nicht eingerichtet: dein ChatGPT-Konto, kostenlos oder bezahlt</string>
+    <string name="settings_ai_free_not_set_up">Noch nicht eingerichtet: ohne Konto, nur einfache Aufgaben</string>
+    <string name="settings_how_hard">Wie gründlich es nachdenkt</string>
+    <string name="settings_model_next_message">%1$s. Jeder Chat nutzt es ab seiner nächsten Nachricht.</string>
+    <string name="settings_other_sign_in">Weitere Anmeldeoptionen</string>
+    <string name="settings_other_sign_in_detail">API-Schlüssel, ein Console-Konto</string>
+
+    <string name="settings_model_title">Modell</string>
+    <string name="settings_model_chosen_for_you">Für dich ausgewählt</string>
+    <string name="settings_model_name_title">Modellname</string>
+    <string name="settings_model_name_use">Übernehmen</string>
+    <string name="settings_model_other">Anderes…</string>
+    <string name="settings_model_other_opencode">anbieter/modell, z. B. anthropic/claude-sonnet-4-5</string>
+    <string name="settings_model_other_codex">Ein Modellname, den Codex akzeptiert</string>
+
+    <string name="settings_about_title">Info</string>
+    <string name="settings_about_headline">Droid %1$s</string>
+    <string name="settings_licenses_title">Lizenzen</string>
+    <string name="settings_licenses_detail">Die vollständigen Texte</string>
+
+    <string name="settings_vm_title">Stimmerkennung</string>
+    <string name="settings_vm_intro">Sprich auf dem Sperrbildschirm mit Droid, ohne das Smartphone zu berühren. Klingt eine Anfrage nach dir, geht sie direkt durch; sonst fragt Droid wie gewohnt nach deinem Fingerabdruck.</string>
+    <string name="settings_vm_speech_title">Sprachpakete</string>
+    <string name="settings_vm_speech_detail">Die Stimmerkennung hört damit zu; installiere sie zuerst</string>
+    <string name="settings_vm_model_title">Modell für Stimmerkennung</string>
+    <string name="settings_vm_model_detail">%1$d MB, läuft auf dem Smartphone</string>
+    <string name="settings_vm_download">Herunterladen</string>
+    <string name="settings_vm_read_aloud">Lies das laut vor · %1$d von %2$d</string>
+    <string name="settings_vm_making">Dein Stimmprofil wird erstellt…</string>
+    <string name="settings_vm_cancel">Abbrechen</string>
+    <string name="settings_vm_say_anything">Sag irgendwas</string>
+    <string name="settings_vm_too_short_to_tell">Zu kurz zum Erkennen. Sag einen ganzen Satz.</string>
+    <string name="settings_vm_matches">Passt zu deiner Stimme · %1$s</string>
+    <string name="settings_vm_no_match">Passt nicht · %1$s, nötig: %2$s</string>
+    <string name="settings_vm_done">Fertig</string>
+    <plurals name="settings_vm_set_up_detail">
+        <item quantity="one">Lies einen kurzen Satz laut vor, an einem ruhigen Ort</item>
+        <item quantity="other">Lies %1$d kurze Sätze laut vor, an einem ruhigen Ort</item>
+    </plurals>
+    <string name="settings_vm_set_up_title">Stimme einrichten</string>
+    <string name="settings_vm_lock_title">Auf dem Sperrbildschirm</string>
+    <string name="settings_vm_lock_detail">Anfragen mit deiner Stimme brauchen keinen Fingerabdruck</string>
+    <string name="settings_vm_try_title">Ausprobieren</string>
+    <string name="settings_vm_try_detail">Sieh, wie gut sie dich erkennt</string>
+    <string name="settings_vm_again_title">Neu einrichten</string>
+    <string name="settings_vm_again_detail">Deine Stimme neu aufnehmen</string>
+    <string name="settings_vm_delete_row">Stimmprofil löschen</string>
+    <string name="settings_vm_delete_title">Dein Stimmprofil löschen?</string>
+    <string name="settings_vm_delete_text">Die Stimmerkennung wird ausgeschaltet, und Anfragen vom Sperrbildschirm brauchen wieder deinen Fingerabdruck.</string>
+    <string name="settings_vm_delete_confirm">Löschen</string>
+    <plurals name="settings_vm_paused">
+        <item quantity="one">Pausiert nach einem Fehlversuch. Beim nächsten Entsperren ist sie wieder aktiv.</item>
+        <item quantity="other">Pausiert nach %1$d Fehlversuchen in Folge. Beim nächsten Entsperren ist sie wieder aktiv.</item>
+    </plurals>
+    <string name="settings_vm_checks_label">Was sie prüft</string>
+    <plurals name="settings_vm_checks_text">
+        <item quantity="one">Die Stimmerkennung prüft, ob eine Stimme wie deine klingt, nicht, ob wirklich du sprichst. Eine Aufnahme oder eine KI-Kopie deiner Stimme kann durchkommen, und wer durchkommt, kann Droid alles tun lassen, was Droid auf diesem Smartphone kann. Nach einem Fehlversuch pausiert sie bis zum nächsten Entsperren. Dein Stimmprofil bleibt auf dem Smartphone.</item>
+        <item quantity="other">Die Stimmerkennung prüft, ob eine Stimme wie deine klingt, nicht, ob wirklich du sprichst. Eine Aufnahme oder eine KI-Kopie deiner Stimme kann durchkommen, und wer durchkommt, kann Droid alles tun lassen, was Droid auf diesem Smartphone kann. Nach %1$d Fehlversuchen in Folge pausiert sie bis zum nächsten Entsperren. Dein Stimmprofil bleibt auf dem Smartphone.</item>
+    </plurals>
+    <string name="settings_vm_listening">Ich höre zu…</string>
+    <string name="settings_vm_tap_mic">Tippe aufs Mikrofon</string>
+    <string name="settings_vm_mic_done">Fertig</string>
+    <string name="settings_vm_mic_speak">Sprechen</string>
+    <string name="settings_vm_didnt_catch">Nicht verstanden. Tippe aufs Mikrofon, um es noch mal zu versuchen.</string>
+    <string name="settings_vm_short_recording">Das war kurz. Tippe aufs Mikrofon und lies den ganzen Satz vor.</string>
+    <string name="settings_vm_made_failed">Das Stimmprofil konnte nicht erstellt werden. Versuch es noch mal.</string>
+    <string name="settings_vm_saved_on">Die Stimmerkennung ist an.</string>
+    <string name="settings_vm_saved_off">Dein Stimmprofil ist gespeichert; die Stimmerkennung ist aus.</string>
+    <string name="settings_vm_saved_odd">%1$s Eine Aufnahme klang anders als die übrigen. Wenn sie dich oft nicht erkennt, richte sie an einem ruhigen Ort neu ein.</string>
+
+    <string name="settings_vm_sentence_1">Hey Droid, was steht morgen früh in meinem Kalender?</string>
+    <string name="settings_vm_sentence_2">Schick Sam eine Nachricht, dass ich in zehn Minuten da bin.</string>
+    <string name="settings_vm_sentence_3">Stell einen Timer auf fünfundzwanzig Minuten und schalte „Bitte nicht stören“ ein.</string>
+    <string name="settings_vm_sentence_4">Spiel etwas Ruhiges und dreh die Lautstärke etwas runter.</string>
+    <string name="settings_vm_sentence_5">Erinnere mich heute Abend zu Hause daran, die Apotheke anzurufen.</string>
+    <string name="settings_vm_sentence_6">Such die E-Mail zu meinem Flug und prüf die Hotelbuchung.</string>
+
+    <string name="settings_know_screen_title">Was ich über dich weiß</string>
+    <string name="settings_know_told_label">Was du mir gesagt hast</string>
+    <string name="settings_know_told_empty">Noch nichts. Erzähl mir von dir, den Leuten und Apps, die du nutzt, und wie du die Dinge gern hast.</string>
+    <string name="settings_know_told_hint">Ich lese das vor jeder Aufgabe. Tippe, um es zu ändern.</string>
+    <string name="settings_know_learned_label">Was ich gelernt habe</string>
+    <string name="settings_know_learned_empty">Noch nichts. Ich mache mir beim Arbeiten selbst Notizen, und die erscheinen hier.</string>
+    <string name="settings_know_read_failed">Konnte nicht lesen, was ich weiß</string>
+
+    <string name="settings_doc_save">Speichern</string>
+    <string name="settings_doc_delete">Löschen</string>
+    <string name="settings_doc_discard_title">Änderungen verwerfen?</string>
+    <string name="settings_doc_discard_confirm">Verwerfen</string>
+    <string name="settings_doc_keep_editing">Weiter bearbeiten</string>
+    <string name="settings_doc_forget_title">Diese Notiz vergessen?</string>
+    <string name="settings_doc_forget_text">Ich werde mich nicht mehr an „%1$s“ erinnern.</string>
+    <string name="settings_doc_forget_confirm">Vergessen</string>
+    <string name="settings_doc_read_failed">Konnte %1$s nicht lesen</string>
+    <string name="settings_doc_delete_failed">Konnte %1$s nicht löschen</string>
+    <string name="settings_doc_save_failed">Speichern fehlgeschlagen</string>
+    <string name="settings_doc_delete_failed_plain">Löschen fehlgeschlagen</string>
+    <string name="settings_doc_the_instructions">die Anweisungen</string>
+
+    <string name="settings_channel_from_droid">Von Droid</string>
+    <string name="settings_channel_from_droid_quiet">Von Droid, lautlos</string>
+    <string name="settings_channel_from_droid_urgent">Von Droid, dringend</string>
+    <string name="settings_channel_running">Laufende Chats</string>
+    <string name="settings_channel_done">Abgeschlossene Chats</string>
+    <string name="settings_notify_reply">Antworten</string>
+    <string name="settings_notify_stop">Stoppen</string>
+    <string name="settings_notify_close">Schließen</string>
+    <string name="settings_notify_your_turn">Du bist dran</string>
+    <string name="settings_notify_waiting">Droid wartet auf deine Antwort</string>
+    <string name="settings_notify_working">Ich arbeite…</string>
+    <string name="settings_notify_holding_timed">Ich halte meinen Bildschirm offen, für deine Antwort oder damit du es selbst machst</string>
+    <string name="settings_notify_holding">Ich halte meinen Bildschirm offen, solange du ihn nutzt</string>
+    <string name="settings_notify_finishing">Gleich fertig…</string>
+    <string name="settings_notify_done">Fertig</string>
+
+    <string name="settings_voice_not_installed">Richte die Sprachfunktionen in Droid ein: Einstellungen → Einrichtung</string>
+    <string name="settings_voice_not_ready">Sprachfunktionen sind nicht bereit</string>
+    <string name="settings_voice_mic_busy">Das Mikrofon wird gerade verwendet</string>
+    <string name="settings_voice_failed">Spracheingabe fehlgeschlagen</string>
+    <string name="settings_voice_cant_transcribe">Das konnte ich nicht erkennen</string>
+    <string name="settings_permission_mic">Droid braucht dafür das Mikrofon. Erlaube es in Android unter Einstellungen → Apps → Droid → Berechtigungen</string>
+    <string name="settings_permission_camera">Droid braucht dafür die Kamera. Erlaube sie in Android unter Einstellungen → Apps → Droid → Berechtigungen</string>
+    <string name="settings_permission_other">Droid braucht dafür diese Berechtigung. Erlaube sie in Android unter Einstellungen → Apps → Droid → Berechtigungen</string>
+
+    <string name="settings_new_chat_title">Neuer Chat</string>
+    <string name="settings_share_title">Droid teilen</string>
+    <string name="settings_share_detail">Schick jemandem den Link</string>
+    <string name="settings_share_text">Droid benutzt die Apps auf deinem Android-Handy für dich. Kostenlos und Open Source: https://getdroid.app/?ref=share</string>
+</resources>

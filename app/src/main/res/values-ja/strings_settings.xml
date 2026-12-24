@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_back">戻る</string>
+
+    <string name="settings_title">設定</string>
+
+    <plurals name="settings_delete_all_title">
+        <item quantity="other">%1$d 件のチャットをすべて削除しますか？</item>
+    </plurals>
+    <string name="settings_delete_all_text">チャットのアプリと、それについて僕が覚えていることも削除されます。あなたの指示と僕のメモは残ります。</string>
+    <string name="settings_delete_all_confirm">すべて削除</string>
+    <string name="settings_delete_all_link">すべてのチャットを削除</string>
+
+    <string name="settings_update_title">Droid %1$s が公開されました</string>
+    <string name="settings_update_text">新機能を確認して入手</string>
+
+    <string name="settings_account">アカウント</string>
+    <string name="settings_account_not_set_up">%1$s · 未設定</string>
+    <string name="settings_ai_free">無料</string>
+
+    <string name="settings_know_title">あなたについて知っていること</string>
+    <string name="settings_know_detail">あなたの指示と、僕が学んだこと</string>
+    <string name="settings_speak_title">声で答える</string>
+    <string name="settings_speak_detail">話しかけると答えを読み上げます</string>
+    <string name="settings_home_title">僕からの今日のまとめ</string>
+    <string name="settings_home_detail">毎朝、リストの一番上にチャットを用意します</string>
+    <string name="settings_screenshots_title">画面を送信</string>
+    <string name="settings_screenshots_detail">他のアプリの上で頼むとき</string>
+    <string name="settings_voice_match_title">声紋認証</string>
+    <string name="settings_voice_match_unset">ロック中に指紋認証を省略</string>
+    <string name="settings_voice_match_on">ON：あなたの声なら指紋認証は不要</string>
+    <string name="settings_voice_match_off">OFF</string>
+    <string name="settings_theme_title">テーマ</string>
+    <string name="settings_theme_phone">システム</string>
+    <string name="settings_theme_light">ライト</string>
+    <string name="settings_theme_dark">ダーク</string>
+    <string name="settings_language_title">言語</string>
+    <string name="settings_setup_title">セットアップと更新</string>
+    <string name="settings_setup_update_speech">音声文字変換の更新が必要です</string>
+    <string name="settings_setup_detail">アクセス、音声、更新</string>
+    <string name="settings_about_link">Droid %1$s · 概要</string>
+
+    <string name="settings_account_title">アカウント</string>
+    <string name="settings_account_signed_in_plan">%1$s にログイン中</string>
+    <string name="settings_account_signed_in">ログイン中</string>
+    <string name="settings_account_signed_in_claude">Claude にログイン中</string>
+    <string name="settings_account_free_ai">無料の AI</string>
+    <string name="settings_account_no_account_needed">アカウント不要</string>
+    <string name="settings_account_not_signed_in">ログインしていません</string>
+    <string name="settings_ai_for_new_chats">新しいチャットで使う AI</string>
+    <string name="settings_ai_claude_plan">%1$s プラン</string>
+    <string name="settings_ai_claude_account">あなたの Claude アカウント</string>
+    <string name="settings_ai_not_set_up">未設定</string>
+    <string name="settings_ai_ready">準備完了</string>
+    <string name="settings_ai_chatgpt_not_set_up">未設定：ChatGPT アカウント（無料・有料どちらでも可）</string>
+    <string name="settings_ai_free_not_set_up">未設定：アカウント不要、簡単な作業のみ</string>
+    <string name="settings_how_hard">思考の深さ</string>
+    <string name="settings_model_next_message">%1$s。どのチャットも次のメッセージからこれを使います。</string>
+    <string name="settings_other_sign_in">その他のログイン方法</string>
+    <string name="settings_other_sign_in_detail">API キー、Console アカウント</string>
+
+    <string name="settings_model_title">モデル</string>
+    <string name="settings_model_chosen_for_you">自動で選択</string>
+    <string name="settings_model_name_title">モデル名</string>
+    <string name="settings_model_name_use">使用</string>
+    <string name="settings_model_other">その他…</string>
+    <string name="settings_model_other_opencode">プロバイダ/モデル（例：anthropic/claude-sonnet-4-5）</string>
+    <string name="settings_model_other_codex">Codex で使えるモデル名</string>
+
+    <string name="settings_about_title">概要</string>
+    <string name="settings_about_headline">Droid %1$s</string>
+    <string name="settings_licenses_title">ライセンス</string>
+    <string name="settings_licenses_detail">全文</string>
+
+    <string name="settings_vm_title">声紋認証</string>
+    <string name="settings_vm_intro">ロック画面から、スマートフォンに触れずに Droid に話しかけられます。あなたの声だと判断されたリクエストはそのまま届き、そうでない場合は通常どおり指紋認証を求めます。</string>
+    <string name="settings_vm_speech_title">音声モデル</string>
+    <string name="settings_vm_speech_detail">声紋認証はこれで聞き取ります。先にインストールしてください</string>
+    <string name="settings_vm_model_title">声紋認証モデル</string>
+    <string name="settings_vm_model_detail">%1$d MB、スマートフォン上で動作</string>
+    <string name="settings_vm_download">ダウンロード</string>
+    <string name="settings_vm_read_aloud">読み上げてください · %1$d/%2$d</string>
+    <string name="settings_vm_making">声紋を作成しています…</string>
+    <string name="settings_vm_cancel">キャンセル</string>
+    <string name="settings_vm_say_anything">何か話してください</string>
+    <string name="settings_vm_too_short_to_tell">短すぎて判断できません。文を最後まで話してください。</string>
+    <string name="settings_vm_matches">あなたの声と一致 · %1$s</string>
+    <string name="settings_vm_no_match">一致しません · %1$s（%2$s 以上が必要）</string>
+    <string name="settings_vm_done">完了</string>
+    <plurals name="settings_vm_set_up_detail">
+        <item quantity="other">静かな場所で、短い文を %1$d つ読み上げます</item>
+    </plurals>
+    <string name="settings_vm_set_up_title">声を登録</string>
+    <string name="settings_vm_lock_title">ロック画面で使う</string>
+    <string name="settings_vm_lock_detail">あなたの声なら、指紋認証なしでリクエストできます</string>
+    <string name="settings_vm_try_title">試してみる</string>
+    <string name="settings_vm_try_detail">あなたの声をどのくらい正確に認識できるか確認します</string>
+    <string name="settings_vm_again_title">もう一度登録</string>
+    <string name="settings_vm_again_detail">声を録音し直します</string>
+    <string name="settings_vm_delete_row">声紋を削除</string>
+    <string name="settings_vm_delete_title">声紋を削除しますか？</string>
+    <string name="settings_vm_delete_text">声紋認証が OFF になり、ロック画面からのリクエストには再び指紋認証が必要になります。</string>
+    <string name="settings_vm_delete_confirm">削除</string>
+    <plurals name="settings_vm_paused">
+        <item quantity="other">%1$d 回続けて一致しなかったため、一時停止しています。次にスマートフォンのロックを解除すると再開します。</item>
+    </plurals>
+    <string name="settings_vm_checks_label">何を確認しているか</string>
+    <plurals name="settings_vm_checks_text">
+        <item quantity="other">声紋認証が確認するのは、声があなたに似ているかどうかであり、話しているのがあなた本人かどうかではありません。録音や AI で作ったあなたの声でも通ることがあり、通った人は誰でも、このスマートフォンで Droid にできることをすべて実行させられます。%1$d 回続けて一致しないと、次にロックを解除するまで一時停止します。声紋はスマートフォン内にのみ保存されます。</item>
+    </plurals>
+    <string name="settings_vm_listening">聞き取り中…</string>
+    <string name="settings_vm_tap_mic">マイクをタップ</string>
+    <string name="settings_vm_mic_done">完了</string>
+    <string name="settings_vm_mic_speak">話す</string>
+    <string name="settings_vm_didnt_catch">聞き取れませんでした。マイクをタップして、もう一度お試しください。</string>
+    <string name="settings_vm_short_recording">短すぎました。マイクをタップして、文を最後まで読み上げてください。</string>
+    <string name="settings_vm_made_failed">声紋を作成できませんでした。もう一度お試しください。</string>
+    <string name="settings_vm_saved_on">声紋認証が ON になりました。</string>
+    <string name="settings_vm_saved_off">声紋を保存しました。声紋認証は OFF です。</string>
+    <string name="settings_vm_saved_odd">%1$s録音の 1 つが他と違って聞こえました。認識されないことが多い場合は、静かな場所でもう一度登録してください。</string>
+
+    <string name="settings_vm_sentence_1">ねえ Droid、明日の朝の予定を教えて。</string>
+    <string name="settings_vm_sentence_2">佐藤さんに、あと 10 分で着くってメッセージを送って。</string>
+    <string name="settings_vm_sentence_3">二十五分のタイマーをセットして、サイレント モードをオンにして。</string>
+    <string name="settings_vm_sentence_4">何か静かな曲をかけて、音量を少し下げて。</string>
+    <string name="settings_vm_sentence_5">今夜家に着いたら、薬局に電話するようにリマインドして。</string>
+    <string name="settings_vm_sentence_6">フライトのメールを探して、ホテルの予約も確認して。</string>
+
+    <string name="settings_know_screen_title">あなたについて知っていること</string>
+    <string name="settings_know_told_label">あなたから聞いたこと</string>
+    <string name="settings_know_told_empty">まだ何もありません。あなた自身のこと、よく関わる人や使うアプリ、物事の進め方の好みを教えてください。</string>
+    <string name="settings_know_told_hint">タスクのたびに、最初にこれを読みます。タップして編集できます。</string>
+    <string name="settings_know_learned_label">僕が学んだこと</string>
+    <string name="settings_know_learned_empty">まだ何もありません。作業しながら自分でメモを取り、ここに表示します。</string>
+    <string name="settings_know_read_failed">知っていることを読み込めませんでした</string>
+
+    <string name="settings_doc_save">保存</string>
+    <string name="settings_doc_delete">削除</string>
+    <string name="settings_doc_discard_title">変更を破棄しますか？</string>
+    <string name="settings_doc_discard_confirm">破棄</string>
+    <string name="settings_doc_keep_editing">編集を続ける</string>
+    <string name="settings_doc_forget_title">このメモを忘れてもいいですか？</string>
+    <string name="settings_doc_forget_text">「%1$s」のことは忘れます。</string>
+    <string name="settings_doc_forget_confirm">忘れる</string>
+    <string name="settings_doc_read_failed">%1$s を読み込めませんでした</string>
+    <string name="settings_doc_delete_failed">%1$s を削除できませんでした</string>
+    <string name="settings_doc_save_failed">保存できませんでした</string>
+    <string name="settings_doc_delete_failed_plain">削除できませんでした</string>
+    <string name="settings_doc_the_instructions">指示</string>
+
+    <string name="settings_channel_from_droid">Droid から</string>
+    <string name="settings_channel_from_droid_quiet">Droid から（サイレント）</string>
+    <string name="settings_channel_from_droid_urgent">Droid から（緊急）</string>
+    <string name="settings_channel_running">実行中のチャット</string>
+    <string name="settings_channel_done">完了したチャット</string>
+    <string name="settings_notify_reply">返信</string>
+    <string name="settings_notify_stop">停止</string>
+    <string name="settings_notify_close">閉じる</string>
+    <string name="settings_notify_your_turn">あなたの番です</string>
+    <string name="settings_notify_waiting">Droid があなたの返事を待っています</string>
+    <string name="settings_notify_working">作業中…</string>
+    <string name="settings_notify_holding_timed">返信を待つ間、またはあなたが自分で操作できるよう、僕の画面を開いたままにしています</string>
+    <string name="settings_notify_holding">あなたが操作している間、僕の画面を開いたままにしています</string>
+    <string name="settings_notify_finishing">仕上げています…</string>
+    <string name="settings_notify_done">完了</string>
+
+    <string name="settings_voice_not_installed">Droid で音声を設定してください：設定 → セットアップ</string>
+    <string name="settings_voice_not_ready">音声の準備ができていません</string>
+    <string name="settings_voice_mic_busy">マイクは使用中です</string>
+    <string name="settings_voice_failed">音声入力に失敗しました</string>
+    <string name="settings_voice_cant_transcribe">文字に変換できませんでした</string>
+    <string name="settings_permission_mic">この操作には、Droid がマイクを使えるようにする必要があります。Android の「設定」→「アプリ」→「Droid」→「権限」で許可してください</string>
+    <string name="settings_permission_camera">この操作には、Droid がカメラを使えるようにする必要があります。Android の「設定」→「アプリ」→「Droid」→「権限」で許可してください</string>
+    <string name="settings_permission_other">この操作には、この権限が Droid に必要です。Android の「設定」→「アプリ」→「Droid」→「権限」で許可してください</string>
+
+    <string name="settings_new_chat_title">新しいチャット</string>
+    <string name="settings_share_title">Droidをシェア</string>
+    <string name="settings_share_detail">友だちにリンクを送る</string>
+    <string name="settings_share_text">DroidはAndroidスマホのアプリをあなたの代わりに使います。無料でオープンソース： https://getdroid.app/?ref=share</string>
+</resources>

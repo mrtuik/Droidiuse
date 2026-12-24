@@ -1,0 +1,12 @@
+<!-- Status bar icon: Dash peeking up from the bottom edge, as on the launcher icon, as one color, his eyes cut out with a sparkle in each. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <group>
+    <clip-path android:pathData="M0,0 H24 V22 H0 Z" />
+    <path android:pathData="M12,7.4 Q12.09,6.87 12.14,6.6 Q12.2,6.34 12.27,6.08 Q12.34,5.82 12.42,5.56 Q12.51,5.3 12.62,5.06 Q12.72,4.81 12.85,4.57 Q12.97,4.33 13.12,4.1 Q13.27,3.88 13.43,3.66 Q13.6,3.45 13.79,3.26 Q13.98,3.06 14.18,2.89 Q14.39,2.72 14.61,2.57 Q14.84,2.41 15.08,2.29 L15.32,2.17" android:strokeColor="#FFFFFF" android:strokeWidth="1.57" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M13.64,2.17 a1.68,1.68 0 1,0 3.36,0 a1.68,1.68 0 1,0 -3.36,0 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M12,6.4C17.52,6.4 22,11.24 22,17.21L22,18.43C22,23.05 17.97,26.8 13,26.8L11,26.8C6.03,26.8 2,23.05 2,18.43L2,17.21C2,11.24 6.48,6.4 12,6.4 Z M5.35,17.36 a2.75,3.64 0 1,0 5.51,0 a2.75,3.64 0 1,0 -5.51,0 Z M13.14,17.36 a2.75,3.64 0 1,0 5.51,0 a2.75,3.64 0 1,0 -5.51,0 Z" android:fillColor="#FFFFFF" android:fillType="evenOdd" />
+    <path android:pathData="M7.93,15.98 a0.99,0.99 0 1,0 1.98,0 a0.99,0.99 0 1,0 -1.98,0 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M15.73,15.98 a0.99,0.99 0 1,0 1.98,0 a0.99,0.99 0 1,0 -1.98,0 Z" android:fillColor="#FFFFFF" />
+    </group>
+</vector>

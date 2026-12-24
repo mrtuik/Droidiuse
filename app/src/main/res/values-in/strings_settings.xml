@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_back">Kembali</string>
+
+    <string name="settings_title">Setelan</string>
+
+    <plurals name="settings_delete_all_title">
+        <item quantity="other">Hapus semua %1$d chat?</item>
+    </plurals>
+    <string name="settings_delete_all_text">Aplikasi dari chat-chat itu dan apa yang saya ingat darinya juga akan terhapus. Instruksi Anda dan catatan saya tetap ada.</string>
+    <string name="settings_delete_all_confirm">Hapus semua</string>
+    <string name="settings_delete_all_link">Hapus semua chat</string>
+
+    <string name="settings_update_title">Droid %1$s sudah tersedia</string>
+    <string name="settings_update_text">Lihat yang baru, lalu update</string>
+
+    <string name="settings_account">Akun</string>
+    <string name="settings_account_not_set_up">%1$s · belum disiapkan</string>
+    <string name="settings_ai_free">Gratis</string>
+
+    <string name="settings_know_title">Yang saya ketahui tentang Anda</string>
+    <string name="settings_know_detail">Instruksi Anda, dan yang telah saya pelajari</string>
+    <string name="settings_speak_title">Bacakan jawaban</string>
+    <string name="settings_speak_detail">Saya membacakan jawaban saat Anda bicara dengan saya</string>
+    <string name="settings_home_title">Ringkasan hari Anda</string>
+    <string name="settings_home_detail">Satu chat setiap pagi, di urutan teratas daftar Anda</string>
+    <string name="settings_screenshots_title">Kirim layar Anda</string>
+    <string name="settings_screenshots_detail">Saat Anda bertanya dari aplikasi lain</string>
+    <string name="settings_voice_match_title">Pencocokan suara</string>
+    <string name="settings_voice_match_unset">Tanpa sidik jari saat terkunci</string>
+    <string name="settings_voice_match_on">Aktif: suara Anda menggantikan sidik jari</string>
+    <string name="settings_voice_match_off">Nonaktif</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_phone">Sistem</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_language_title">Bahasa</string>
+    <string name="settings_setup_title">Penyiapan dan update</string>
+    <string name="settings_setup_update_speech">Pengenalan ucapan perlu diperbarui</string>
+    <string name="settings_setup_detail">Akses, ucapan, update</string>
+    <string name="settings_about_link">Droid %1$s · Tentang</string>
+
+    <string name="settings_account_title">Akun</string>
+    <string name="settings_account_signed_in_plan">Sudah login ke %1$s</string>
+    <string name="settings_account_signed_in">Sudah login</string>
+    <string name="settings_account_signed_in_claude">Sudah login ke Claude</string>
+    <string name="settings_account_free_ai">AI gratis</string>
+    <string name="settings_account_no_account_needed">Tidak perlu akun</string>
+    <string name="settings_account_not_signed_in">Belum login</string>
+    <string name="settings_ai_for_new_chats">AI untuk chat baru</string>
+    <string name="settings_ai_claude_plan">Paket %1$s Anda</string>
+    <string name="settings_ai_claude_account">Akun Claude Anda</string>
+    <string name="settings_ai_not_set_up">Belum disiapkan</string>
+    <string name="settings_ai_ready">Siap</string>
+    <string name="settings_ai_chatgpt_not_set_up">Belum disiapkan: akun ChatGPT Anda, gratis atau berbayar</string>
+    <string name="settings_ai_free_not_set_up">Belum disiapkan: tanpa akun, hanya tugas sederhana</string>
+    <string name="settings_how_hard">Seberapa dalam berpikir</string>
+    <string name="settings_model_next_message">%1$s. Setiap chat memakainya mulai pesan berikutnya.</string>
+    <string name="settings_other_sign_in">Cara login lainnya</string>
+    <string name="settings_other_sign_in_detail">Kunci API, akun Console</string>
+
+    <string name="settings_model_title">Model</string>
+    <string name="settings_model_chosen_for_you">Dipilihkan untuk Anda</string>
+    <string name="settings_model_name_title">Nama model</string>
+    <string name="settings_model_name_use">Gunakan</string>
+    <string name="settings_model_other">Lainnya…</string>
+    <string name="settings_model_other_opencode">penyedia/model, misalnya anthropic/claude-sonnet-4-5</string>
+    <string name="settings_model_other_codex">Nama model yang diterima Codex</string>
+
+    <string name="settings_about_title">Tentang</string>
+    <string name="settings_about_headline">Droid %1$s</string>
+    <string name="settings_licenses_title">Lisensi</string>
+    <string name="settings_licenses_detail">Teks lengkapnya</string>
+
+    <string name="settings_vm_title">Pencocokan suara</string>
+    <string name="settings_vm_intro">Bicara dengan Droid dari layar kunci tanpa menyentuh ponsel. Jika permintaan terdengar seperti suara Anda, permintaan langsung diproses; jika tidak, Droid meminta sidik jari Anda seperti biasa.</string>
+    <string name="settings_vm_speech_title">Model ucapan</string>
+    <string name="settings_vm_speech_detail">Pencocokan suara memakai model ini; instal dulu</string>
+    <string name="settings_vm_model_title">Model pencocokan suara</string>
+    <string name="settings_vm_model_detail">%1$d MB, berjalan di ponsel</string>
+    <string name="settings_vm_download">Download</string>
+    <string name="settings_vm_read_aloud">Bacakan ini · %1$d dari %2$d</string>
+    <string name="settings_vm_making">Membuat sidik suara Anda…</string>
+    <string name="settings_vm_cancel">Batal</string>
+    <string name="settings_vm_say_anything">Ucapkan apa saja</string>
+    <string name="settings_vm_too_short_to_tell">Terlalu pendek untuk dikenali. Ucapkan satu kalimat utuh.</string>
+    <string name="settings_vm_matches">Cocok dengan suara Anda · %1$s</string>
+    <string name="settings_vm_no_match">Tidak cocok · %1$s, perlu %2$s</string>
+    <string name="settings_vm_done">Selesai</string>
+    <plurals name="settings_vm_set_up_detail">
+        <item quantity="other">Bacakan %1$d kalimat pendek, di tempat yang tenang</item>
+    </plurals>
+    <string name="settings_vm_set_up_title">Siapkan suara Anda</string>
+    <string name="settings_vm_lock_title">Di layar kunci</string>
+    <string name="settings_vm_lock_detail">Permintaan dengan suara Anda tidak perlu sidik jari</string>
+    <string name="settings_vm_try_title">Coba</string>
+    <string name="settings_vm_try_detail">Lihat seberapa baik suara Anda dikenali</string>
+    <string name="settings_vm_again_title">Siapkan lagi</string>
+    <string name="settings_vm_again_detail">Rekam suara Anda lagi</string>
+    <string name="settings_vm_delete_row">Hapus sidik suara</string>
+    <string name="settings_vm_delete_title">Hapus sidik suara Anda?</string>
+    <string name="settings_vm_delete_text">Pencocokan suara akan nonaktif, dan permintaan dari layar kunci akan kembali memerlukan sidik jari Anda.</string>
+    <string name="settings_vm_delete_confirm">Hapus</string>
+    <plurals name="settings_vm_paused">
+        <item quantity="other">Dijeda setelah %1$d kali gagal berturut-turut. Akan aktif lagi saat Anda membuka kunci ponsel berikutnya.</item>
+    </plurals>
+    <string name="settings_vm_checks_label">Yang diperiksa</string>
+    <plurals name="settings_vm_checks_text">
+        <item quantity="other">Pencocokan suara memeriksa apakah suara terdengar seperti suara Anda, bukan apakah Anda yang sedang bicara. Rekaman atau tiruan suara Anda buatan AI bisa lolos, dan siapa pun yang diloloskannya bisa menyuruh Droid melakukan apa saja yang bisa dilakukan Droid di ponsel ini. Setelah %1$d kali gagal berturut-turut, fitur ini dijeda sampai Anda membuka kunci lagi. Sidik suara Anda tetap di ponsel.</item>
+    </plurals>
+    <string name="settings_vm_listening">Mendengarkan…</string>
+    <string name="settings_vm_tap_mic">Ketuk mikrofon</string>
+    <string name="settings_vm_mic_done">Selesai</string>
+    <string name="settings_vm_mic_speak">Bicara</string>
+    <string name="settings_vm_didnt_catch">Tidak terdengar. Ketuk mikrofon untuk mencoba lagi.</string>
+    <string name="settings_vm_short_recording">Rekamannya pendek. Ketuk mikrofon dan bacakan seluruh kalimat.</string>
+    <string name="settings_vm_made_failed">Tidak dapat membuat sidik suara. Coba lagi.</string>
+    <string name="settings_vm_saved_on">Pencocokan suara aktif.</string>
+    <string name="settings_vm_saved_off">Sidik suara Anda disimpan; pencocokan suara nonaktif.</string>
+    <string name="settings_vm_saved_odd">%1$s Satu rekaman terdengar berbeda dari yang lain; jika suara Anda sering tidak dikenali, siapkan lagi di tempat yang tenang.</string>
+
+    <string name="settings_vm_sentence_1">Hai Droid, apa jadwal di kalender saya besok pagi?</string>
+    <string name="settings_vm_sentence_2">Kirim pesan ke Sari bahwa saya sampai sepuluh menit lagi.</string>
+    <string name="settings_vm_sentence_3">Setel timer dua puluh lima menit dan aktifkan mode Jangan Ganggu.</string>
+    <string name="settings_vm_sentence_4">Putar musik yang tenang dan kecilkan volumenya sedikit.</string>
+    <string name="settings_vm_sentence_5">Ingatkan saya menelepon apotek saat saya sampai di rumah nanti malam.</string>
+    <string name="settings_vm_sentence_6">Cari email tentang penerbangan saya dan periksa pemesanan hotelnya.</string>
+
+    <string name="settings_know_screen_title">Yang saya ketahui tentang Anda</string>
+    <string name="settings_know_told_label">Yang Anda ceritakan</string>
+    <string name="settings_know_told_empty">Belum ada. Ceritakan tentang diri Anda, orang-orang dan aplikasi yang Anda gunakan, dan bagaimana Anda ingin sesuatu dikerjakan.</string>
+    <string name="settings_know_told_hint">Saya membaca ini sebelum setiap tugas. Ketuk untuk mengubahnya.</string>
+    <string name="settings_know_learned_label">Yang telah saya pelajari</string>
+    <string name="settings_know_learned_empty">Belum ada. Saya membuat catatan sendiri sambil bekerja, dan catatan itu muncul di sini.</string>
+    <string name="settings_know_read_failed">Tidak dapat membaca yang saya ketahui</string>
+
+    <string name="settings_doc_save">Simpan</string>
+    <string name="settings_doc_delete">Hapus</string>
+    <string name="settings_doc_discard_title">Buang perubahan?</string>
+    <string name="settings_doc_discard_confirm">Buang</string>
+    <string name="settings_doc_keep_editing">Lanjut mengedit</string>
+    <string name="settings_doc_forget_title">Lupakan catatan ini?</string>
+    <string name="settings_doc_forget_text">Saya tidak akan mengingat “%1$s” lagi.</string>
+    <string name="settings_doc_forget_confirm">Lupakan</string>
+    <string name="settings_doc_read_failed">Tidak dapat membaca %1$s</string>
+    <string name="settings_doc_delete_failed">Tidak dapat menghapus %1$s</string>
+    <string name="settings_doc_save_failed">Tidak dapat menyimpan</string>
+    <string name="settings_doc_delete_failed_plain">Tidak dapat menghapus</string>
+    <string name="settings_doc_the_instructions">instruksi</string>
+
+    <string name="settings_channel_from_droid">Dari Droid</string>
+    <string name="settings_channel_from_droid_quiet">Dari Droid, tanpa suara</string>
+    <string name="settings_channel_from_droid_urgent">Dari Droid, penting</string>
+    <string name="settings_channel_running">Chat yang berjalan</string>
+    <string name="settings_channel_done">Chat yang selesai</string>
+    <string name="settings_notify_reply">Balas</string>
+    <string name="settings_notify_stop">Hentikan</string>
+    <string name="settings_notify_close">Tutup</string>
+    <string name="settings_notify_your_turn">Giliran Anda</string>
+    <string name="settings_notify_waiting">Droid menunggu jawaban Anda</string>
+    <string name="settings_notify_working">Mengerjakan…</string>
+    <string name="settings_notify_holding_timed">Layar saya tetap terbuka untuk balasan Anda, atau agar Anda bisa mengerjakannya sendiri</string>
+    <string name="settings_notify_holding">Layar saya tetap terbuka selama Anda memakainya</string>
+    <string name="settings_notify_finishing">Menyelesaikan…</string>
+    <string name="settings_notify_done">Selesai</string>
+
+    <string name="settings_voice_not_installed">Siapkan suara di Droid: Setelan → Penyiapan</string>
+    <string name="settings_voice_not_ready">Suara belum siap</string>
+    <string name="settings_voice_mic_busy">Mikrofon sedang dipakai</string>
+    <string name="settings_voice_failed">Input suara gagal</string>
+    <string name="settings_voice_cant_transcribe">Tidak dapat mengubahnya menjadi teks</string>
+    <string name="settings_permission_mic">Droid memerlukan mikrofon untuk ini. Izinkan di Setelan Android → Aplikasi → Droid → Izin</string>
+    <string name="settings_permission_camera">Droid memerlukan kamera untuk ini. Izinkan di Setelan Android → Aplikasi → Droid → Izin</string>
+    <string name="settings_permission_other">Droid memerlukan izin ini untuk fitur ini. Izinkan di Setelan Android → Aplikasi → Droid → Izin</string>
+
+    <string name="settings_new_chat_title">Chat baru</string>
+    <string name="settings_share_title">Bagikan Droid</string>
+    <string name="settings_share_detail">Kirim tautannya ke teman</string>
+    <string name="settings_share_text">Droid memakai aplikasi di ponsel Android-mu untukmu. Gratis dan open source: https://getdroid.app/?ref=share</string>
+</resources>

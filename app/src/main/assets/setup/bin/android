@@ -1,0 +1,25 @@
+#!/bin/sh
+# Run a shell command in the real Android system, outside Droid's Linux, e.g. `android input tap 540 222` or
+# `android 'content query --uri content://sms/inbox'`. As root through the chroot; on phones without root as the
+# shell user, through Droid's helper (droid-bridge).
+#
+# In a task, `am start` and `input` (and `cmd input`, `cmd activity start`, and `monkey -p APP`, which opens APP) act on
+# its hidden display ($AGENT_DISPLAY) unless the command names a display: an app the agent opens, or a tap it makes,
+# never lands on the owner's screen by accident, while `--display 0` and `-d 0` still reach it on purpose. The commands
+# are android-guard, in a folder of the Linux put first on PATH in Android's own shell, and exported with the display,
+# so a script or shell the command starts finds them too (shell functions held only for the command's own text). It
+# works the same through the chroot and the helper, which gets only the command's text, not this environment.
+P=
+G=$DROID_BASE/rootfs/usr/local/lib/droid/guard
+case "$AGENT_DISPLAY$G" in
+  *[!0-9A-Za-z/._-]*) ;;
+  *) case "$AGENT_DISPLAY" in
+       '' | *[!0-9]*) ;;
+       # (missing, it refuses rather than let a tap reach the owner's screen)
+       *) P="[ -x $G/input ] || { echo 'android: $G is missing (Droid puts it back as it starts a task)' >&2; exit 1; }
+DROID_DISPLAY=$AGENT_DISPLAY PATH=$G:\$PATH; export DROID_DISPLAY PATH
+" ;;
+     esac ;;
+esac
+[ -n "$DROID_BRIDGE" ] && exec python3 -I /usr/local/bin/droid-bridge "$P$*"
+exec chroot /proc/1/root /system/bin/sh -c ". /data/local/droid/rootfs/etc/android-env; $P$*"

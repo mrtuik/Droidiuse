@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Title of step 1 without root. Quotes Android's labels: Wireless debugging. -->
+    <string name="setup_wireless_title">Wireless debugging</string>
+
+    <!-- ===== Errors a chat shows for a failed turn (Dash speaks, as "I", to the owner as "you") ===== -->
+    <!-- Shown in a chat when Android closed Droid while a task ran. Dash speaks. -->
+    <string name="setup_err_interrupted">Your phone closed me partway. Try again, and I\'ll go on from there.</string>
+    <!-- Shown in a chat. "Setup" is Droid's Settings page of that name. -->
+    <string name="setup_err_free_limit">OpenCode\'s free models are used up for now. Sign in to Claude, or give OpenCode a provider key, in Setup.</string>
+    <!-- Shown in a chat. Keep the address platform.claude.com as it is. -->
+    <string name="setup_err_no_credit">Your Anthropic Console account is out of credit. Add some at platform.claude.com, or sign in with a Claude plan in Setup.</string>
+    <!-- Shown in a chat. -->
+    <string name="setup_err_claude_signed_out">Claude Code isn\'t signed in anymore. Sign in again in Setup.</string>
+    <!-- Shown in a chat. Dash speaks; "my own screen" is the hidden second screen Dash works on. -->
+    <string name="setup_err_display_wont_open">This phone wouldn\'t open my own screen, so I couldn\'t start. Setup shows why.</string>
+    <!-- Shown in a chat when the agent gave no time for the reset. -->
+    <string name="setup_err_claude_limit">You\'ve reached your Claude usage limit.</string>
+    <!-- Shown in a chat. %1$s: the time of day in the phone's own format, e.g. "3:20 PM" or "15:20". -->
+    <string name="setup_err_claude_limit_today">You\'ve reached your Claude usage limit. It resets at %1$s.</string>
+    <!-- Shown in a chat, when the reset is not today. %1$s: the short weekday, e.g. "Sat". %2$s: the time of day, e.g. "9:00 AM". -->
+    <string name="setup_err_claude_limit_day">You\'ve reached your Claude usage limit. It resets on %1$s at %2$s.</string>
+    <!-- Shown in a chat when the agent stopped without saying why. Dash speaks. -->
+    <string name="setup_err_failed_silently">That didn\'t work, and I couldn\'t tell why. Try again?</string>
+    <!-- Shown in a chat. %1$s: the AI service, a name kept as it is: Claude, ChatGPT or OpenCode. -->
+    <string name="setup_err_busy">%1$s is too busy right now. Try again in a minute.</string>
+    <!-- Shown in a chat when the phone went offline during a task. Dash speaks. -->
+    <string name="setup_err_offline">I lost the internet partway. Try again once you\'re online.</string>
+    <!-- Shown in a chat. %1$s: the AI service, a name kept as it is: Claude, ChatGPT or OpenCode. -->
+    <string name="setup_err_too_many_requests">%1$s got too many requests at once. Try again in a minute.</string>
+    <!-- Shown in a chat when the AI service had a server error. %1$s: the AI service, a name kept as it is: Claude, ChatGPT or OpenCode. -->
+    <string name="setup_err_server">%1$s had a problem on its side. Try again in a minute.</string>
+    <!-- Shown in a chat for an error that was only code. %1$s: the AI service, a name kept as it is: Claude, ChatGPT or OpenCode. -->
+    <string name="setup_err_their_side">Something went wrong on %1$s\'s side. Try again.</string>
+    <!-- Dash's two-part line in a chat when a task failed for a reason Droid doesn't know: the first sentence is his headline, the rest goes under it. %1$s: the agent's own words about what went wrong, which may be in English. Dash speaks. -->
+    <string name="setup_err_didnt_work">That didn\'t work. %1$s</string>
+
+    <!-- ===== Why Droid's helper cannot start (no-root phones). Also shown in a chat, and in Setup next to Wireless debugging. ===== -->
+    <!-- Quotes Android's labels: Wireless debugging. -->
+    <string name="setup_problem_not_paired">Pair Droid with Wireless debugging first</string>
+    <!-- Pair and Start are Droid's own buttons in Setup. Quotes Android's labels: Wireless debugging. -->
+    <string name="setup_problem_no_local_network">Allow Droid to find devices on your local network (Android asks when you tap Pair or Start): that\'s how it finds Wireless debugging on this phone.</string>
+    <!-- Dash speaks. The first sentence is said aloud, so keep it short. Quotes Android's labels: Wireless debugging. -->
+    <string name="setup_problem_no_wifi">I need Wi-Fi to start Wireless debugging. Connect to Wi-Fi and I\'ll start by myself.</string>
+    <!-- Start is Droid's own button in Setup. Quotes Android's labels: Wireless debugging, Always allow on this network (a checkbox), Allow (a button). -->
+    <string name="setup_problem_untrusted_wifi">Wireless debugging needs your OK on this Wi-Fi. Tap Start in Setup, tick Always allow on this network, then Allow.</string>
+    <!-- Quotes Android's labels: Wireless debugging, Developer options. -->
+    <string name="setup_problem_turn_on">Turn on Wireless debugging in Developer options</string>
+    <!-- Quotes Android's labels: Wireless debugging. -->
+    <string name="setup_problem_no_answer">Wireless debugging didn\'t answer; check that it\'s on</string>
+    <!-- Quotes Android's labels: Wireless debugging, Developer options. -->
+    <string name="setup_problem_no_answer_restart">Wireless debugging didn\'t answer. Turn it off and on again in Developer options.</string>
+    <!-- adbd is Android's debugging service; keep that name. Quotes Android's labels: USB debugging, Developer options, Wireless debugging. -->
+    <string name="setup_problem_stopped">Droid\'s helper stopped right after it started. Check that USB debugging is on in Developer options: Android stops adbd, and the helper with it, when neither USB nor Wireless debugging is on.</string>
+    <!-- %1$s: the end of a technical log, which stays English. -->
+    <string name="setup_problem_did_not_start">Droid\'s helper didn\'t start:\n%1$s</string>
+    <!-- adbd is Android's debugging service; keep that name. %1$s: a port number, e.g. 37123. -->
+    <string name="setup_problem_not_adbd">Something other than Android\'s adbd answered on port %1$s</string>
+    <!-- adbd is Android's debugging service; keep that name. %1$s: a short technical reason, in English. -->
+    <string name="setup_problem_key_refused">adbd refused Droid\'s key: pair again (%1$s)</string>
+
+    <!-- ===== Setup failures (shown in the red box on the Setup screen; some are followed by the end of a log after a blank line) ===== -->
+    <string name="setup_err_stop_chats">Stop the running chats first</string>
+    <!-- %1$d: the exit code, e.g. 1. -->
+    <string name="setup_err_setup_failed">Setup failed (exit %1$d).</string>
+    <!-- %1$s: an agent's name (Codex or OpenCode). %2$d: the exit code. -->
+    <string name="setup_err_install_failed">Could not install %1$s (exit %2$d).</string>
+    <!-- Dash speaks. -->
+    <string name="setup_err_download_failed">I couldn\'t download what I need. Check your internet connection, then try again.</string>
+    <!-- Open Claude is the button on Droid's first-run Claude sign-in page (setup_action_open_claude). -->
+    <string name="setup_err_code_refused">That code didn\'t work. Tap Open Claude for a new one.</string>
+    <string name="setup_err_sign_in_failed">Sign-in failed</string>
+    <!-- An API key. -->
+    <string name="setup_err_key_not_saved">Could not save the key</string>
+    <!-- Keep the four provider ids as they are. -->
+    <string name="setup_err_provider_id">A provider id is like anthropic, openai, google or openrouter</string>
+    <!-- %1$s: a file name, e.g. droid-browser. %2$d: the exit code. -->
+    <string name="setup_err_update_failed">Could not update %1$s (exit %2$d).</string>
+    <string name="setup_err_move_speech_to_text">Could not move the speech-to-text model into place</string>
+    <!-- Smart Turn is the name of a speech model. -->
+    <string name="setup_err_turn_corrupt">Smart Turn download is corrupt, try again</string>
+    <!-- Smart Turn is the name of a speech model. -->
+    <string name="setup_err_move_turn">Could not move Smart Turn into place</string>
+    <!-- Setup error while downloading the voice detector (the model that hears when someone speaks). -->
+    <string name="setup_err_vad_corrupt">Voice detector download is corrupt, try again</string>
+    <!-- Setup error. -->
+    <string name="setup_err_move_vad">Could not move the voice detector into place</string>
+    <string name="setup_err_move_voice">Could not move the voice models into place</string>
+    <string name="setup_err_voice_match_corrupt">Voice match download is corrupt (checksum mismatch)</string>
+    <string name="setup_err_move_voice_match">Could not move the voice match model into place</string>
+    <!-- Making Droid the phone's digital assistant failed. -->
+    <string name="setup_err_assistant">Could not set the assistant</string>
+    <string name="setup_err_screens_closing">Droid\'s screens are still closing; try again in a moment</string>
+    <!-- %1$s: a folder path, e.g. /data/local/droid. -->
+    <string name="setup_err_mounted">Something is mounted under %1$s; restart the phone and try again</string>
+    <!-- %1$d: the exit code. -->
+    <string name="setup_err_remove_failed">Could not remove Droid\'s Linux (exit %1$d).</string>
+    <string name="setup_err_no_storage">No shared storage</string>
+    <string name="setup_err_cpu">Droid needs an arm64 or x86_64 device</string>
+    <!-- Alpine is Alpine Linux. -->
+    <string name="setup_err_alpine_corrupt">Alpine download is corrupt (checksum mismatch)</string>
+    <!-- %1$d: the HTTP status, e.g. 404. %2$s: a web address. -->
+    <string name="setup_err_download_http">Download failed (%1$d): %2$s</string>
+
+    <!-- ===== What Setup is doing now (a line above a progress bar) ===== -->
+    <string name="setup_busy_helper">Starting Droid\'s helper</string>
+    <!-- Switching between root and Wireless debugging. -->
+    <string name="setup_busy_switching">Switching</string>
+    <string name="setup_busy_checking">Checking</string>
+    <!-- Alpine Linux is a name. -->
+    <string name="setup_busy_alpine">Downloading Alpine Linux</string>
+    <string name="setup_busy_sign_in">Starting sign-in</string>
+    <!-- An API key. -->
+    <string name="setup_busy_saving_key">Saving the key</string>
+    <!-- %1$s: an agent's name, Codex or OpenCode. -->
+    <string name="setup_busy_installing">Installing %1$s</string>
+    <string name="setup_busy_signing_in">Signing in</string>
+    <!-- Making Droid the phone's digital assistant. -->
+    <string name="setup_busy_assistant">Setting the assistant</string>
+    <string name="setup_busy_voice">Downloading voice</string>
+    <string name="setup_busy_speech_to_text">Downloading speech-to-text</string>
+    <string name="setup_busy_voice_match">Downloading voice match</string>
+    <string name="setup_busy_removing">Removing</string>
+    <!-- Names a download while it runs; followed by its progress, "Speech-to-text: 12 / 500 MB". -->
+    <string name="setup_progress_speech_to_text">Speech-to-text</string>
+    <!-- Names a download while it runs, one of four. %1$d: its number, %2$d: how many (4). -->
+    <string name="setup_progress_voice_part">Voice %1$d/%2$d</string>
+    <!-- Names a download while it runs. -->
+    <string name="setup_progress_voice_match">Voice match</string>
+    <!-- %1$s: what is downloading (one of the strings above). %2$d: megabytes so far. %3$d: megabytes in all. Keep "MB". -->
+    <string name="setup_progress_of_total">%1$s: %2$d / %3$d MB</string>
+    <!-- As above when the total is not known. %2$d: megabytes so far. -->
+    <string name="setup_progress_so_far">%1$s: %2$d MB</string>
+    <!-- Install progress line. Alpine Linux is a name. -->
+    <string name="setup_step_unpacking">Unpacking Alpine Linux</string>
+    <!-- Install progress line. -->
+    <string name="setup_step_packages">Installing packages</string>
+    <!-- Install progress line. -->
+    <string name="setup_step_updating_claude">Updating Claude Code</string>
+    <!-- Install progress line. -->
+    <string name="setup_step_installing_claude">Installing Claude Code</string>
+    <!-- Install progress line. -->
+    <string name="setup_step_background">Letting Droid run in the background</string>
+    <!-- Install progress line, the last. -->
+    <string name="setup_step_done">Done</string>
+    <!-- Install progress line. %1$s: an agent's name as typed in a command, "codex" or "opencode". -->
+    <string name="setup_step_updating_engine">Updating %1$s</string>
+    <!-- Install progress line. %1$s: an agent's name as typed in a command, "codex" or "opencode". -->
+    <string name="setup_step_update_failed">Couldn\'t update %1$s this time</string>
+
+    <!-- ===== What a check found of Codex and OpenCode (a line under their names in Setup and Settings) ===== -->
+    <string name="setup_engine_not_installed">Not installed</string>
+    <string name="setup_engine_sign_in_needed">Installed, sign-in needed</string>
+    <string name="setup_engine_signed_in">Signed in</string>
+    <!-- OpenCode. The key is an API key for a provider. -->
+    <string name="setup_engine_free_only">Installed, free models only until you add a key</string>
+    <!-- OpenCode. %1$d: how many provider API keys are saved. -->
+    <plurals name="setup_engine_provider_keys">
+        <item quantity="one">Installed, %1$d provider key</item>
+        <item quantity="other">Installed, %1$d provider keys</item>
+    </plurals>
+
+    <!-- ===== Model choices (the Default one is the first in each list) ===== -->
+    <!-- Button in a short row of model choices (about 10 characters at most). -->
+    <string name="setup_model_default">Default</string>
+    <!-- Under the Default model choice for Claude Code: the choice is made by the owner's Claude plan. -->
+    <string name="setup_model_claude_default">Your plan picks</string>
+    <!-- Model choice button (about 10 characters at most): the most capable model. -->
+    <string name="setup_model_smartest">Smartest</string>
+    <!-- Opus is the name of a Claude model. -->
+    <string name="setup_model_opus">Opus, for hard tasks</string>
+    <!-- Model choice button (about 10 characters at most). -->
+    <string name="setup_model_balanced">Balanced</string>
+    <!-- Sonnet is the name of a Claude model. -->
+    <string name="setup_model_sonnet">Sonnet, quick and capable</string>
+    <!-- Model choice button (about 10 characters at most): the quickest model. -->
+    <string name="setup_model_fastest">Fastest</string>
+    <!-- Haiku is the name of a Claude model. -->
+    <string name="setup_model_haiku">Haiku, for simple tasks</string>
+    <string name="setup_model_codex_default">The model Codex picks for your account</string>
+    <!-- Other… is a button in Settings that lets the owner type a model name. -->
+    <string name="setup_model_opencode_default">A free model that sees images, or with a key OpenCode\'s choice; pick your own with Other…</string>
+    <!-- A model name the owner typed in. -->
+    <string name="setup_model_custom">Custom model</string>
+
+    <!-- ===== Pairing with Wireless debugging (notification, and the steps on the Setup screen) ===== -->
+    <!-- Name of the notification channel in Android's notification settings. -->
+    <string name="setup_pair_channel_name">Pairing</string>
+    <!-- Start is Droid's own button in Setup. -->
+    <string name="setup_pair_err_timeout">No pairing code came within 10 minutes; tap Start to try again.</string>
+    <string name="setup_pair_err_notifications">Allow Droid\'s notifications: the pairing code goes into one.</string>
+    <!-- Notification title, with a reply box for the code. -->
+    <string name="setup_pair_code_title">Type the code here</string>
+    <!-- Notification text. Quotes Android's labels: Wi-Fi pairing code (the heading above the digits in the pairing dialog). -->
+    <string name="setup_pair_code_text">The six digits under Wi-Fi pairing code.</string>
+    <!-- Notification title while pairing runs. -->
+    <string name="setup_pair_note_pairing">Pairing…</string>
+    <!-- Notification title. -->
+    <string name="setup_pair_failed_title">Pairing didn\'t work</string>
+    <!-- Notification text. Quotes Android's labels: Pair device with pairing code. -->
+    <string name="setup_pair_failed_text">Check the code, or open Pair device with pairing code again.</string>
+    <!-- Notification title. -->
+    <string name="setup_pair_note_starting">Paired. Starting Droid\'s helper…</string>
+    <!-- Notification title. -->
+    <string name="setup_pair_done_title">Droid is connected</string>
+    <!-- Notification text. Quotes Android's labels: Developer options, USB debugging. -->
+    <string name="setup_pair_done_text">Leave Developer options and USB debugging on: Droid needs them.</string>
+    <!-- Notification button. -->
+    <string name="setup_pair_action_cancel">Cancel</string>
+    <!-- Notification button that opens the reply box. -->
+    <string name="setup_pair_action_enter_code">Enter code</string>
+    <!-- Label of the reply box in the notification. -->
+    <string name="setup_pair_input_label">Pairing code</string>
+    <!-- Step 1 in Settings. Title, short enough for one line of a pop-up. Quotes Android's labels: Developer options. -->
+    <string name="setup_pair_title_developer">Turn on Developer options</string>
+    <!-- Step 1 on Samsung phones. Quotes Android's labels: Software information, Build number. 'them' is Developer options. -->
+    <string name="setup_pair_how_developer_samsung">In Software information, tap Build number seven times. Already on? Then Settings opens right on them.</string>
+    <!-- Step 1 on other phones. Quotes Android's labels: Build number. 'them' is Developer options. -->
+    <string name="setup_pair_how_developer">Tap Build number seven times. Already on? Then Settings opens right on them.</string>
+    <!-- Step 2 in Settings. Title, short. Quotes Android's labels: Wireless debugging. -->
+    <string name="setup_pair_title_wireless">Turn on Wireless debugging</string>
+    <!-- Step 2. Quotes Android's labels: Always allow (a checkbox). -->
+    <string name="setup_pair_how_wireless">Allow it. Asked about this network? Tick Always allow, so it stays on after a restart.</string>
+    <!-- Step 3 in Settings. Title, short. -->
+    <string name="setup_pair_title_code">Get a pairing code</string>
+    <!-- Step 3. Quotes Android's labels: Wireless debugging, Pair device with pairing code. -->
+    <string name="setup_pair_how_code">Tap Wireless debugging\'s name, then Pair device with pairing code.</string>
+    <!-- Step 4 on the Setup screen. -->
+    <string name="setup_pair_title_enter_code">Enter the pairing code</string>
+    <!-- Step 4 on the Setup screen. -->
+    <string name="setup_pair_how_enter_code">Type the six digits Settings shows into Droid\'s notification.</string>
+    <!-- Status line under the steps on the Setup screen. -->
+    <string name="setup_pair_status_code">Enter the code in Droid\'s notification</string>
+    <!-- Status line under the steps on the Setup screen. -->
+    <string name="setup_pair_status_pairing">Pairing</string>
+    <!-- Status line under the steps on the Setup screen. -->
+    <string name="setup_pair_status_starting">Starting Droid\'s helper</string>
+    <!-- Status line under the steps on the Setup screen. Quotes Android's labels: Pair device with pairing code. -->
+    <string name="setup_pair_status_failed">That didn\'t work: open Pair device with pairing code again</string>
+
+    <!-- ===== Settings > Setup ===== -->
+    <!-- Content description of the back arrow, and a small button on the first-run page. -->
+    <string name="setup_back">Back</string>
+    <!-- Title of the screen. -->
+    <string name="setup_title">Setup</string>
+    <!-- Dialog title. -->
+    <string name="setup_remove_title">Remove Droid\'s Linux?</string>
+    <!-- Dialog text (with root). Quotes Android's labels: Wireless debugging. -->
+    <string name="setup_remove_message_root">Deletes Alpine, the agents, their sign-ins, the agent\'s instructions and its chat transcripts from the phone: root\'s Linux, and the one Droid uses through Wireless debugging.</string>
+    <!-- Dialog text (without root). -->
+    <string name="setup_remove_message">Deletes Alpine, the agents, their sign-ins, the agent\'s instructions and its chat transcripts from the phone.</string>
+    <!-- Dialog button. -->
+    <string name="setup_remove_confirm">Remove</string>
+    <!-- Title of step 1 with root. -->
+    <string name="setup_root_title">Root access</string>
+    <string name="setup_root_granted">Granted</string>
+    <!-- Magisk, KernelSU and APatch are names of root managers. -->
+    <string name="setup_root_needs">Needs Magisk, KernelSU or APatch. Allow Droid when asked.</string>
+    <!-- Button (about 10 characters at most). -->
+    <string name="setup_action_check">Check</string>
+    <!-- Under step 1 without root. Quotes Android's labels: Developer options, USB debugging. -->
+    <string name="setup_adb_connected">Connected. Leave Developer options and USB debugging on: Droid needs them.</string>
+    <!-- Under step 1 without root. -->
+    <string name="setup_adb_paired">Paired. Droid starts its helper on Wi-Fi.</string>
+    <!-- Under step 1 without root. Quotes Android's labels: Wireless debugging. -->
+    <string name="setup_adb_unpaired">No root needed: pair Droid with Android\'s Wireless debugging, once.</string>
+    <!-- Button (about 10 characters at most). -->
+    <string name="setup_action_pair">Pair</string>
+    <!-- Button (about 10 characters at most). -->
+    <string name="setup_action_start">Start</string>
+    <!-- Small text button. -->
+    <string name="setup_action_pair_again">Pair again</string>
+    <!-- Title of step 2. -->
+    <string name="setup_linux_title">Linux and Claude Code</string>
+    <string name="setup_installed">Installed</string>
+    <!-- Under step 2. -->
+    <string name="setup_linux_detail">Alpine Linux with Claude Code, about 350 MB</string>
+    <!-- Button (about 10 characters at most). -->
+    <string name="setup_action_update">Update</string>
+    <!-- Button (about 10 characters at most). -->
+    <string name="setup_action_install">Install</string>
+    <!-- Title of step 3. -->
+    <string name="setup_claude_title">Claude account</string>
+    <string name="setup_signed_in">Signed in</string>
+    <!-- Under step 3. Console is Anthropic's pay-per-use developer account. -->
+    <string name="setup_claude_detail">Your Claude subscription, or a Console account billed per use</string>
+    <!-- Button to sign in to another account (about 10 characters at most). -->
+    <string name="setup_action_switch">Switch</string>
+    <!-- Button (about 10 characters at most). -->
+    <string name="setup_action_sign_in">Sign in</string>
+    <!-- Small text button. -->
+    <string name="setup_use_console">Use an Anthropic Console account instead</string>
+    <!-- Title of step 4. -->
+    <string name="setup_voice_title">Voice</string>
+    <!-- Under step 4. %1$d: the download's size in MB. Keep "MB". -->
+    <string name="setup_voice_detail">Talk to Droid and hear answers, all on the phone. %1$d\u00A0MB.</string>
+    <!-- Under step 4, when the speech-to-text model is older than the newest, or for another language than Droid is in now (then Update downloads the right one). %1$d: its size. Keep "MB". -->
+    <string name="setup_voice_update_stt">Installed. Speech-to-text needs an update: %1$d\u00A0MB</string>
+    <!-- Button (about 12 characters at most). -->
+    <string name="setup_action_redownload">Redownload</string>
+    <!-- Button (about 10 characters at most). -->
+    <string name="setup_action_download">Download</string>
+    <!-- Title of step 5: Droid as the phone's digital assistant. -->
+    <string name="setup_assistant_title">Assistant</string>
+    <string name="setup_assistant_on">Long-press power to talk to Droid</string>
+    <string name="setup_assistant_off">Open Droid by long-pressing power</string>
+    <!-- Button that makes Droid the assistant (about 10 characters at most). -->
+    <string name="setup_action_set">Set</string>
+    <!-- Heading of the red box on Setup, and Dash's words on the first-run trouble page. -->
+    <string name="setup_error_title">Something went wrong</string>
+    <!-- Button. -->
+    <string name="setup_error_dismiss">Dismiss</string>
+    <!-- Warning box on Setup, with root. -->
+    <string name="setup_warning_root">Droid gives the agent a root shell on this phone, with web access. Anything it reads (web pages, messages, files) could try to steer it, so give it tasks you\'d trust it with.</string>
+    <!-- Warning box on Setup, without root. adb is Android's debug bridge. Quotes Android's label: USB debugging. -->
+    <string name="setup_warning_adb">Droid gives the agent a shell on this phone with adb\'s rights (your apps and settings, not their private data), with web access. Anything it reads (web pages, messages, files) could try to steer it, so give it tasks you\'d trust it with. Without root, Droid keeps USB debugging on, which some banking apps refuse to run with.</string>
+    <!-- Switch title. /dev is a folder of Android's devices; keep it as it is. -->
+    <string name="setup_protect_dev_title">Protect Android\'s /dev</string>
+    <!-- Under the switch when it is on. -->
+    <string name="setup_protect_dev_on">The agent uses its devices, but can\'t add, delete or replace them</string>
+    <!-- Under the switch when it is off. -->
+    <string name="setup_protect_dev_off">The agent can change it too: one wrong command can break Android until a restart</string>
+    <!-- Text button at the bottom of Setup. -->
+    <string name="setup_remove_button">Remove Droid\'s Linux</string>
+    <!-- Quotes Android's labels: Wireless debugging, Developer options, USB debugging (Security settings), Disable permission monitoring. Keep the quotation marks around the two switch labels. -->
+    <string name="setup_secure_settings">Android didn\'t let Droid switch Wireless debugging on by itself, which it needs to start again after a restart. In Developer options, turn on \"USB debugging (Security settings)\" on Xiaomi, Redmi or POCO, or \"Disable permission monitoring\" on OPPO, OnePlus or realme, then come back here.</string>
+    <!-- Small text button. Quotes Android's labels: Wireless debugging. -->
+    <string name="setup_use_adb_instead">Use Wireless debugging instead of root</string>
+    <!-- Small text button. -->
+    <string name="setup_use_root_instead">Use root instead</string>
+    <!-- Heading: Codex and OpenCode. -->
+    <string name="setup_other_agents">Other agents</string>
+    <!-- Under Codex. Keep "MB". -->
+    <string name="setup_codex_detail">OpenAI\'s coding agent, about 120 MB. Sign in with ChatGPT or an API key.</string>
+    <!-- Small text button. -->
+    <string name="setup_use_openai_key">Use an OpenAI API key instead</string>
+    <!-- Under OpenCode. Keep "MB". -->
+    <string name="setup_opencode_detail">Open-source agent, about 80 MB. Free models with no account, or a key for Anthropic, OpenAI, Google, OpenRouter or a local model.</string>
+    <!-- Small text button. -->
+    <string name="setup_add_provider_key">Add a provider API key</string>
+    <!-- Hint in an empty text field. Keep the four provider ids. -->
+    <string name="setup_provider_hint">Provider (anthropic, openai, google, openrouter)</string>
+    <string name="setup_pick_agent_note">Pick the agent for new chats in Settings. A chat keeps the agent it started with.</string>
+    <!-- Content description of a tick mark. -->
+    <string name="setup_done">Done</string>
+    <!-- Small word after a step's title, in a lighter style. -->
+    <string name="setup_optional">Optional</string>
+    <!-- Button. -->
+    <string name="setup_cancel">Cancel</string>
+    <!-- Heading of a warning box on Setup. -->
+    <string name="setup_input_blocked_title">The agent can\'t tap or type</string>
+    <!-- The warning box. %1$s: what to do on this phone's make (one of the setup_fix_* strings), one or two sentences. -->
+    <string name="setup_input_blocked_text">This phone refused Droid\'s test tap. %1$s</string>
+    <!-- Button that opens Android's Settings (about 15 characters at most). -->
+    <string name="setup_action_open_settings">Open settings</string>
+    <!-- Heading of a warning box on Setup. -->
+    <string name="setup_display_failed_title">The agent\'s screen won\'t open</string>
+    <!-- Shown after the explanation when the check gave no reason. -->
+    <string name="setup_display_no_reason">no reason given</string>
+    <!-- Small text button while it works. -->
+    <string name="setup_diagnostics_collecting">Collecting diagnostics…</string>
+    <!-- Small text button after it copied. The copied report itself stays English. -->
+    <string name="setup_diagnostics_copied">Diagnostics copied</string>
+    <!-- Small text button. -->
+    <string name="setup_diagnostics_copy">Copy diagnostics for a bug report</string>
+    <string name="setup_signin_wait">Sign in on the Claude page in your browser. Droid comes back by itself when you\'re done.</string>
+    <!-- Text button. -->
+    <string name="setup_paste_instead">Paste a code instead</string>
+    <string name="setup_signin_paste_prompt">Open this page, sign in, then paste the code it shows.</string>
+    <!-- Text button next to a web address. -->
+    <string name="setup_copy">Copy</string>
+    <!-- Text button next to a web address. -->
+    <string name="setup_open">Open</string>
+    <!-- Hint in an empty text field. -->
+    <string name="setup_paste_code_hint">Paste the code</string>
+    <!-- Button (about 10 characters at most). -->
+    <string name="setup_action_continue">Continue</string>
+    <!-- Under Codex while it waits for the one-time code. -->
+    <string name="setup_device_prompt">Open the page, sign in to ChatGPT and enter this code. It finishes by itself.</string>
+    <!-- Text button. -->
+    <string name="setup_copy_code">Copy code</string>
+    <!-- Hint in an empty text field. -->
+    <string name="setup_api_key_hint">Paste the API key</string>
+    <!-- Button (about 10 characters at most). -->
+    <string name="setup_action_save">Save</string>
+
+    <!-- ===== First run (Dash speaks, as "I", to the owner as "you"; headlines are a few words) ===== -->
+    <!-- Dash's first words. Dash is the name of Droid's character. -->
+    <string name="setup_hello_headline">Hi, I\'m Dash</string>
+    <string name="setup_hello_line">I can use your apps for you.</string>
+    <string name="setup_one_moment">One moment</string>
+    <!-- Dash asks the owner to allow root access when the root manager asks. -->
+    <string name="setup_allow_me">Allow me when asked</string>
+    <string name="setup_type_code_headline">Type the code in my notification</string>
+    <string name="setup_connecting">Connecting</string>
+    <string name="setup_almost_there">Almost there</string>
+    <string name="setup_switches_headline">A few switches, once</string>
+    <string name="setup_switches_line">They let me tap and type in your apps. My notification shows each step.</string>
+    <string name="setup_pick_headline">Which AI should I use?</string>
+    <string name="setup_getting_ready">Getting ready</string>
+    <!-- A one-time code is shown under it. -->
+    <string name="setup_enter_code_headline">Enter this code</string>
+    <!-- Under the code. -->
+    <string name="setup_enter_code_line">It\'s copied for you.</string>
+    <string name="setup_paste_code_headline">Paste the code</string>
+    <string name="setup_sign_in_claude_headline">Sign in to Claude</string>
+    <string name="setup_fix_headline">One more switch</string>
+    <string name="setup_screen_headline">My own screen won\'t open</string>
+    <!-- Under the headline on first run, and above the reason on Setup. -->
+    <string name="setup_screen_failed">I work on a screen of my own, and this phone won\'t open it. Copy the diagnostics for a bug report.</string>
+    <string name="setup_ready_headline">All set!</string>
+    <string name="setup_ready_line">Hold the power button to talk to me from any app.</string>
+    <!-- Big button. -->
+    <string name="setup_try_again">Try again</string>
+    <!-- Big button that opens Android's Settings. -->
+    <string name="setup_first_open_settings">Open Settings</string>
+    <!-- Big button: the free AI choice (OpenCode with free models). -->
+    <string name="setup_choice_free">Free</string>
+    <!-- Under the Free button. -->
+    <string name="setup_choice_free_detail">For simple jobs. No account.</string>
+    <!-- Under the ChatGPT button. -->
+    <string name="setup_choice_chatgpt_detail">Smarter. A free account works.</string>
+    <!-- Under the Claude button. Dash speaks. -->
+    <string name="setup_choice_claude_detail">Works best with me. Paid plan.</string>
+    <!-- Big button. -->
+    <string name="setup_action_open_chatgpt">Open ChatGPT</string>
+    <!-- Hint in an empty text field. -->
+    <string name="setup_code_hint">Code</string>
+    <!-- Big button on the first-run Claude sign-in page. -->
+    <string name="setup_action_open_claude">Open Claude</string>
+    <!-- Big button, the last of the first run. -->
+    <string name="setup_lets_go">Let\'s go</string>
+    <!-- Small text button under the main one. -->
+    <string name="setup_use_without_root">Use without root</string>
+    <!-- Small text button: pick another AI. -->
+    <string name="setup_pick_another">Pick another</string>
+    <!-- Small text button. -->
+    <string name="setup_paste_a_code">Paste a code</string>
+    <!-- Small text button. -->
+    <string name="setup_skip">Skip</string>
+    <!-- Xiaomi phones. Quotes Android's labels: Developer options, USB debugging (Security settings). -->
+    <string name="setup_fix_xiaomi">In Developer options, turn on USB debugging (Security settings), then restart the phone. Xiaomi asks you to sign in to a Xiaomi account first.</string>
+    <!-- OPPO, OnePlus, realme and vivo phones. Quotes Android's labels: Developer options, Disable permission monitoring. -->
+    <string name="setup_fix_oppo">In Developer options, turn on Disable permission monitoring.</string>
+    <!-- Other phones. Quotes Android's labels: Developer options, USB debugging. -->
+    <string name="setup_fix_other">Look in Developer options for a switch that lets USB debugging control the phone.</string>
+</resources>

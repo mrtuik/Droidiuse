@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chat, home, turn screen, assistant panel, pages and Dash: Droid's own words in these screens. Names start with chat_. -->
+<resources>
+    <!-- Toast after the owner tapped to talk and Droid heard nothing. Also shown as Dash's notice in the assistant. -->
+    <string name="chat_didnt_catch">Didn\'t catch that</string>
+    <!-- Snackbar after the owner set a chat aside until its next message. %1$s is the chat's name, e.g. "Dentist". -->
+    <string name="chat_not_now_snack">Not now: %1$s</string>
+    <!-- Title of the confirmation to delete a chat. %1$s is the chat's name, e.g. "Dentist". -->
+    <string name="chat_delete_title">Delete “%1$s”?</string>
+    <!-- Body of the delete-chat confirmation. Dash speaks, first person. -->
+    <string name="chat_delete_body">Its app, its pictures and what I remember of this chat go too. This can\'t be undone.</string>
+    <!-- Button and menu row that deletes a chat. Keep it short (one word). -->
+    <string name="chat_delete">Delete</string>
+    <!-- Title of the rename dialog and menu row on a chat. -->
+    <string name="chat_rename">Rename</string>
+    <!-- Button that saves the new name of a chat. Keep it short. -->
+    <string name="chat_save">Save</string>
+    <!-- Menu row that opens a chat's history; also the hint when pulling down in a chat. -->
+    <string name="chat_history">History</string>
+    <!-- Menu row and button: set aside a chat that needs the owner, until it has something new. Keep it short. -->
+    <string name="chat_not_now">Not now</string>
+    <!-- Menu row: remove a chat from the pinned ones on the home screen. -->
+    <string name="chat_unpin">Unpin</string>
+    <!-- Menu row: pin a chat to the home screen. -->
+    <string name="chat_pin">Pin</string>
+    <!-- Menu row and viewer button: share the chat's text or a file with another app. -->
+    <!-- Row in a chat's menu: has the AI sum up the chat so far so it stays quick (the engine's /compact). Keep short. -->
+    <string name="chat_compact">Compact</string>
+    <string name="chat_share">Share</string>
+    <!-- Title of a dialog when the owner taps to talk before speech is set up. Dash speaks, first person. -->
+    <string name="chat_need_voice_title">I need to download speech first</string>
+    <!-- Body of that dialog. %1$d: the download's size in MB. -->
+    <string name="chat_need_voice_body">%1$d\u00A0MB, once. It stays on your phone, so what you say isn\'t sent anywhere to be heard.</string>
+    <!-- Button in that dialog: go to Setup and download the speech. Keep it short. -->
+    <string name="chat_download_it">Download it</string>
+    <!-- Button that switches from talking to typing. Keep it short. -->
+    <string name="chat_type_instead">Type instead</string>
+    <!-- Title of the screen where the owner edits what Dash should know about them (their instructions). -->
+    <string name="chat_instructions_title">What you told me</string>
+    <!-- Text under that title. Dash speaks, first person. -->
+    <string name="chat_instructions_sub">I read this before every task. Tell me about yourself, the people and apps you use, and how you like things done.</string>
+    <!-- Search button description and search field hint on the home screen. -->
+    <string name="chat_find_a_chat">Find a chat</string>
+    <!-- Button description: opens Droid's settings. -->
+    <string name="chat_settings">Settings</string>
+    <!-- Button description for a back arrow. -->
+    <string name="chat_back">Back</string>
+    <!-- Button description: opens a chat's menu (rename, pin, share, delete). -->
+    <string name="chat_chat_options">Chat options</string>
+    <!-- Snackbar action that takes the last change back. Keep it short. -->
+    <string name="chat_undo">Undo</string>
+    <!-- Title bar of a chat's History screen. %1$s is the chat's name, e.g. "Dentist". -->
+    <string name="chat_history_title">History · %1$s</string>
+    <!-- Chip at the bottom of History while the owner pulls up past the newest message; letting go returns to the chat. Keep it short. -->
+    <string name="chat_let_go_for_now">Let go for now</string>
+    <!-- Chip at the bottom of History that returns to the chat. Keep it short. -->
+    <string name="chat_back_to_now">Back to now</string>
+    <!-- Label above a request in History. %1$s is the time of day in the phone's format, e.g. "2:14 PM". -->
+    <string name="chat_when_today">Today, %1$s</string>
+    <!-- Label above a request in History. %1$s is the time of day, e.g. "2:14 PM". -->
+    <string name="chat_when_yesterday">Yesterday, %1$s</string>
+    <!-- Label above a request in History, for an older day. %1$s is a short weekday and date, e.g. "Mon, Oct 5"; %2$s the time of day, e.g. "2:14 PM". -->
+    <string name="chat_when_date">%1$s, %2$s</string>
+    <!-- Caption under Dash in History for a turn with steps but no count line; tapping it opens the steps. Dash speaks, first person. -->
+    <string name="chat_what_i_did">What I did</string>
+    <!-- Small caps label under a file's name when it has no extension. Keep it short and upper case. -->
+    <string name="chat_file_kind_none">FILE</string>
+    <!-- Accessibility action label on a picture of an app Dash made, and the assistant's button that opens the chat. Keep it short. -->
+    <string name="chat_open">Open</string>
+    <!-- Accessibility description of the picture of a page or app Dash made, when it has no title. -->
+    <string name="chat_what_dash_made">What Dash made</string>
+    <!-- Name shown for a page Dash showed that has no title. -->
+    <string name="chat_page">Page</string>
+    <!-- Quiet line in a chat's History where Droid woke itself up to check on something, when it left no note. -->
+    <string name="chat_droid_checked_back">Droid checked back</string>
+    <!-- Menu row and button: copy text to the clipboard. Keep it short. -->
+    <string name="chat_copy">Copy</string>
+    <!-- Menu row, and the title of the sheet where part of a message can be selected. -->
+    <string name="chat_select_text">Select text</string>
+    <!-- Button that tries a failed request again. Keep it short. -->
+    <string name="chat_retry">Retry</string>
+    <!-- Button that opens Droid's Setup. Keep it short. -->
+    <string name="chat_setup">Setup</string>
+    <!-- Accessibility description of the small x that removes an attachment from the message being written. -->
+    <string name="chat_remove">Remove</string>
+    <!-- Button description: switch from typing back to talking. -->
+    <string name="chat_talk_instead">Talk instead</string>
+    <!-- Hint in the empty message box. Dash is the assistant's name. -->
+    <string name="chat_message_dash">Message Dash</string>
+    <!-- Button description: send the message. -->
+    <string name="chat_send">Send</string>
+    <!-- Button description: opens a menu to attach a photo, the camera or a file to the message. -->
+    <string name="chat_add_attachment">Add a photo, the camera or a file</string>
+    <!-- Menu row in the attach menu: take a photo with the camera. Also the chip in the assistant to take a picture to send. -->
+    <string name="chat_camera">Camera</string>
+    <!-- Menu row in the attach menu: pick photos. -->
+    <string name="chat_photos">Photos</string>
+    <!-- Menu row in the attach menu: pick files. -->
+    <string name="chat_files">Files</string>
+    <!-- The request Droid sends by itself each morning, shown in the owner's chat as if they had said it: asks Dash to make the owner's page for the day. The agent reads it in any language. -->
+    <string name="chat_home_request">Make my page for today</string>
+    <!-- Dash's line beside a chat while his agent starts up and has not done a step yet. -->
+    <string name="chat_getting_started">Getting started</string>
+    <!-- Home list: a chat's line while Dash waits for the owner's answer to a page he showed. -->
+    <string name="chat_row_waiting">Waiting for your answer</string>
+    <!-- Dash's line on a chat, and a notification's header, when the last request failed. Keep it short. -->
+    <string name="chat_couldnt_finish">Couldn\'t finish</string>
+    <!-- Dash's line when he needs the owner to answer or choose; a notification's header too. Keep it short. -->
+    <string name="chat_your_turn">Your turn</string>
+    <!-- Header when it's the owner's turn and Dash also says something. %1$s is what Dash says, e.g. "Pick a date". -->
+    <string name="chat_your_turn_words">Your turn · %1$s</string>
+    <!-- How long a turn took, under a minute. %1$d is the seconds, e.g. "12s". Keep it very short. -->
+    <string name="chat_duration_seconds">%1$ds</string>
+    <!-- How long a turn took, under an hour. %1$d is minutes, %2$02d is seconds with two digits, e.g. "4m 05s". Keep it very short. -->
+    <string name="chat_duration_minutes">%1$dm %2$02ds</string>
+    <!-- How long a turn took, an hour or more. %1$d is hours, %2$02d is minutes with two digits, e.g. "1h 02m". Keep it very short. -->
+    <string name="chat_duration_hours">%1$dh %2$02dm</string>
+    <!-- Shown in the chat when the owner stopped Dash's work, and as his line. Keep it short. -->
+    <string name="chat_stopped">Stopped</string>
+    <!-- Dash's headline over a turn the owner stopped. Dash speaks, calm and brief. -->
+    <string name="chat_okay_i_stopped">Okay, I stopped.</string>
+    <!-- Shown in the chat when a request failed and the agent gave no reason. Keep it short. -->
+    <string name="chat_failed">Failed</string>
+    <!-- Chip and button over Dash's screen: the owner takes over the phone from Dash to do the next step by hand. Keep it short. -->
+    <string name="chat_do_it_myself">Do it myself</string>
+    <!-- Large button after a failure that Droid's Setup fixes. Keep it short. -->
+    <string name="chat_open_setup">Open Setup</string>
+    <!-- Large button after a request failed or was stopped: send it again. Keep it short. -->
+    <string name="chat_try_again">Try again</string>
+    <!-- Hint at the top of a chat while the owner pulls down far enough that letting go opens History. Keep it short. -->
+    <string name="chat_let_go_for_history">Let go for History</string>
+    <!-- Stands for a request the owner sent as only a photo from the camera, without words (in the chat's title and history). -->
+    <string name="chat_a_photo">A photo</string>
+    <!-- Stands for a request the owner sent as only a screenshot of their own phone, without words. "My" is the owner's. -->
+    <string name="chat_my_screen">My screen</string>
+    <!-- Grey line under Dash after a turn. %1$d is how many steps he took, %2$s how long it took, e.g. "9 steps · 41s". -->
+    <plurals name="chat_steps_line">
+        <item quantity="one">%1$d step · %2$s</item>
+        <item quantity="other">%1$d steps · %2$s</item>
+    </plurals>
+    <!-- Dash's words while the microphone is listening. Dash speaks, first person. -->
+    <string name="chat_listening">I\'m listening…</string>
+    <!-- Dash's headline when the last request failed; also in the assistant. Dash speaks. -->
+    <string name="chat_didnt_work">That didn\'t work</string>
+    <!-- Dash's headline when he finished a request and has nothing more to say. Dash speaks. -->
+    <string name="chat_here_you_go">Here you go</string>
+    <!-- Time that has passed, after the grey line saying what Dash is doing. Starts with a space and a middle dot. %1$s is like "1m 05s". -->
+    <string name="chat_elapsed">" · %1$s"</string>
+    <!-- Accessibility description of the live picture of the screen Dash works on. -->
+    <string name="chat_dash_screen_live">Dash\'s screen, live</string>
+    <!-- Title of the sheet listing the steps Dash has taken while he is still working. -->
+    <string name="chat_steps_so_far">Steps so far</string>
+    <!-- Title of the sheet listing the steps Dash took. -->
+    <string name="chat_steps">Steps</string>
+    <!-- A suggestion on the home screen of a first visit, shown as a row the owner taps to ask it. This is the short label; the full request is the next string. "My" is the owner's. -->
+    <string name="chat_starter_calendar">What\'s on my calendar?</string>
+    <!-- The request sent when the owner taps the calendar suggestion (said as if by the owner). -->
+    <string name="chat_starter_calendar_request">What\'s on my calendar today and tomorrow?</string>
+    <!-- A suggestion on the home screen of a first visit (short label). -->
+    <string name="chat_starter_timer">Set a 10-minute timer</string>
+    <!-- The request sent when the owner taps the timer suggestion (said as if by the owner). -->
+    <string name="chat_starter_timer_request">Set a timer for 10 minutes</string>
+    <!-- A suggestion on the home screen of a first visit (short label): silence the phone until the next morning. -->
+    <string name="chat_starter_quiet">Quiet my phone till morning</string>
+    <!-- The request sent when the owner taps the quiet suggestion (said as if by the owner). -->
+    <string name="chat_starter_quiet_request">Quiet my phone until tomorrow morning</string>
+    <!-- Dash's greeting on the home screen when chats wait for the owner. %1$s is the count as a word ("Two" ... "Six", digits above six); %2$d is the same count as digits, use either. Dash speaks. -->
+    <plurals name="chat_needs_you">
+        <item quantity="one">One thing needs you.</item>
+        <item quantity="other">%1$s things need you.</item>
+    </plurals>
+    <!-- Dash's greeting on the home screen while he makes the owner's page for the day. Dash speaks. -->
+    <string name="chat_preparing">Getting your day ready…</string>
+    <!-- Dash's greeting on the home screen of a first visit, before any chat. Dash speaks. -->
+    <string name="chat_hi_first">Hi! I\'m Dash. What should I do?</string>
+    <!-- Dash's greeting on the home screen. Dash speaks. -->
+    <string name="chat_hi">Hi! What should I do?</string>
+    <!-- The counts two to six as words, in order, for the greeting "Two things need you." Capitalised, because they start the sentence. Where number words would have to agree with the noun, or read oddly, use digits instead: 2, 3, 4, 5, 6. -->
+    <string-array name="chat_number_words">
+        <item>Two</item>
+        <item>Three</item>
+        <item>Four</item>
+        <item>Five</item>
+        <item>Six</item>
+    </string-array>
+    <!-- Search result on the home screen when no chat matches. %1$s is what the owner typed, e.g. "dentist". -->
+    <string name="chat_nothing_about">Nothing about “%1$s” yet.</string>
+    <!-- Chip under that: asks Dash about what the owner searched for. %1$s is what they typed. Dash speaks, first person. -->
+    <string name="chat_ask_me_about">Ask me about “%1$s”</string>
+    <!-- Small heading over the suggestions on the home screen of a first visit. -->
+    <string name="chat_try_saying">Try saying</string>
+    <!-- Small heading over the chats that wait for the owner, on the home screen. -->
+    <string name="chat_needs_you_heading">Needs you</string>
+    <!-- Small heading over the pinned chats on the home screen. -->
+    <string name="chat_pinned">Pinned</string>
+    <!-- Small heading over the recent chats on the home screen. -->
+    <string name="chat_recent">Recent</string>
+    <!-- Button description: clears the search text. -->
+    <string name="chat_clear">Clear</string>
+    <!-- One of eight short things Dash says at the start of a request, until the agent gives him words of its own. Dash speaks, first person; keep it very short. -->
+    <string name="chat_first_on_it">On it!</string>
+    <!-- One of eight short things Dash says at the start of a request, until the agent gives him words of its own. Dash speaks, first person; keep it very short. -->
+    <string name="chat_first_sure">Sure!</string>
+    <!-- One of eight short things Dash says at the start of a request, until the agent gives him words of its own. Dash speaks, first person; keep it very short. -->
+    <string name="chat_first_got_it">Got it.</string>
+    <!-- One of eight short things Dash says at the start of a request, until the agent gives him words of its own. Dash speaks, first person; keep it very short. -->
+    <string name="chat_first_okay">Okay!</string>
+    <!-- One of eight short things Dash says at the start of a request, until the agent gives him words of its own. Dash speaks, first person; keep it very short. -->
+    <string name="chat_first_one_sec">One sec.</string>
+    <!-- One of eight short things Dash says at the start of a request, until the agent gives him words of its own. Dash speaks, first person; keep it very short. -->
+    <string name="chat_first_let_me_look">Let me look.</string>
+    <!-- One of eight short things Dash says at the start of a request, until the agent gives him words of its own. Dash speaks, first person; keep it very short. -->
+    <string name="chat_first_leave_it">Leave it to me.</string>
+    <!-- One of eight short things Dash says at the start of a request, until the agent gives him words of its own. Dash speaks, first person; keep it very short. -->
+    <string name="chat_first_coming_up">Coming up.</string>
+    <!-- Top-bar button label right after the owner tapped Stop, until Dash has stopped. Keep it short. -->
+    <string name="chat_stopping">Stopping…</string>
+    <!-- Top-bar button that stops what Dash is doing. Keep it short. -->
+    <string name="chat_stop">Stop</string>
+    <!-- Accessibility description of Dash's picture when a tap makes him say his words aloud. Dash is a name; "him" is Dash. -->
+    <string name="chat_dash_tap_to_hear">Dash. Tap to hear him</string>
+    <!-- Accessibility description of the small hand icon on a message the owner made by tapping a button in an app. -->
+    <string name="chat_you_tapped">You tapped</string>
+    <!-- Label in the bar at the bottom when there is no voice on this phone yet: tapping opens the keyboard. Keep it short. -->
+    <string name="chat_tap_to_type">Tap to type</string>
+    <!-- Label in the bar at the bottom: tapping starts listening. Keep it short. -->
+    <string name="chat_tap_to_talk">Tap to talk</string>
+    <!-- Label in the bar while Dash listens: tapping ends the recording and sends. Keep it short. -->
+    <string name="chat_tap_when_done">Tap when done</string>
+    <!-- Button that cancels; also the button description while listening. Keep it short. -->
+    <string name="chat_cancel">Cancel</string>
+    <!-- Button description: closes a page shown full screen and goes back to the chat. -->
+    <string name="chat_back_to_chat">Back to the chat</string>
+    <!-- Name of the floating window a page from Droid appears in over other apps; read by screen readers and the system's window lists. -->
+    <string name="chat_float_window_title">Droid page</string>
+    <!-- Small title over a floating page. %1$s is the page's name, or the chat's name, e.g. "Dentist". -->
+    <string name="chat_float_title">Droid · %1$s</string>
+    <!-- Button description and label: closes a page, picture or sheet. Keep it short. -->
+    <string name="chat_close">Close</string>
+    <!-- Accessibility description of the last picture of the screen Dash worked on, kept in the chat. -->
+    <string name="chat_screen_as_left">Droid\'s screen as it left it</string>
+    <!-- Dash's words on the screen where the owner watches his screen, when there is no picture yet. "My" is Dash's. -->
+    <string name="chat_watch_nothing_yet">Nothing on my screen yet.</string>
+    <!-- Dash's words while his screen is connecting. -->
+    <string name="chat_watch_connecting">Connecting…</string>
+    <!-- Dash's words while the owner has taken over his screen. Done is the button's label (chat_done). -->
+    <string name="chat_watch_yours">It\'s yours. Tap Done when you\'re finished.</string>
+    <!-- Button description while the keyboard for typing on Dash's screen is open. -->
+    <string name="chat_hide_keyboard">Hide the keyboard</string>
+    <!-- Button description: open the keyboard to type on Dash's screen. "My" is Dash's. -->
+    <string name="chat_type_on_screen">Type on my screen</string>
+    <!-- Button on the screen where the owner works on Dash's screen: give it back to Dash. Keep it short. -->
+    <string name="chat_done">Done</string>
+    <!-- Button description: press the Back key on Dash's screen. "My" is Dash's. -->
+    <string name="chat_back_on_screen">Back on my screen</string>
+    <!-- Toast when some chosen files could not be attached because they are too big or unreadable. 100 MB is the size limit. -->
+    <string name="chat_attach_failed">Couldn\'t attach some files (100 MB max)</string>
+    <!-- Toast when the phone has no camera app to take a photo with. -->
+    <string name="chat_no_camera_app">No camera app to take it</string>
+    <!-- Sent in the chat, as if the owner wrote it, when they tap Done after taking over Dash's screen. The agent reads it. "Your" is Dash's. -->
+    <string name="chat_handed_back">I\'m done on your screen.</string>
+    <!-- Small grey text under a file's name in an answer when the file's copy is gone. -->
+    <string name="chat_not_available">Not available</string>
+    <!-- Toast when the phone has no app that opens a file. %1$s is the file's type in capitals, e.g. "PDF". -->
+    <string name="chat_no_app_opens">No app opens %1$s</string>
+    <!-- Toast when the phone has no app that opens a file that has no type shown. -->
+    <string name="chat_no_app_opens_file">No app opens this file</string>
+    <!-- Label over a code block in an answer when the code has no language name. Lower case. -->
+    <string name="chat_code">code</string>
+    <!-- Label on a code block's button right after it copied the code. Keep it short. -->
+    <string name="chat_copied">Copied</string>
+    <!-- The word Dash says aloud in place of a web address when reading an answer out. One word, lower case. -->
+    <string name="chat_spoken_link">link</string>
+    <!-- Notification text for a page Dash made that could not open on its own; tapping the notification opens it. -->
+    <string name="chat_tap_to_open_it">Tap to open it</string>
+    <!-- Notification text when a page in a chat waits for the owner's answer, and no title was given. -->
+    <string name="chat_waiting_for_answer">Droid is waiting for your answer</string>
+    <!-- In a chat shared as text: a line the owner said. %1$s is what they said. -->
+    <string name="chat_transcript_you">You: %1$s</string>
+    <!-- In a chat shared as text: a line Dash answered. %1$s is the answer. -->
+    <string name="chat_transcript_dash">Dash: %1$s</string>
+    <!-- Notice in the assistant panel on the lock screen: the request waits until the owner unlocks the phone; also the button's label. Keep it short. -->
+    <string name="chat_unlock_to_send">Unlock to send</string>
+    <!-- Notice in the assistant on the lock screen: Droid's voice match is paused after too many misses; the owner must unlock to send. -->
+    <string name="chat_unlock_voice_paused">Voice match is paused until you unlock</string>
+    <!-- Notice in the assistant on the lock screen after the voice did not match the owner's and the voice match is now paused. -->
+    <string name="chat_voice_not_recognized_paused">Didn\'t recognize your voice. Voice match is paused until you unlock</string>
+    <!-- Notice in the assistant on the lock screen after the voice did not match the owner's. -->
+    <string name="chat_voice_not_recognized">Didn\'t recognize your voice. Unlock to send</string>
+    <!-- Notice in the assistant on the lock screen when the request was too short to match the owner's voice. -->
+    <string name="chat_voice_too_short">Too short to recognize your voice. Unlock to send</string>
+    <!-- Notice in the assistant on the lock screen: Android's permission dialog can't show over the lock screen, so the owner must unlock to allow the microphone. -->
+    <string name="chat_unlock_allow_mic">Unlock to allow the microphone</string>
+    <!-- Notice in the assistant on the lock screen: the owner must unlock to allow the camera. -->
+    <string name="chat_unlock_allow_camera">Unlock to allow the camera</string>
+    <!-- Notice in the assistant panel when Droid's setup is not finished, so it can't do anything yet. -->
+    <string name="chat_open_droid_to_finish">Open Droid to finish setting it up</string>
+    <!-- Notice in the assistant panel when speech is not installed. "Settings → Setup" names Droid's own Settings screen and its Setup item. -->
+    <string name="chat_set_up_voice">To talk, set up voice in Droid: Settings → Setup</string>
+    <!-- Notice in the assistant on the lock screen: the camera opens only after unlocking. -->
+    <string name="chat_unlock_camera">Unlock to use the camera</string>
+    <!-- Notice in the assistant on the lock screen: a page's buttons work only after unlocking. -->
+    <string name="chat_unlock_page">Unlock to use the page</string>
+    <!-- Dash's words in the assistant on the lock screen: a request is heard and waits for the owner to unlock. Dash speaks. -->
+    <string name="chat_unlock_and_start">Unlock, and I\'ll start.</string>
+    <!-- Dash's words in the assistant panel when it opens and waits. Dash speaks. -->
+    <string name="chat_what_should_i_do">What should I do?</string>
+    <!-- Dash's words in the assistant while he works on a request and has no words of his own yet. Dash speaks. -->
+    <string name="chat_on_it">On it!</string>
+    <!-- Accessibility description of the chip that is on: tapping it stops sending a screenshot of the app under the assistant. -->
+    <string name="chat_dont_send_screen">Don\'t send the screen</string>
+    <!-- Accessibility description of the chip that is off: tapping it sends a screenshot of the app under the assistant. -->
+    <string name="chat_send_screen">Send the screen</string>
+    <!-- Chip in the assistant: the owner's own phone screen goes with the request. Keep it short. -->
+    <string name="chat_your_screen">Your screen</string>
+    <!-- Accessibility description of the camera chip when a picture is taken: tapping it drops the picture. -->
+    <string name="chat_dont_send_picture">Don\'t send the picture</string>
+    <!-- Accessibility description of the camera chip: tapping it opens the camera. -->
+    <string name="chat_take_picture">Take a picture to send</string>
+    <!-- Chip in the assistant after a picture was taken with the camera. Keep it short. -->
+    <string name="chat_picture">Picture</string>
+    <!-- Chip in the assistant showing what went with the request: a photo from the camera. Keep it short. -->
+    <string name="chat_photo">Photo</string>
+    <!-- A step Dash takes, in the list of what he did: he looks at the screen. Dash speaks, first person, present tense. -->
+    <string name="chat_step_screen">Looking at the screen</string>
+    <!-- A step in the list of what Dash did: he looks at a picture. -->
+    <string name="chat_step_picture">Looking at a picture</string>
+    <!-- A step in the list of what Dash did: he reads his own notes (files he keeps). -->
+    <string name="chat_step_notes_read">Checking my notes</string>
+    <!-- A step in the list of what Dash did: he makes the owner's page (an app). -->
+    <string name="chat_step_page">Making your page</string>
+    <!-- A step in the list of what Dash did: he writes his notes. -->
+    <string name="chat_step_notes_write">Taking notes</string>
+    <!-- A step in the list of what Dash did: he searches his notes. -->
+    <string name="chat_step_notes_search">Searching my notes</string>
+    <!-- A step in the list of what Dash did: he makes a plan. -->
+    <string name="chat_step_plan">Making a plan</string>
+    <!-- A step in the list of what Dash did: he searches the web. -->
+    <string name="chat_step_web_search">Searching the web</string>
+    <!-- A step in the list of what Dash did: he reads a web page. -->
+    <string name="chat_step_web_page">Reading a web page</string>
+    <!-- A step in the list of what Dash did: he asks a helper to take part of the job. -->
+    <string name="chat_step_help">Getting help with it</string>
+    <!-- A note in the list of steps when the agent's memory of the chat was lost and it starts over. "The agent" is the AI that does the work for Dash. -->
+    <string name="chat_step_new_session">New session: the agent doesn\'t remember this chat\'s earlier messages</string>
+    <!-- Accessibility description of Dash's picture. Dash is the assistant's name and stays as it is. -->
+    <string name="chat_dash_name">Dash</string>
+    <!-- Accessibility description of the picture of the screen Dash works on, held in his hands. -->
+    <string name="chat_droid_screen">Droid\'s screen</string>
+
+    <!-- ===== Coming up: what Dash set for later (wake-ups and timed notifications) ===== -->
+    <!-- Heading over them on the home screen, and the title of their list. Keep short. -->
+    <string name="chat_coming_up">Coming up</string>
+    <!-- Screen reader label for tapping the line that shows them in a chat. -->
+    <string name="chat_coming_see">See what\'s coming up</string>
+    <!-- The list when nothing is set. -->
+    <string name="chat_coming_nothing">Nothing now.</string>
+    <!-- Chip that cancels one of them. Keep short. -->
+    <string name="chat_coming_cancel">Cancel</string>
+    <!-- Brief message once one is cancelled. -->
+    <string name="chat_coming_cancelled">Cancelled</string>
+    <!-- How many more there are beyond those shown. %1$d: the number, e.g. 2. -->
+    <plurals name="chat_coming_more">
+        <item quantity="one">%1$d more</item>
+        <item quantity="other">%1$d more</item>
+    </plurals>
+    <!-- A timed notification Dash set. %1$s: when, one of the chat_later_* phrases below, e.g. "today 5:30 PM". Starts with a capital where it starts a line. -->
+    <string name="chat_coming_reminder">A reminder %1$s</string>
+    <!-- A wake-up Dash set: he comes back to the chat by himself then. Dash speaks. %1$s: when, as above. -->
+    <string name="chat_coming_check_back">I\'ll check back %1$s</string>
+    <!-- When, put into the two lines above. %1$s: a time, e.g. 5:30 PM (or 17:30). Add the word your language needs before a time, if any. -->
+    <string name="chat_later_today">today %1$s</string>
+    <string name="chat_later_tomorrow">tomorrow %1$s</string>
+    <!-- %1$s: a short weekday, e.g. Mon; %2$s: a time. -->
+    <string name="chat_later_weekday">%1$s %2$s</string>
+    <!-- Coming up list: what a timed notification Dash set is, under its time. -->
+    <string name="chat_coming_kind_reminder">Reminder</string>
+    <!-- Coming up list, as above, with what it says. %1$s: its text, as Dash wrote it. -->
+    <string name="chat_coming_kind_reminder_text">Reminder: %1$s</string>
+    <!-- Coming up list: a wake-up Dash set (he comes back to the chat by himself then), under its time. Dash speaks. -->
+    <string name="chat_coming_kind_check_back">I\'ll check back</string>
+    <!-- Coming up list, as above, with what for. %1$s: why, as Dash wrote it. Dash speaks. -->
+    <string name="chat_coming_kind_check_back_text">I\'ll check back: %1$s</string>
+    <!-- Under Dash's words after an answer, while his hidden screen stays open for the owner's reply. %1$d: minutes left. Keep it short. -->
+    <plurals name="chat_held_open">
+        <item quantity="one">Screen open %1$d more min</item>
+        <item quantity="other">Screen open %1$d more min</item>
+    </plurals>
+    <!-- What the Close beside the line above does, for screen readers. Dash's hidden screen. -->
+    <string name="chat_held_close_label">Close my screen</string>
+    <!-- A button over an answer in words that leads back to the app Dash made for this chat. %1$s: the app's name. -->
+    <string name="chat_back_to_app">Back to %1$s</string>
+    <!-- The same, when the app has no name. -->
+    <string name="chat_back_to_the_app">Back to the app</string>
+    <!-- A step line in the chat: Dash posted a phone notification. %1$s: its title. -->
+    <string name="chat_step_notified">Notified you: %1$s</string>
+    <!-- %1$s: a date, e.g. Dec 20; %2$s: a time. -->
+    <string name="chat_later_date">%1$s, %2$s</string>
+
+    <!-- ===== The engine's commands, offered when the owner types "/" in a chat: what each does, in plain words. Dash speaks ("I", "my"). Keep each short. ===== -->
+    <string name="chat_cmd_compact">Sum up this chat to make room</string>
+    <string name="chat_cmd_context">What fills my memory of this chat</string>
+    <string name="chat_cmd_clear">Start this chat over, forgetting it</string>
+    <string name="chat_cmd_model">Change the model</string>
+    <string name="chat_cmd_effort">How hard I think</string>
+    <string name="chat_cmd_usage">How much of your plan is used</string>
+
+    <!-- A step while the AI sums up a long chat so it stays quick. Dash speaks ("our"). -->
+    <string name="chat_step_compacting">Summing up our chat so far, to make room</string>
+    <!-- A line in a chat after the AI summed it up because its memory was full. Dash speaks. %1$s: the sizes (chat_compacted_sizes) or nothing. -->
+    <string name="chat_compacted_auto">My memory of this chat was full, so I summed it up%1$s.</string>
+    <!-- The same after the owner asked for it (/compact). -->
+    <string name="chat_compacted">Made room: I summed up this chat so far%1$s.</string>
+    <!-- Put into the two lines above, with its leading space. %1$s and %2$s: sizes before and after, e.g. 893k and 12k. -->
+    <string name="chat_compacted_sizes">" (%1$s → %2$s tokens)"</string>
+</resources>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_back">Назад</string>
+
+    <string name="settings_title">Налаштування</string>
+
+    <plurals name="settings_delete_all_title">
+        <item quantity="one">Видалити %1$d чат?</item>
+        <item quantity="few">Видалити всі %1$d чати?</item>
+        <item quantity="many">Видалити всі %1$d чатів?</item>
+        <item quantity="other">Видалити всі чати (%1$d)?</item>
+    </plurals>
+    <string name="settings_delete_all_text">Їхні додатки й те, що я про них пам’ятаю, теж зникнуть. Ваші інструкції та мої нотатки залишаться.</string>
+    <string name="settings_delete_all_confirm">Видалити всі</string>
+    <string name="settings_delete_all_link">Видалити всі чати</string>
+
+    <string name="settings_update_title">Вийшов Droid %1$s</string>
+    <string name="settings_update_text">Подивіться, що нового, і оновіться</string>
+
+    <string name="settings_account">Обліковий запис</string>
+    <string name="settings_account_not_set_up">%1$s · ще не налаштовано</string>
+    <string name="settings_ai_free">Безкоштовно</string>
+
+    <string name="settings_know_title">Що я знаю про вас</string>
+    <string name="settings_know_detail">Ваші інструкції та те, що я дізнався</string>
+    <string name="settings_speak_title">Говорити вголос</string>
+    <string name="settings_speak_detail">Я читаю відповіді вголос, коли ви говорите зі мною</string>
+    <string name="settings_home_title">Огляд дня</string>
+    <string name="settings_home_detail">Щоранку — чат від мене вгорі списку</string>
+    <string name="settings_screenshots_title">Надсилати екран</string>
+    <string name="settings_screenshots_detail">Коли ви питаєте поверх іншого додатка</string>
+    <string name="settings_voice_match_title">Впізнавання голосу</string>
+    <string name="settings_voice_match_unset">Без відбитка, коли телефон заблоковано</string>
+    <string name="settings_voice_match_on">Увімк.: ваш голос замінює відбиток</string>
+    <string name="settings_voice_match_off">Вимк.</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_phone">Системна</string>
+    <string name="settings_theme_light">Світла</string>
+    <string name="settings_theme_dark">Темна</string>
+    <string name="settings_language_title">Мова</string>
+    <string name="settings_setup_title">Встановлення й оновлення</string>
+    <string name="settings_setup_update_speech">Розпізнавання мовлення треба оновити</string>
+    <string name="settings_setup_detail">Доступ, мовлення, оновлення</string>
+    <string name="settings_about_link">Droid %1$s · Про додаток</string>
+
+    <string name="settings_account_title">Обліковий запис</string>
+    <string name="settings_account_signed_in_plan">Ви ввійшли в %1$s</string>
+    <string name="settings_account_signed_in">Вхід виконано</string>
+    <string name="settings_account_signed_in_claude">Ви ввійшли в Claude</string>
+    <string name="settings_account_free_ai">Безкоштовний ШІ</string>
+    <string name="settings_account_no_account_needed">Обліковий запис не потрібен</string>
+    <string name="settings_account_not_signed_in">Вхід не виконано</string>
+    <string name="settings_ai_for_new_chats">ШІ для нових чатів</string>
+    <string name="settings_ai_claude_plan">Ваш тариф %1$s</string>
+    <string name="settings_ai_claude_account">Ваш обліковий запис Claude</string>
+    <string name="settings_ai_not_set_up">Ще не налаштовано</string>
+    <string name="settings_ai_ready">Готово до роботи</string>
+    <string name="settings_ai_chatgpt_not_set_up">Ще не налаштовано: ваш обліковий запис ChatGPT, безкоштовний чи платний</string>
+    <string name="settings_ai_free_not_set_up">Ще не налаштовано: без облікового запису, лише прості завдання</string>
+    <string name="settings_how_hard">Глибина міркувань</string>
+    <string name="settings_model_next_message">%1$s. Кожен чат переходить на неї з наступного повідомлення.</string>
+    <string name="settings_other_sign_in">Інші способи входу</string>
+    <string name="settings_other_sign_in_detail">Ключі API, обліковий запис Console</string>
+
+    <string name="settings_model_title">Модель</string>
+    <string name="settings_model_chosen_for_you">Обирається за вас</string>
+    <string name="settings_model_name_title">Назва моделі</string>
+    <string name="settings_model_name_use">Вибрати</string>
+    <string name="settings_model_other">Інша…</string>
+    <string name="settings_model_other_opencode">провайдер/модель, наприклад anthropic/claude-sonnet-4-5</string>
+    <string name="settings_model_other_codex">Назва моделі, яку приймає Codex</string>
+
+    <string name="settings_about_title">Про додаток</string>
+    <string name="settings_about_headline">Droid %1$s</string>
+    <string name="settings_licenses_title">Ліцензії</string>
+    <string name="settings_licenses_detail">Повні тексти</string>
+
+    <string name="settings_vm_title">Впізнавання голосу</string>
+    <string name="settings_vm_intro">Говоріть із Droid на заблокованому екрані, не торкаючись телефона. Якщо запит звучить вашим голосом, він проходить одразу, а якщо ні — Droid, як завжди, попросить відбиток пальця.</string>
+    <string name="settings_vm_speech_title">Моделі мовлення</string>
+    <string name="settings_vm_speech_detail">Впізнавання голосу слухає через них, тож спершу встановіть їх</string>
+    <string name="settings_vm_model_title">Модель впізнавання голосу</string>
+    <string name="settings_vm_model_detail">%1$d МБ, працює на телефоні</string>
+    <string name="settings_vm_download">Завантажити</string>
+    <string name="settings_vm_read_aloud">Прочитайте вголос · %1$d з %2$d</string>
+    <string name="settings_vm_making">Створюю зразок голосу…</string>
+    <string name="settings_vm_cancel">Скасувати</string>
+    <string name="settings_vm_say_anything">Скажіть що-небудь</string>
+    <string name="settings_vm_too_short_to_tell">Закоротко. Скажіть ціле речення.</string>
+    <string name="settings_vm_matches">Схоже на ваш голос · %1$s</string>
+    <string name="settings_vm_no_match">Не схоже · %1$s, потрібно %2$s</string>
+    <string name="settings_vm_done">Готово</string>
+    <plurals name="settings_vm_set_up_detail">
+        <item quantity="one">Прочитайте вголос %1$d коротке речення в тихому місці</item>
+        <item quantity="few">Прочитайте вголос %1$d короткі речення в тихому місці</item>
+        <item quantity="many">Прочитайте вголос %1$d коротких речень у тихому місці</item>
+        <item quantity="other">Прочитайте вголос %1$d короткого речення в тихому місці</item>
+    </plurals>
+    <string name="settings_vm_set_up_title">Налаштувати голос</string>
+    <string name="settings_vm_lock_title">На заблокованому екрані</string>
+    <string name="settings_vm_lock_detail">Запити вашим голосом — без відбитка</string>
+    <string name="settings_vm_try_title">Перевірити</string>
+    <string name="settings_vm_try_detail">Наскільки добре Droid вас упізнає</string>
+    <string name="settings_vm_again_title">Налаштувати знову</string>
+    <string name="settings_vm_again_detail">Записати голос ще раз</string>
+    <string name="settings_vm_delete_row">Видалити зразок голосу</string>
+    <string name="settings_vm_delete_title">Видалити зразок голосу?</string>
+    <string name="settings_vm_delete_text">Впізнавання голосу вимкнеться, і для запитів із заблокованого екрана знову знадобиться відбиток пальця.</string>
+    <string name="settings_vm_delete_confirm">Видалити</string>
+    <plurals name="settings_vm_paused">
+        <item quantity="one">Призупинено після %1$d невдалої спроби поспіль. Знову запрацює, коли ви наступного разу розблокуєте телефон.</item>
+        <item quantity="few">Призупинено після %1$d невдалих спроб поспіль. Знову запрацює, коли ви наступного разу розблокуєте телефон.</item>
+        <item quantity="many">Призупинено після %1$d невдалих спроб поспіль. Знову запрацює, коли ви наступного разу розблокуєте телефон.</item>
+        <item quantity="other">Призупинено після %1$d невдалої спроби поспіль. Знову запрацює, коли ви наступного разу розблокуєте телефон.</item>
+    </plurals>
+    <string name="settings_vm_checks_label">Що перевіряється</string>
+    <plurals name="settings_vm_checks_text">
+        <item quantity="one">Впізнавання голосу перевіряє, чи голос схожий на ваш, але не те, що говорите саме ви. Запис або ШІ-копія вашого голосу можуть пройти перевірку, і той, кого вона пропустить, зможе змусити Droid зробити на цьому телефоні все, що вміє Droid. Після %1$d невдалої спроби поспіль впізнавання призупиняється до наступного розблокування. Зразок голосу зберігається лише на телефоні.</item>
+        <item quantity="few">Впізнавання голосу перевіряє, чи голос схожий на ваш, але не те, що говорите саме ви. Запис або ШІ-копія вашого голосу можуть пройти перевірку, і той, кого вона пропустить, зможе змусити Droid зробити на цьому телефоні все, що вміє Droid. Після %1$d невдалих спроб поспіль впізнавання призупиняється до наступного розблокування. Зразок голосу зберігається лише на телефоні.</item>
+        <item quantity="many">Впізнавання голосу перевіряє, чи голос схожий на ваш, але не те, що говорите саме ви. Запис або ШІ-копія вашого голосу можуть пройти перевірку, і той, кого вона пропустить, зможе змусити Droid зробити на цьому телефоні все, що вміє Droid. Після %1$d невдалих спроб поспіль впізнавання призупиняється до наступного розблокування. Зразок голосу зберігається лише на телефоні.</item>
+        <item quantity="other">Впізнавання голосу перевіряє, чи голос схожий на ваш, але не те, що говорите саме ви. Запис або ШІ-копія вашого голосу можуть пройти перевірку, і той, кого вона пропустить, зможе змусити Droid зробити на цьому телефоні все, що вміє Droid. Після %1$d невдалої спроби поспіль впізнавання призупиняється до наступного розблокування. Зразок голосу зберігається лише на телефоні.</item>
+    </plurals>
+    <string name="settings_vm_listening">Слухаю…</string>
+    <string name="settings_vm_tap_mic">Натисніть мікрофон</string>
+    <string name="settings_vm_mic_done">Готово</string>
+    <string name="settings_vm_mic_speak">Говорити</string>
+    <string name="settings_vm_didnt_catch">Не розчув. Натисніть мікрофон і спробуйте ще раз.</string>
+    <string name="settings_vm_short_recording">Закоротко. Натисніть мікрофон і прочитайте все речення.</string>
+    <string name="settings_vm_made_failed">Не вдалося створити зразок голосу. Спробуйте ще раз.</string>
+    <string name="settings_vm_saved_on">Впізнавання голосу ввімкнено.</string>
+    <string name="settings_vm_saved_off">Зразок голосу збережено, впізнавання голосу вимкнено.</string>
+    <string name="settings_vm_saved_odd">%1$s Один запис звучав не так, як інші. Якщо Droid часто вас не впізнає, налаштуйте все знову в тихому місці.</string>
+
+    <string name="settings_vm_sentence_1">Привіт, Droid, що в мене в календарі на завтрашній ранок?</string>
+    <string name="settings_vm_sentence_2">Напиши Сашкові, що я буду на місці за десять хвилин.</string>
+    <string name="settings_vm_sentence_3">Постав таймер на двадцять п’ять хвилин і ввімкни «Не турбувати».</string>
+    <string name="settings_vm_sentence_4">Увімкни щось спокійне й зроби звук трохи тихіше.</string>
+    <string name="settings_vm_sentence_5">Нагадай мені зателефонувати в аптеку, коли ввечері буду вдома.</string>
+    <string name="settings_vm_sentence_6">Знайди лист про мій рейс і перевір бронювання в готелі.</string>
+
+    <string name="settings_know_screen_title">Що я знаю про вас</string>
+    <string name="settings_know_told_label">Що ви мені розповіли</string>
+    <string name="settings_know_told_empty">Поки нічого. Розкажіть про себе, про людей і додатки, з якими маєте справу, і як вам зручніше все робити.</string>
+    <string name="settings_know_told_hint">Я читаю це перед кожним завданням. Натисніть, щоб змінити.</string>
+    <string name="settings_know_learned_label">Що я дізнався</string>
+    <string name="settings_know_learned_empty">Поки нічого. Я сам веду нотатки під час роботи, і вони з’являються тут.</string>
+    <string name="settings_know_read_failed">Не вдалося прочитати, що я знаю</string>
+
+    <string name="settings_doc_save">Зберегти</string>
+    <string name="settings_doc_delete">Видалити</string>
+    <string name="settings_doc_discard_title">Не зберігати зміни?</string>
+    <string name="settings_doc_discard_confirm">Не зберігати</string>
+    <string name="settings_doc_keep_editing">Редагувати далі</string>
+    <string name="settings_doc_forget_title">Забути цю нотатку?</string>
+    <string name="settings_doc_forget_text">Я більше не пам’ятатиму «%1$s».</string>
+    <string name="settings_doc_forget_confirm">Забути</string>
+    <string name="settings_doc_read_failed">Не вдалося прочитати: %1$s</string>
+    <string name="settings_doc_delete_failed">Не вдалося видалити: %1$s</string>
+    <string name="settings_doc_save_failed">Не вдалося зберегти</string>
+    <string name="settings_doc_delete_failed_plain">Не вдалося видалити</string>
+    <string name="settings_doc_the_instructions">інструкції</string>
+
+    <string name="settings_channel_from_droid">Від Droid</string>
+    <string name="settings_channel_from_droid_quiet">Від Droid, без звуку</string>
+    <string name="settings_channel_from_droid_urgent">Від Droid, термінові</string>
+    <string name="settings_channel_running">Активні чати</string>
+    <string name="settings_channel_done">Завершені чати</string>
+    <string name="settings_notify_reply">Відповісти</string>
+    <string name="settings_notify_stop">Зупинити</string>
+    <string name="settings_notify_close">Закрити</string>
+    <string name="settings_notify_your_turn">Ваш хід</string>
+    <string name="settings_notify_waiting">Droid чекає на вашу відповідь</string>
+    <string name="settings_notify_working">Працюю…</string>
+    <string name="settings_notify_holding_timed">Тримаю свій екран відкритим: чекаю на вашу відповідь або поки ви зробите це самі</string>
+    <string name="settings_notify_holding">Тримаю свій екран відкритим, поки він у вас</string>
+    <string name="settings_notify_finishing">Завершую…</string>
+    <string name="settings_notify_done">Готово</string>
+
+    <string name="settings_voice_not_installed">Налаштуйте голос у Droid: Налаштування → Встановлення</string>
+    <string name="settings_voice_not_ready">Голос ще не готовий</string>
+    <string name="settings_voice_mic_busy">Мікрофон зайнятий</string>
+    <string name="settings_voice_failed">Помилка голосового введення</string>
+    <string name="settings_voice_cant_transcribe">Не вдалося розпізнати мовлення</string>
+    <string name="settings_permission_mic">Для цього Droid потрібен мікрофон. Надайте доступ у налаштуваннях Android: Налаштування → Додатки → Droid → Дозволи</string>
+    <string name="settings_permission_camera">Для цього Droid потрібна камера. Надайте доступ у налаштуваннях Android: Налаштування → Додатки → Droid → Дозволи</string>
+    <string name="settings_permission_other">Для цього Droid потрібен дозвіл. Надайте його в налаштуваннях Android: Налаштування → Додатки → Droid → Дозволи</string>
+
+    <string name="settings_new_chat_title">Новий чат</string>
+    <string name="settings_share_title">Поділитися Droid</string>
+    <string name="settings_share_detail">Надіслати посилання другові</string>
+    <string name="settings_share_text">Droid сам користується застосунками на вашому Android-телефоні. Безкоштовно й з відкритим кодом: https://getdroid.app/?ref=share</string>
+</resources>

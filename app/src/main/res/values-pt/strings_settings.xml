@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_back">Voltar</string>
+
+    <string name="settings_title">Configurações</string>
+
+    <plurals name="settings_delete_all_title">
+        <item quantity="one">Excluir %1$d conversa?</item>
+        <item quantity="many">Excluir todas as %1$d conversas?</item>
+        <item quantity="other">Excluir todas as %1$d conversas?</item>
+    </plurals>
+    <string name="settings_delete_all_text">Os apps delas e o que eu lembro delas também vão embora. Suas instruções e minhas anotações ficam.</string>
+    <string name="settings_delete_all_confirm">Excluir tudo</string>
+    <string name="settings_delete_all_link">Excluir todas as conversas</string>
+
+    <string name="settings_update_title">Saiu o Droid %1$s</string>
+    <string name="settings_update_text">Veja as novidades e atualize</string>
+
+    <string name="settings_account">Conta</string>
+    <string name="settings_account_not_set_up">%1$s · ainda não configurado</string>
+    <string name="settings_ai_free">Grátis</string>
+
+    <string name="settings_know_title">O que sei sobre você</string>
+    <string name="settings_know_detail">Suas instruções e o que aprendi</string>
+    <string name="settings_speak_title">Falar em voz alta</string>
+    <string name="settings_speak_detail">Leio minhas respostas quando você fala comigo</string>
+    <string name="settings_home_title">Seu dia, por mim</string>
+    <string name="settings_home_detail">Uma conversa toda manhã, no topo da sua lista</string>
+    <string name="settings_screenshots_title">Enviar sua tela</string>
+    <string name="settings_screenshots_detail">Quando você me pede algo em outro app</string>
+    <string name="settings_voice_match_title">Identificação por voz</string>
+    <string name="settings_voice_match_unset">Sem impressão digital com a tela bloqueada</string>
+    <string name="settings_voice_match_on">Ativada: sua voz dispensa a impressão digital</string>
+    <string name="settings_voice_match_off">Desativada</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_phone">Sistema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Escuro</string>
+    <string name="settings_language_title">Idioma</string>
+    <string name="settings_setup_title">Instalação e atualizações</string>
+    <string name="settings_setup_update_speech">O reconhecimento de fala precisa ser atualizado</string>
+    <string name="settings_setup_detail">Acesso, fala, atualizações</string>
+    <string name="settings_about_link">Droid %1$s · Sobre</string>
+
+    <string name="settings_account_title">Conta</string>
+    <string name="settings_account_signed_in_plan">Login feito com %1$s</string>
+    <string name="settings_account_signed_in">Login feito</string>
+    <string name="settings_account_signed_in_claude">Login feito no Claude</string>
+    <string name="settings_account_free_ai">IA gratuita</string>
+    <string name="settings_account_no_account_needed">Não precisa de conta</string>
+    <string name="settings_account_not_signed_in">Sem login</string>
+    <string name="settings_ai_for_new_chats">IA para novas conversas</string>
+    <string name="settings_ai_claude_plan">Seu plano %1$s</string>
+    <string name="settings_ai_claude_account">Sua conta do Claude</string>
+    <string name="settings_ai_not_set_up">Ainda não configurado</string>
+    <string name="settings_ai_ready">Pronto</string>
+    <string name="settings_ai_chatgpt_not_set_up">Ainda não configurado: sua conta do ChatGPT, grátis ou paga</string>
+    <string name="settings_ai_free_not_set_up">Ainda não configurado: sem conta, só tarefas simples</string>
+    <string name="settings_how_hard">Quanto ele pensa</string>
+    <string name="settings_model_next_message">%1$s. Toda conversa passa a usá-lo a partir da próxima mensagem.</string>
+    <string name="settings_other_sign_in">Outras formas de fazer login</string>
+    <string name="settings_other_sign_in_detail">Chaves de API, uma conta do Console</string>
+
+    <string name="settings_model_title">Modelo</string>
+    <string name="settings_model_chosen_for_you">Escolhido para você</string>
+    <string name="settings_model_name_title">Nome do modelo</string>
+    <string name="settings_model_name_use">Usar</string>
+    <string name="settings_model_other">Outro…</string>
+    <string name="settings_model_other_opencode">provedor/modelo, por exemplo, anthropic/claude-sonnet-4-5</string>
+    <string name="settings_model_other_codex">Um nome de modelo aceito pelo Codex</string>
+
+    <string name="settings_about_title">Sobre</string>
+    <string name="settings_about_headline">Droid %1$s</string>
+    <string name="settings_licenses_title">Licenças</string>
+    <string name="settings_licenses_detail">Os textos completos</string>
+
+    <string name="settings_vm_title">Identificação por voz</string>
+    <string name="settings_vm_intro">Fale com o Droid na tela de bloqueio sem tocar no celular. Quando um pedido parece ser sua voz, ele passa direto; caso contrário, o Droid pede sua impressão digital, como sempre.</string>
+    <string name="settings_vm_speech_title">Modelos de fala</string>
+    <string name="settings_vm_speech_detail">A identificação por voz usa esses modelos. Instale-os primeiro</string>
+    <string name="settings_vm_model_title">Modelo de identificação por voz</string>
+    <string name="settings_vm_model_detail">%1$d MB, funciona no celular</string>
+    <string name="settings_vm_download">Baixar</string>
+    <string name="settings_vm_read_aloud">Leia em voz alta · %1$d de %2$d</string>
+    <string name="settings_vm_making">Criando sua impressão vocal…</string>
+    <string name="settings_vm_cancel">Cancelar</string>
+    <string name="settings_vm_say_anything">Diga qualquer coisa</string>
+    <string name="settings_vm_too_short_to_tell">Curto demais para saber. Diga uma frase inteira.</string>
+    <string name="settings_vm_matches">Corresponde à sua voz · %1$s</string>
+    <string name="settings_vm_no_match">Não corresponde · %1$s, precisa de %2$s</string>
+    <string name="settings_vm_done">Concluído</string>
+    <plurals name="settings_vm_set_up_detail">
+        <item quantity="one">Leia %1$d frase curta em voz alta, num lugar silencioso</item>
+        <item quantity="many">Leia %1$d frases curtas em voz alta, num lugar silencioso</item>
+        <item quantity="other">Leia %1$d frases curtas em voz alta, num lugar silencioso</item>
+    </plurals>
+    <string name="settings_vm_set_up_title">Configurar sua voz</string>
+    <string name="settings_vm_lock_title">Na tela de bloqueio</string>
+    <string name="settings_vm_lock_detail">Pedidos com sua voz dispensam a impressão digital</string>
+    <string name="settings_vm_try_title">Testar</string>
+    <string name="settings_vm_try_detail">Veja se ela reconhece bem a sua voz</string>
+    <string name="settings_vm_again_title">Configurar de novo</string>
+    <string name="settings_vm_again_detail">Grave sua voz de novo</string>
+    <string name="settings_vm_delete_row">Excluir impressão vocal</string>
+    <string name="settings_vm_delete_title">Excluir sua impressão vocal?</string>
+    <string name="settings_vm_delete_text">A identificação por voz é desativada, e os pedidos na tela de bloqueio voltam a precisar da sua impressão digital.</string>
+    <string name="settings_vm_delete_confirm">Excluir</string>
+    <plurals name="settings_vm_paused">
+        <item quantity="one">Pausada depois de %1$d erro. Ela volta a funcionar na próxima vez que você desbloquear o celular.</item>
+        <item quantity="many">Pausada depois de %1$d erros seguidos. Ela volta a funcionar na próxima vez que você desbloquear o celular.</item>
+        <item quantity="other">Pausada depois de %1$d erros seguidos. Ela volta a funcionar na próxima vez que você desbloquear o celular.</item>
+    </plurals>
+    <string name="settings_vm_checks_label">O que ela verifica</string>
+    <plurals name="settings_vm_checks_text">
+        <item quantity="one">A identificação por voz verifica se uma voz soa como a sua, não se é você quem está falando. Uma gravação ou uma cópia da sua voz feita por IA pode passar, e quem passar pode pedir ao Droid qualquer coisa que ele consegue fazer neste celular. Depois de %1$d erro, ela fica pausada até você desbloquear de novo. Sua impressão vocal fica no celular.</item>
+        <item quantity="many">A identificação por voz verifica se uma voz soa como a sua, não se é você quem está falando. Uma gravação ou uma cópia da sua voz feita por IA pode passar, e quem passar pode pedir ao Droid qualquer coisa que ele consegue fazer neste celular. Depois de %1$d erros seguidos, ela fica pausada até você desbloquear de novo. Sua impressão vocal fica no celular.</item>
+        <item quantity="other">A identificação por voz verifica se uma voz soa como a sua, não se é você quem está falando. Uma gravação ou uma cópia da sua voz feita por IA pode passar, e quem passar pode pedir ao Droid qualquer coisa que ele consegue fazer neste celular. Depois de %1$d erros seguidos, ela fica pausada até você desbloquear de novo. Sua impressão vocal fica no celular.</item>
+    </plurals>
+    <string name="settings_vm_listening">Ouvindo…</string>
+    <string name="settings_vm_tap_mic">Toque no microfone</string>
+    <string name="settings_vm_mic_done">Concluído</string>
+    <string name="settings_vm_mic_speak">Falar</string>
+    <string name="settings_vm_didnt_catch">Não entendi. Toque no microfone para tentar de novo.</string>
+    <string name="settings_vm_short_recording">Foi curto demais. Toque no microfone e leia a frase inteira.</string>
+    <string name="settings_vm_made_failed">Não foi possível criar a impressão vocal. Tente de novo.</string>
+    <string name="settings_vm_saved_on">Identificação por voz ativada.</string>
+    <string name="settings_vm_saved_off">Sua impressão vocal foi salva; a identificação por voz está desativada.</string>
+    <string name="settings_vm_saved_odd">%1$s Uma gravação soou diferente das outras. Se ela falhar com frequência, configure de novo num lugar silencioso.</string>
+
+    <string name="settings_vm_sentence_1">Ei, Droid, o que tem na minha agenda amanhã de manhã?</string>
+    <string name="settings_vm_sentence_2">Mande uma mensagem para o Sam dizendo que chego em dez minutos.</string>
+    <string name="settings_vm_sentence_3">Coloque um timer de vinte e cinco minutos e ative o Não perturbe.</string>
+    <string name="settings_vm_sentence_4">Toque alguma coisa tranquila e abaixe um pouco o volume.</string>
+    <string name="settings_vm_sentence_5">Me lembre de ligar para a farmácia quando eu chegar em casa hoje à noite.</string>
+    <string name="settings_vm_sentence_6">Encontre o e-mail do meu voo e confira a reserva do hotel.</string>
+
+    <string name="settings_know_screen_title">O que sei sobre você</string>
+    <string name="settings_know_told_label">O que você me contou</string>
+    <string name="settings_know_told_empty">Nada ainda. Fale sobre você, as pessoas com quem fala, os apps que usa e como gosta que as coisas sejam feitas.</string>
+    <string name="settings_know_told_hint">Leio isto antes de cada tarefa. Toque para alterar.</string>
+    <string name="settings_know_learned_label">O que aprendi</string>
+    <string name="settings_know_learned_empty">Nada ainda. Faço minhas próprias anotações enquanto trabalho, e elas aparecem aqui.</string>
+    <string name="settings_know_read_failed">Não foi possível ler o que sei</string>
+
+    <string name="settings_doc_save">Salvar</string>
+    <string name="settings_doc_delete">Excluir</string>
+    <string name="settings_doc_discard_title">Descartar alterações?</string>
+    <string name="settings_doc_discard_confirm">Descartar</string>
+    <string name="settings_doc_keep_editing">Continuar editando</string>
+    <string name="settings_doc_forget_title">Esquecer esta anotação?</string>
+    <string name="settings_doc_forget_text">Não vou mais lembrar de “%1$s”.</string>
+    <string name="settings_doc_forget_confirm">Esquecer</string>
+    <string name="settings_doc_read_failed">Não foi possível ler %1$s</string>
+    <string name="settings_doc_delete_failed">Não foi possível excluir %1$s</string>
+    <string name="settings_doc_save_failed">Não foi possível salvar</string>
+    <string name="settings_doc_delete_failed_plain">Não foi possível excluir</string>
+    <string name="settings_doc_the_instructions">as instruções</string>
+
+    <string name="settings_channel_from_droid">Do Droid</string>
+    <string name="settings_channel_from_droid_quiet">Do Droid, sem som</string>
+    <string name="settings_channel_from_droid_urgent">Do Droid, urgentes</string>
+    <string name="settings_channel_running">Conversas em andamento</string>
+    <string name="settings_channel_done">Conversas concluídas</string>
+    <string name="settings_notify_reply">Responder</string>
+    <string name="settings_notify_stop">Parar</string>
+    <string name="settings_notify_close">Fechar</string>
+    <string name="settings_notify_your_turn">Sua vez</string>
+    <string name="settings_notify_waiting">O Droid está esperando sua resposta</string>
+    <string name="settings_notify_working">Trabalhando…</string>
+    <string name="settings_notify_holding_timed">Mantendo minha tela aberta para sua resposta ou para você fazer por conta própria</string>
+    <string name="settings_notify_holding">Mantendo minha tela aberta enquanto ela está com você</string>
+    <string name="settings_notify_finishing">Finalizando…</string>
+    <string name="settings_notify_done">Concluído</string>
+
+    <string name="settings_voice_not_installed">Configure a voz no Droid: Configurações → Instalação</string>
+    <string name="settings_voice_not_ready">A voz não está pronta</string>
+    <string name="settings_voice_mic_busy">O microfone está ocupado</string>
+    <string name="settings_voice_failed">Falha na entrada de voz</string>
+    <string name="settings_voice_cant_transcribe">Não foi possível transcrever</string>
+    <string name="settings_permission_mic">O Droid precisa do microfone para isso. Permita em Configurações do Android → Apps → Droid → Permissões</string>
+    <string name="settings_permission_camera">O Droid precisa da câmera para isso. Permita em Configurações do Android → Apps → Droid → Permissões</string>
+    <string name="settings_permission_other">O Droid precisa dessa permissão para isso. Permita em Configurações do Android → Apps → Droid → Permissões</string>
+
+    <string name="settings_new_chat_title">Nova conversa</string>
+    <string name="settings_share_title">Compartilhar o Droid</string>
+    <string name="settings_share_detail">Envie o link para um amigo</string>
+    <string name="settings_share_text">O Droid usa os apps do seu celular Android por você. Grátis e de código aberto: https://getdroid.app/?ref=share</string>
+</resources>
