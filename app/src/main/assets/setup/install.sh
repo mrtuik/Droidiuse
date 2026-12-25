@@ -80,7 +80,10 @@ for l in .codex/AGENTS.md .config/opencode/AGENTS.md; do
 done
 
 echo "step: packages"
-$BASE/enter.sh sh -c 'apk update -q && apk upgrade -q && apk add -q bash ca-certificates curl git jq libgcc libstdc++ python3 ripgrep sqlite'
+# An install that was cut off (battery saver, say) can leave its apk running, holding the package database's lock.
+# No other install runs now (see LOCK above), so any such apk is a leftover.
+pkill -9 -f 'apk (update|upgrade|add) ' 2>/dev/null && sleep 2 || true
+$BASE/enter.sh sh -c 'apk --wait 120 update -q && apk --wait 120 upgrade -q && apk --wait 120 add -q bash ca-certificates curl git jq libgcc libstdc++ python3 ripgrep sqlite'
 
 if [ -L $R/root/.local/bin/claude ]; then  # a link into the rootfs's own /root, so test the link
   echo "step: update-claude"
